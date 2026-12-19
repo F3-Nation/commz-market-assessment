@@ -26,9 +26,9 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
-- How should the `build` track be handled in round 1? Its 272 entries are building blocks, not
-  finished options. One approach: set them aside in round 1 and bring forward two or three
-  complete build approaches for comparison in round 2.
+- How should the `build` track be handled? Its 272 entries are building blocks, not finished
+  options. The default in `CLAUDE.md` is to carry them through round 1 untouched and compare two
+  or three complete build approaches against the surviving products later. Confirm or change.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 

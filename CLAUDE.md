@@ -42,9 +42,11 @@ a keep or cut decision for each one.
    criteria, and the method. Criteria must be testable ("has native iOS and Android apps"), not
    impressions ("feels dated"). Get the user's agreement on the criteria.
 3. Fill in `results.csv`. For every option:
-   - `decision`: `keep` or `cut`.
+   - `decision`: `keep` or `cut`. In the final rounds also `shortlist` (goes to leadership) and
+     `recommend` (the final pick); `apply` records these in the master list.
    - `criterion`: the id of the criterion that caused a cut (for example `C2`). Required for cuts.
-   - `reason`: one plain sentence. Required for cuts.
+   - `reason`: one plain sentence. Required for cuts. For a keep it is optional, except when
+     the option is kept only for lack of evidence: then start it with "could not verify".
    - `evidence_url`: the page that supports the decision. Expected for cuts.
    - `checked_on`: the date you checked, as YYYY-MM-DD.
 4. Write the results summary in the round's `README.md`.
@@ -53,8 +55,35 @@ a keep or cut decision for each one.
    `python3 scripts/assess.py apply NN` followed by `python3 scripts/assess.py build`.
 6. Update `STATE.md`.
 
-A large round can span several sessions. Rows with a blank `decision` are the remaining work;
-say in `STATE.md` how far you got.
+A large round can span several sessions. Work through `results.csv` in file order, one category
+at a time (the category of each option is in `input.csv`). Rows with a blank `decision` are the
+remaining work; say in `STATE.md` which categories are done.
+
+### Criteria ids
+
+`criteria.md` is the one place criteria are defined. Ids there are permanent and never reused:
+`C1`, `C2`... for hard requirements, `W1`, `W2`... for weighted criteria. A round's `README.md`
+lists which of those ids the round applies, with the same wording. Do not invent a criterion in
+a round; add it to `criteria.md` first, with the user's agreement.
+
+### The build track in early rounds
+
+Building blocks cannot be judged one by one against product requirements. Unless `STATE.md`
+records a different decision by the user, give every `build` row `keep` in the hard-requirements
+round with the reason "building block; judged as part of a build approach", cutting only those
+that are discontinued. Complete build approaches (for example "chat toolkit X with app framework
+Y") are written up as `assessments/build-<name>.md` in a later round and compared against the
+surviving products there. They do not get rows in `data/options.csv`.
+
+### Options listed twice
+
+A few products appear in two tracks with two ids (for example `signal` and
+`signal-open-source`). Assess both the same way. Never cut one for being a duplicate.
+
+### Links marked not-confirmed
+
+Check these first. If the product turns out to be gone, cut it under the "still sold or
+maintained" requirement with evidence.
 
 ## Rules
 
@@ -70,7 +99,12 @@ say in `STATE.md` how far you got.
 - **Verify against the vendor's or project's own site**, not memory. Products in this market are
   renamed, acquired and shut down often.
 - **Run `python3 scripts/assess.py build` before finishing.** It validates everything and stops
-  with a list of problems if the files disagree with each other.
+  with a list of problems if the files disagree with each other. Use
+  `python3 scripts/assess.py check` to validate mid-session without rebuilding the site.
+- **Set `Status: approved` and run `apply` together.** Between the two, validation fails on
+  purpose; never end a session in that gap.
+- **Commit at the end of every session; push only when the user asks.** The repo and its
+  GitHub Pages site are public, so a push publishes the work.
 - **Do not hand-edit `docs/`** apart from `docs/_config.yml`.
 - Leadership readers are not technical. Summaries in round READMEs should be in plain language.
 
