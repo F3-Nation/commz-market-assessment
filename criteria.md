@@ -1,45 +1,109 @@
 # Requirements and criteria
 
-**Status: draft. Not yet agreed by F3.** Nothing below should be used to cut an option until the
-user confirms it.
+**Status: draft (first pass, 2026-12-20). Not yet agreed by F3.** Nothing below should be used to
+cut an option until the user confirms it.
 
-## What we are replacing
+## Scope: what this assessment chooses
 
-F3 Nation runs member messaging across many separate Slack workspaces. The replacement must work
-on mobile and on the web. There is a budget for both purchase and running costs.
+F3 is building its own mobile and web app, codename **Convergence** (Expo, for iOS, Android and
+web), inside the `F3-Nation/f3-nation` repo. Messaging ("Commz") is one of its four tabs. This
+assessment chooses the **engine behind that tab**. It does not choose a separate app for members
+to install. The user decided this on 2026-12-20 ("engine only"); no interim off-the-shelf app is
+being considered.
 
-## Facts still needed from F3
+The Convergence plan names three paths for the engine, to be settled in its decision record
+ADR-0009:
 
-These decide most of the hard requirements. Fill them in before round 1.
+- **(A) Build on F3's own systems:** F3's Postgres database and APIs plus a realtime layer.
+- **(B) Self-host an open source chat server** (for example Matrix or Mattermost) behind the app.
+- **(C) Use a managed chat service** that offers an SDK and API.
+
+Sources: the Convergence planning documents on the `convergence_project_plan` branch of
+`F3-Nation/f3-nation` (`planning/convergence/`, by evanpetzoldt), especially section 7 of
+`02-monorepo-gap-analysis.md` and section 2.5 of `01-stage-feature-matrix.md`; and the current
+Slackbot (`apps/slackbot` in the same repo).
+
+## Facts
+
+Known facts come from the Convergence plan unless noted. Blank answers are still needed from F3.
 
 | Question | Answer |
 |---|---|
+| What must the members use? | The Convergence app (iOS, Android and web, built with Expo). The engine's own apps, if any, are not used. |
+| Must it appear in the app stores under F3's own name? | Yes, as Convergence. Apple and Google require report, block and moderation tools for apps with member posts. |
+| How do members sign in? | With their existing F3 account (F3's sign-in service at auth.f3nation.com). Members are identified by F3's own user id. |
+| What F3 systems must it work with? | F3's Postgres database (users, the six-level org tree from AO up to Nation, workouts and attendance), F3's APIs, Google Cloud Storage, and the push notification pipeline Convergence will share with reminders and nudges. |
+| Where does F3 run its software? | Google Cloud Run, with several stateless copies of the API running at once. |
+| Who would run it? | F3's volunteer tech team. No paid staff named. |
+| Which regions are in scope? | Regions on Slack today and regions on Band or no chat tool. Slack regions move over one way, with no sync bridge. |
+| Does Slack history need to be migrated? | Not for launch. Importing Slack exports is an optional later item (M5). Workout, Q and badge history already lives in F3's database and carries over. |
+| Which messaging features does launch need? | Region channels, AO channels, workout preblast and backblast threads, one-to-one and group direct messages, reactions, mentions, image uploads, announcements, unread counts and push. Org-level rooms (Area to Nation) and following other regions come at nationwide launch (M4). |
+| Which features are still undecided? | Full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, and bots or MCP. The Convergence plan sorts these into launch, later or never with a regional advisory group. |
+| Are there separate test and live environments? | Required. Staging must be fully separate so test messages never reach real members. |
+| When is the busiest time? | Around 5:30 to 6:30 AM local time nationwide, when workouts start and backblasts are posted. |
 | How many members need accounts, now and in three years? | |
-| How many regions or chapters, and does each need its own space? | |
-| Annual budget ceiling (purchase plus running costs)? | |
-| Who would run it: volunteers, paid staff, or a vendor? | |
-| Must it appear in the app stores under F3's own name? | |
-| Which Slack features are essential (threads, direct messages, search, bots, integrations)? | |
-| Does existing Slack history need to be migrated? | |
-| Does it need to connect to F3's existing systems (for example the PAX database)? | |
-| Any privacy, data-ownership or data-location requirements? | |
-| When does it need to be live? | |
+| How many people might be using chat at the same moment at peak? | |
+| How many regions? | |
+| Annual budget ceiling for the Commz engine (licence or hosting plus running costs)? | |
+| How much volunteer time is available to run and upgrade a self-hosted server? | |
+| Any data ownership, export or data-location requirements? | |
+| When must the engine be ready? Convergence milestone M2 (Commz in testing) needs it first. | |
+
+### How the Slackbot uses Slack today
+
+Read from `apps/slackbot` on 2026-12-20. These are the behaviours Convergence has to carry over,
+so they shape requirements C9 and C10.
+
+- **Posts on a member's behalf.** Preblasts and backblasts are posted by the bot but shown under
+  the Q's name and photo ("Q name (via F3 Nation)").
+- **Posts carry structured data.** Each blast message stores the workout and its details with the
+  message, so it can be found and edited later.
+- **Posts are edited after the fact.** A backblast is posted, then updated (for example to add an
+  Edit button once the workout is saved), and can be edited again by the Q.
+- **Buttons inside posts.** Preblasts have HC and Un-HC buttons; tapping one updates attendance
+  and can add a reply in the preblast's thread.
+- **Private notices.** Some replies are visible only to the person who tapped (for example why an
+  HC failed), and reminders arrive as direct messages from the bot.
+- **Scheduled automatic posts.** An hourly job sends Q reminders, preblast and backblast nudges,
+  automatic preblasts, Q lineups and badge announcements.
+- **Cross-region posts.** Backblasts can also be posted into another region's workspace for
+  downrange PAX.
 
 ## Hard requirements (an option failing any of these is cut)
 
-Draft ideas only. Each needs the user's agreement and an exact, testable wording.
+First-pass proposal. Each needs the user's agreement before round 1. Ids are permanent: C2 is
+withdrawn, not reused.
 
-| Id | Requirement | Agreed? |
-|---|---|---|
-| C1 | Still sold or actively maintained | no |
-| C2 | Native iOS and Android apps, plus web | no |
-| C3 | Channels or groups, threads and direct messages | no |
-| C4 | Supports F3's member count and chapter structure | no |
-| C5 | Available in the United States, in English | no |
-| C6 | Total cost within the budget ceiling at F3's scale | no |
+Path (A), building on F3's own systems, meets C7 to C13 by design. Its building blocks are judged
+as part of a build approach, as `CLAUDE.md` describes, not one by one against this table.
+
+| Id | Requirement (pass or fail) | Why | Agreed? |
+|---|---|---|---|
+| C1 | Still sold or actively maintained: a release or documented update in the last 12 months. | Abandoned engines cannot pass app store and security upkeep. | no |
+| C2 | *Withdrawn 2026-12-20.* Was "native iOS and Android apps, plus web". Members use Convergence, not the engine's apps; C7 replaces it. | | withdrawn |
+| C3 | Supports group channels, threaded replies, and one-to-one and group direct messages. | Core of the Commz tab at launch. | no |
+| C4 | Handles F3's member count and peak concurrent users (numbers needed in Facts). | 5:30 AM nationwide peak. | no |
+| C5 | Can be contracted for or used by a US nonprofit, with English documentation. | Basic availability. | no |
+| C6 | Total yearly cost at F3's scale fits the budget ceiling (number needed in Facts). | Budget. | no |
+| C7 | **Can sit behind F3's own app.** Offers a server API plus a client SDK or documented protocol usable from React Native (Expo) and the web, so F3 builds the screens. A product usable only through its own apps or an embedded web page fails. | Commz is a tab in Convergence. | no |
+| C8 | **Uses F3's accounts.** Members sign in through F3's existing sign-in, for example by F3's server issuing the engine's tokens. No separate sign-up or engine-held passwords for members. | One login; F3's user id is the key. | no |
+| C9 | **F3's server controls membership and permissions.** Through a server API, F3 can create and archive channels, add and remove members, and decide who can read or post in each channel. | Region membership, the FNG rule (a newcomer may post only in the preblast thread of a workout they HC'd to) and the @channel policy all come from F3's database. | no |
+| C10 | **F3's server can post, edit and delete messages with custom data.** It can post as a bot or show a member's name on a post, and attach structured data (for example a workout id and post type) that the app can read and render. | Preblasts, backblasts, reminders and announcements are posted by F3's systems and linked to workouts. | no |
+| C11 | **Push fits F3's pipeline.** Either the engine sends iOS, Android and web push that F3 can control per user, or it tells F3's server about new messages (webhook or event stream) so F3 sends push itself. | One notification pipeline for chat and for reminders. | no |
+| C12 | **Moderation is possible.** F3 can delete any message and block a member from contacting another, through the API or built-in tools. | Apple guideline 1.2 and Google Play rules for apps with member posts. | no |
+| C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | Test messages must never reach real members. | no |
 
 ## Weighted criteria (used to rank the survivors)
 
-To be defined after the hard requirements. Likely candidates: ease of use for non-technical
-members, cost, effort to run, moderation and safety tools, notifications, integrations, vendor
-or project stability, migration effort, branding.
+To be defined and weighted before round 2. Candidates from the Convergence plan and the Slackbot:
+
+- Fit with F3's hosting: works with stateless Cloud Run, or is fully managed.
+- Effort for volunteers to run, upgrade and secure.
+- Cost at F3's scale, now and in three years.
+- Control over unread counts (for example announcements, mentions and DMs count; event chatter does not).
+- Custom message types and buttons inside posts (HC, Edit).
+- Private, visible-to-one-person messages.
+- Each undecided feature: full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, bots or MCP.
+- Getting F3's data out: export and no lock-in.
+- Vendor or project stability.
+- Effort to import Slack history later.

@@ -8,12 +8,23 @@ Last updated: 2026-12-20
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
   838 remain in consideration.
 - No trimming round has started.
-- `criteria.md` is a draft. F3 has not yet agreed its requirements.
+- **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
+  F3's own app (codename Convergence, built with Expo), not a separate app for members. No
+  interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
+- `criteria.md` holds a first-pass draft of Facts and hard requirements (C1 to C13, C2
+  withdrawn), taken from the Convergence planning documents and the current Slackbot. F3 has
+  not agreed any of it yet.
 
 ## Next step
 
-Agree F3's requirements with the user and write them into `criteria.md`. The open questions are
-listed there. Do not start round 1 until the hard requirements are agreed.
+Review the first-pass draft in `criteria.md` with the user: fill in the blank Facts (member
+count, peak users, regions, budget, volunteer capacity, data requirements, date) and agree or
+change each hard requirement. The user also plans to show how the Slackbot is used in a live
+Slack workspace, which may refine C9 to C11. Do not start round 1 until the hard requirements
+are agreed.
+
+Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
+those products work only through their own apps.
 
 After that, the suggested plan (not yet agreed with the user) is:
 
@@ -28,7 +39,8 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 - How should the `build` track be handled? Its 272 entries are building blocks, not finished
   options. The default in `CLAUDE.md` is to carry them through round 1 untouched and compare two
-  or three complete build approaches against the surviving products later. Confirm or change.
+  or three complete build approaches against the surviving products later. With the engine-only
+  scope, a build approach is path (A) in `criteria.md`. Confirm or change.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -54,3 +66,4 @@ None.
 - 2026-12-19: Researched the market, built this repo, recorded round 0.
 - 2026-12-20: Added the site link to the README and search, filter and sort to the all-options page. No assessment work; the next step is unchanged.
 - 2026-12-20: Protected `main` and moved all work to pull requests (see CLAUDE.md). No assessment work; the next step is unchanged.
+- 2026-12-20: Read the Convergence planning documents and the Slackbot; recorded the engine-only scope; drafted Facts and hard requirements in `criteria.md` (not agreed).
