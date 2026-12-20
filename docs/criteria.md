@@ -96,48 +96,48 @@ How to read it:
 
 #### Messages per day (estimate)
 
-F3's database does not hold chat messages, so this is scaled up from one whole region.
+F3's database does not hold chat messages, so this is scaled up from two whole regions.
 
-**Sample:** every channel in the F3 Douglas County (DOCO) Slack workspace, 1 to 19 December 2026
-(19 days). DOCO has 11 AOs, 62 men posting in November and 127 Slack members. Direct messages
-could not be counted.
+**Sample:** every channel in two Colorado Slack workspaces, 1 to 19 December 2026 (19 days).
+Direct messages could not be counted. The bot's audit lines in each region's logging channel are
+left out: they are for admins, not members.
 
-| | 19 days | Per day | Per backblast |
+| | Douglas County (DOCO) | Front Range | Both |
 |---|---|---|---|
-| Backblasts | 28 | 1.5 | 1 |
-| Member messages, top level | 148 | 7.8 | 5.3 |
-| Member thread replies | 229 | 12.1 | 8.2 |
-| **All member messages** | **377** | **19.8** | **13.5** |
-| Posts by F3's bot (blasts, Q lineups, calendars, welcomes) | 87 | 4.6 | 3.1 |
-| Reactions | 640 | 33.7 | 22.9 |
+| AOs | 11 | 11 | 22 |
+| Men posting in November | 62 | 50 | 112 |
+| Slack members | 127 | 378 | 505 |
+| Channels (with any posts) | 18 (14) | 21 (17) | 39 (31) |
+| Backblasts | 28 | 24 | 52 |
+| Member messages, top level | 148 | 51 | 199 |
+| Member thread replies | 229 | 155 | 384 |
+| **All member messages** | **377** | **206** | **583** |
+| Member messages per backblast | 13.5 | 8.6 | 11.2 |
+| Member messages per posting man per day | 0.32 | 0.22 | 0.27 |
+| Posts by F3's bot (blasts, Q lineups, calendars, welcomes, anniversaries) | 87 | 94 | 181 |
+| Reactions | 640 | 162 | 802 |
+| Reactions per backblast | 22.9 | 6.8 | 15.4 |
 
-The bot's 82 audit lines in a logging channel are left out: they are for admins, not members.
-The busiest member channels were the general chat channel, two AO channels and the leadership
-channel; four channels had no posts at all.
+The two regions are the same size but differ a lot: DOCO members write about half again as much
+and react more than three times as often. In both, threads carry most of the conversation
+(two thirds of member messages are thread replies).
 
-**Scaled to the nation,** two ways:
+**Scaled to the nation** (about 640 backblasts a day and 19,300 men posting each month), using
+each region's rates as the low and high ends:
 
-- *By backblasts:* about 640 backblasts a day nationally × 13.5 = about 8,600 member messages a
-  day.
-- *By active men:* DOCO's 62 posting men wrote 0.32 messages each a day; × 19,300 posting men
-  nationally = about 6,200 a day. DOCO logs fewer backblasts per man than the national average,
-  so this way gives the lower figure.
+| Estimate per day, nationwide | Low | Middle | High |
+|---|---|---|---|
+| Member messages in channels | 4,200 | 6,000 | 8,600 |
+| Plus direct messages (+25% / +50% / +100%) | 5,300 | 9,000 | 17,200 |
+| Posts by F3's systems | 2,000 | 2,200 | 2,500 |
+| **Total messages** | **7,000** | **11,000** | **20,000** |
+| Reactions | 4,300 | 10,000 | 14,700 |
 
-Adding 25% to 100% for direct messages, which could not be seen:
-
-| Estimate per day, nationwide | Low | High |
-|---|---|---|
-| Member messages in channels | 6,000 | 8,600 |
-| Plus direct messages | 7,500 | 17,000 |
-| Posts by F3's systems | 1,500 | 2,000 |
-| **Total messages** | **9,000** | **19,000** |
-| Reactions | 10,000 | 15,000 |
-
-So plan for **about 10,000 to 20,000 messages and a similar number of reactions a day**, if
+So plan for **about 10,000 messages and 10,000 reactions a day, with headroom to 20,000 each**, if
 every region used Commz, clustered around 5 to 7 AM local time.
 
-**Caveats:** one region, in winter (activity peaks in August). Other regions can only be sampled
-if the Slack connector is pointed at their workspaces.
+**Caveats:** two similar-sized Colorado regions, in winter (activity peaks in August). Direct
+messages are a guess.
 
 ### How the Slackbot uses Slack today
 
