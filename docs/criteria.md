@@ -104,7 +104,7 @@ copied here.
 ## Hard requirements (an option failing any of these is cut)
 
 First-pass proposal. Each needs the user's agreement before round 1. Ids are permanent: C2 is
-withdrawn, not reused.
+withdrawn, not reused. C10 was agreed as a knockout on 2026-12-20; the rest are still open.
 
 Path (A), building on F3's own systems, meets C7 to C13 by design. Its building blocks are judged
 as part of a build approach, as `CLAUDE.md` describes, not one by one against this table.
@@ -120,7 +120,7 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C7 | **Can sit behind F3's own app.** Offers a server API plus a client SDK or documented protocol usable from React Native (Expo) and the web, so F3 builds the screens. A product usable only through its own apps or an embedded web page fails. | Commz is a tab in Convergence. | no |
 | C8 | **Uses F3's accounts.** Members sign in through F3's existing sign-in, for example by F3's server issuing the engine's tokens. No separate sign-up or engine-held passwords for members. | One login; F3's user id is the key. | no |
 | C9 | **F3's server controls membership and permissions.** Through a server API, F3 can create and archive channels, add and remove members, and decide who can read or post in each channel. | Region membership, the FNG rule (a newcomer may post only in the preblast thread of a workout they HC'd to) and the @channel policy all come from F3's database. | no |
-| C10 | **F3's server can post, edit and delete messages with custom data.** It can post as a bot or show a member's name on a post, and attach structured data (for example a workout id and post type) that the app can read and render, including as buttons. | In DOCO nearly every AO-channel post is a blast posted by the bot under a member's name, edited later, with HC and Edit buttons. | no |
+| C10 | **F3's server can post, edit and delete messages with custom data.** It can post as a bot or show a member's name on a post, and attach structured data (for example a workout id and post type) that the app can read and render, including as buttons. | In DOCO nearly every AO-channel post is a blast posted by the bot under a member's name, edited later, with HC and Edit buttons. | yes, 2026-12-20 |
 | C11 | **Push fits F3's pipeline.** Either the engine sends iOS, Android and web push that F3 can control per user, or it tells F3's server about new messages (webhook or event stream) so F3 sends push itself. | One notification pipeline for chat and for reminders. | no |
 | C12 | **Moderation is possible.** F3 can delete any message and block a member from contacting another, through the API or built-in tools. | Apple guideline 1.2 and Google Play rules for apps with member posts. | no |
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | Test messages must never reach real members. | no |

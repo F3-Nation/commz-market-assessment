@@ -12,8 +12,8 @@ Last updated: 2026-12-20
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
 - `criteria.md` holds a first-pass draft of Facts and hard requirements (C1 to C13, C2
-  withdrawn), taken from the Convergence planning documents and the current Slackbot. F3 has
-  not agreed any of it yet.
+  withdrawn), taken from the Convergence planning documents and the current Slackbot. Only C10
+  (F3's server can post under a member's name, with custom data) is agreed, as a knockout.
 
 ## Next step
 
