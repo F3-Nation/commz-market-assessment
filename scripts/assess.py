@@ -412,6 +412,9 @@ def cmd_build():
     if (ROOT / "criteria.md").exists():
         shutil.copy(ROOT / "criteria.md", DOCS / "criteria.md")
         page += "- [Requirements and criteria](criteria.md)\n"
+    if (ROOT / "parity.md").exists():
+        shutil.copy(ROOT / "parity.md", DOCS / "parity.md")
+        page += "- [Slack and Band parity checklist](parity.md)\n"
     (DOCS / "index.md").write_text(page, encoding="utf-8")
     print(f"Built docs/: {len(master)} options, {len(alive)} in consideration, {len(funnel)} rounds.")
 

@@ -23,6 +23,10 @@ change each hard requirement. The user also plans to show how the Slackbot is us
 Slack workspace, which may refine C9 to C11. Do not start round 1 until the hard requirements
 are agreed.
 
+`parity.md` (new, draft) lists 52 Slack and Band features with draft priorities, for weighted
+criterion W1 in later rounds. Its priorities also need the user's agreement, ideally with input
+from regional leaders.
+
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.
 
@@ -69,3 +73,4 @@ None.
 - 2026-12-20: Read the Convergence planning documents and the Slackbot; recorded the engine-only scope; drafted Facts and hard requirements in `criteria.md` (not agreed).
 - 2026-12-20: Measured F3's size and growth from read-only production database queries and estimated message volume from the DOCO Slack workspace; added to Facts in `criteria.md`.
 - 2026-12-20: Added a second region (Front Range) to the message-volume sample; estimate is about 10,000 messages and 10,000 reactions a day, up to 20,000 each.
+- 2026-12-20: Added `parity.md` (Slack and Band feature checklist) and weighted criterion W1 for parity; build now publishes it.

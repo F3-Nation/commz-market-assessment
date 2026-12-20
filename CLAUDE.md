@@ -12,7 +12,7 @@ this repo are the only source of truth.** Never rely on anything that is not wri
    `main`.
 2. Run `python3 scripts/assess.py status`.
 3. Read `STATE.md`. It says what is done, what is in progress, and the single next step.
-4. Read `criteria.md`.
+4. Read `criteria.md` (and `parity.md` once rounds use weighted criteria).
 5. If a round is in progress, read that round's `README.md`.
 
 Do not read `rounds/00-research/source-list.md` or the `docs/` folder to find out where things
@@ -57,6 +57,7 @@ published when the user merges.
 |---|---|---|
 | `STATE.md` | Current state and the next step | You, at the end of every session |
 | `criteria.md` | F3's requirements and weights | Only with the user's agreement |
+| `parity.md` | Slack and Band features regions rely on, with ids `P1`, `P2`..., used for criterion W1 | Only with the user's agreement |
 | `data/options.csv` | Every option and its current status. The master list | Only `assess.py apply` |
 | `rounds/00-research/` | Frozen record of everything researched | Nobody. Never edit |
 | `rounds/NN-slug/` | One folder per trimming round | You, while that round is a draft |
@@ -110,6 +111,15 @@ round with the reason "building block; judged as part of a build approach", cutt
 that are discontinued. Complete build approaches (for example "chat toolkit X with app framework
 Y") are written up as `assessments/build-<name>.md` in a later round and compared against the
 surviving products there. They do not get rows in `data/options.csv`.
+
+### Slack and Band parity
+
+`parity.md` lists the Slack and Band features regions rely on today. It is not used in the
+hard-requirements round. From the first round that applies weighted criteria, score each option
+against it as `parity.md` describes (levels E, B, F, X, ?; effort S, M, L), and include its
+assessment table in every `assessments/<id>.md`. Feature ids are permanent and never reused.
+Verify Band features in the Band help center where you can; band.us blocks automated readers,
+so say "could not verify" rather than guessing.
 
 ### Options listed twice
 

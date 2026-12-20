@@ -217,7 +217,13 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 
 ## Weighted criteria (used to rank the survivors)
 
-To be defined and weighted before round 2. Candidates from the Convergence plan and the Slackbot:
+To be defined and weighted before round 2. Ids are permanent, like the C ids.
+
+| Id | Criterion | How it is scored | Weight | Agreed? |
+|---|---|---|---|---|
+| W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a draft priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). More E and B on Must features scores higher; an X on a Must feature scores very low. Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | not set | no |
+
+Other candidates from the Convergence plan and the Slackbot:
 
 - Fit with F3's hosting: works with stateless Cloud Run, or is fully managed.
 - Effort for volunteers to run, upgrade and secure.
