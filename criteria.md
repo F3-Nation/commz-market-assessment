@@ -41,13 +41,76 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | Which features are still undecided? | Full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, and bots or MCP. The Convergence plan sorts these into launch, later or never with a regional advisory group. |
 | Are there separate test and live environments? | Required. Staging must be fully separate so test messages never reach real members. |
 | When is the busiest time? | Around 5:30 to 6:30 AM local time nationwide, when workouts start and backblasts are posted. |
-| How many members need accounts, now and in three years? | |
-| How many people might be using chat at the same moment at peak? | |
-| How many regions? | |
+| How many members need accounts, now and in three years? | About 25,000 men posted at least once in the last 90 days (November 2026); about 107,000 people are linked to F3 Slack accounts and 115,000 user records exist. Plan for 25,000 to 30,000 monthly active members and up to 150,000 accounts in three years. See "Size of F3" below. |
+| How many people might be using chat at the same moment at peak? | Estimate only: 2,000 to 4,000, from about 4,200 men posting on an average day and the 5:30 to 6:30 AM local peak spread across US time zones. See "Size of F3". |
+| How many regions? | 580 active regions and 5,298 active AOs listed (December 2026). 333 regions and about 3,200 AOs posted at least one backblast in November. 383 regions are linked to a Slack workspace. |
 | Annual budget ceiling for the Commz engine (licence or hosting plus running costs)? | |
 | How much volunteer time is available to run and upgrade a self-hosted server? | |
 | Any data ownership, export or data-location requirements? | |
 | When must the engine be ready? Convergence milestone M2 (Commz in testing) needs it first. | |
+
+### Size of F3
+
+Read-only queries against F3's production database on 2026-12-20. Counts are for each calendar
+month of 2026; December covers only the 1st to the 19th. Only totals were read, no member
+details.
+
+| Month | Regions listed | AOs listed | Regions posting backblasts | AOs posting backblasts | Men posting (month) | Men posting (last 90 days) | Backblasts | Preblasts | FNGs | Slack workspaces linked |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-01 | 502 | 3,854 | 274 | 2,468 | 16,791 | 21,307 | 17,656 | 7,421 | 1,572 | 179 |
+| 2026-02 | 512 | 4,143 | 283 | 2,626 | 16,674 | 21,209 | 16,645 | 9,348 | 1,380 | 242 |
+| 2026-03 | 518 | 4,396 | 290 | 2,835 | 17,525 | 21,797 | 17,850 | 13,706 | 1,712 | 295 |
+| 2026-04 | 525 | 4,556 | 293 | 2,907 | 18,118 | 22,511 | 17,745 | 16,144 | 1,967 | 308 |
+| 2026-05 | 532 | 4,683 | 303 | 3,019 | 18,821 | 23,369 | 17,715 | 16,736 | 2,236 | 321 |
+| 2026-06 | 542 | 4,787 | 306 | 3,037 | 19,002 | 24,235 | 18,539 | 17,166 | 2,503 | 331 |
+| 2026-07 | 550 | 4,893 | 317 | 3,099 | 19,467 | 24,877 | 19,531 | 17,839 | 2,439 | 344 |
+| 2026-08 | 561 | 5,004 | 323 | 3,159 | 20,465 | 25,467 | 19,528 | 18,327 | 2,595 | 354 |
+| 2026-09 | 570 | 5,112 | 332 | 3,188 | 20,089 | 25,795 | 19,278 | 18,439 | 2,022 | 365 |
+| 2026-10 | 571 | 5,175 | 331 | 3,199 | 19,939 | 25,730 | 19,772 | 19,106 | 1,953 | 373 |
+| 2026-11 | 575 | 5,247 | 333 | 3,203 | 19,324 | 25,228 | 18,516 | 18,042 | 1,604 | 378 |
+| 2026-12 (to the 19th) | 580 | 5,298 | 333 | 3,115 | 17,632 | 24,136 | 12,544 | 13,517 | 949 | 383 |
+
+How to read it:
+
+- **"Listed" counts** are regions and AOs that exist and are active today, by the month they were
+  created. **"Posting" counts** are those with at least one backblast logged that month, a
+  better measure of real activity.
+- **User records are not members.** User records rose from 51,500 to 115,400 during the year, but
+  most of the rise (January to March) came from Slack workspaces joining F3 Nation's system
+  (179 to 383), not from new men. Men posting is the reliable measure.
+- **Posts per man:** about 6.5 posts a month (126,000 attendance records from 19,300 men in
+  November), so about 4,200 men post on an average day.
+
+#### Growth
+
+- **Organic growth is about 5% a year.** In the 255 regions that posted in both November 2025 and
+  November 2026, men posting rose from 16,563 to 17,409 (+5.1%). In the 268 regions active in
+  both January and November 2026, it rose 6.6%.
+- **The platform is growing faster than F3** because existing regions keep joining F3 Nation's
+  system: regions posting backblasts rose 22% (274 to 333) and AOs posting rose 30% from January
+  to November.
+- **Seasonality:** activity peaks in late summer (August) and dips in winter and around holidays.
+- **Three-year outlook:** organic growth alone gives about 22,000 to 24,000 men posting each
+  month by 2029. If most remaining listed regions start posting too, 25,000 to 30,000 monthly
+  active members is a reasonable planning figure.
+
+#### Messages per day (estimate)
+
+F3's database does not hold chat messages, so this is an estimate from one region.
+
+- **Sample:** F3 Douglas County (11 AOs, 62 men posting in November, 127 Slack members), 1 to 19
+  December 2026. The `#ao_parker` AO channel had about 39 member messages (including thread
+  replies) alongside 5 backblasts, about 8 messages per backblast. The `#1st_f` region channel had
+  about 31.
+- **Scaled to the nation:** about 640 backblasts a day means roughly 5,000 to 6,000 member
+  messages a day in AO and region channels. Allowing 1.5 to 3 times that for DMs and other
+  channels gives **about 8,000 to 17,000 member messages a day**.
+- **Posts by F3's systems:** about 640 backblasts and 600 preblasts a day, plus reminders, Q
+  lineups and calendars: **about 2,000 to 3,000 a day**.
+- **Total: roughly 10,000 to 20,000 messages a day nationwide**, if every region used Commz,
+  clustered around 5 to 7 AM local time. Reactions are not counted.
+- **Caveats:** one region, two channels, 19 days in winter. A busier or quieter region would
+  move this a lot. A sample from two or three more regions would narrow it.
 
 ### How the Slackbot uses Slack today
 
