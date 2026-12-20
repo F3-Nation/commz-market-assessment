@@ -35,6 +35,7 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | What F3 systems must it work with? | F3's Postgres database (users, the six-level org tree from AO up to Nation, workouts and attendance), F3's APIs, Google Cloud Storage, and the push notification pipeline Convergence will share with reminders and nudges. |
 | Where does F3 run its software? | Google Cloud Run, with several stateless copies of the API running at once. |
 | Who would run it? | F3's volunteer tech team. No paid staff named. |
+| Which Slack plan do regions use? | Free, in every region and the nation (user, 2026-12-20): history visible for 90 days and deleted after a year, up to 10 apps. |
 | Which regions are in scope? | Regions on Slack today and regions on Band or no chat tool. Slack regions move over one way, with no sync bridge. |
 | Does Slack history need to be migrated? | Not for launch. Importing Slack exports is an optional later item (M5). Workout, Q and badge history already lives in F3's database and carries over. |
 | Which messaging features does launch need? | Region channels, AO channels, workout preblast and backblast threads, one-to-one and group direct messages, reactions, mentions, image uploads, announcements, unread counts and push. Org-level rooms (Area to Nation) and following other regions come at nationwide launch (M4). |
