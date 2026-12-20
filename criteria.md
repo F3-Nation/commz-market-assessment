@@ -69,6 +69,38 @@ so they shape requirements C9 and C10.
 - **Cross-region posts.** Backblasts can also be posted into another region's workspace for
   downrange PAX.
 
+### How members use it day to day
+
+Read from the F3 Douglas County (DOCO) Slack workspace on 2026-12-20: the `#1st_f` region
+channel and the `#ao_parker` AO channel, about six weeks of messages each. No member details are
+copied here.
+
+- **Bot posts dominate the AO channel.** Most posts in `#ao_parker` are preblasts, backblasts and
+  a weekly Q lineup. Blasts appear under the name of the member who submitted them, "(via F3
+  Nation)", with the bot's buttons: HC/Un-HC on preblasts; Edit, New backblast and Connect to
+  Strava on backblasts.
+- **Blasts are rich.** A preblast holds date, time, a map link, event type and tag, the Q, the HC
+  list with mentions, a free-text plan and an image. A backblast adds the PAX list, FNG names,
+  count, weather, the write-up and a photo. Members who are not on Slack yet appear as plain
+  names, not mentions.
+- **Reactions are used as RSVPs.** Preblasts list emoji meanings (bringing coffee, drinking
+  coffee, out of town, can't make it) and members answer by reacting. The region uses custom
+  emoji (for example `:hc:`, `:vq:`, `:yeti:`).
+- **Threads carry the conversation.** Replies under a preblast cover who is out sick, praise for
+  the Q and follow-up photos.
+- **Real-time logistics before dawn.** Messages like "running 3 minutes late, can someone leave a
+  sandbag" are posted around 5:10 AM and answered within minutes, so delivery and push must be
+  prompt at that hour.
+- **Scheduled region-wide posts.** Every Saturday night the bot posts this week's and next week's
+  Q sheet as images, with Open Full Calendar and Nearby Special Events buttons and links straight
+  to special-event preblast threads. AO channels get a weekly Q lineup with the Qs' photos, and a
+  monthly attendance summary image with a link to PAX Vault.
+- **Downrange cross-posts.** When a member posts at another region's workout, that backblast is
+  copied into the home region's channel ("Cross-posted from The Fort for PAX: ...").
+- **General chat.** Members share photos (often several MB from phones), challenge sign-up
+  links, prayer requests, carpool offers and shout-outs; use `@here` and `@channel`; and link or
+  forward messages from other channels.
+
 ## Hard requirements (an option failing any of these is cut)
 
 First-pass proposal. Each needs the user's agreement before round 1. Ids are permanent: C2 is
@@ -81,14 +113,14 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 |---|---|---|---|
 | C1 | Still sold or actively maintained: a release or documented update in the last 12 months. | Abandoned engines cannot pass app store and security upkeep. | no |
 | C2 | *Withdrawn 2026-12-20.* Was "native iOS and Android apps, plus web". Members use Convergence, not the engine's apps; C7 replaces it. | | withdrawn |
-| C3 | Supports group channels, threaded replies, and one-to-one and group direct messages. | Core of the Commz tab at launch. | no |
+| C3 | Supports group channels, threaded replies, one-to-one and group direct messages, emoji reactions, mentions, and photo uploads. | Core of the Commz tab at launch. DOCO uses reactions as RSVPs and shares phone photos constantly. | no |
 | C4 | Handles F3's member count and peak concurrent users (numbers needed in Facts). | 5:30 AM nationwide peak. | no |
 | C5 | Can be contracted for or used by a US nonprofit, with English documentation. | Basic availability. | no |
 | C6 | Total yearly cost at F3's scale fits the budget ceiling (number needed in Facts). | Budget. | no |
 | C7 | **Can sit behind F3's own app.** Offers a server API plus a client SDK or documented protocol usable from React Native (Expo) and the web, so F3 builds the screens. A product usable only through its own apps or an embedded web page fails. | Commz is a tab in Convergence. | no |
 | C8 | **Uses F3's accounts.** Members sign in through F3's existing sign-in, for example by F3's server issuing the engine's tokens. No separate sign-up or engine-held passwords for members. | One login; F3's user id is the key. | no |
 | C9 | **F3's server controls membership and permissions.** Through a server API, F3 can create and archive channels, add and remove members, and decide who can read or post in each channel. | Region membership, the FNG rule (a newcomer may post only in the preblast thread of a workout they HC'd to) and the @channel policy all come from F3's database. | no |
-| C10 | **F3's server can post, edit and delete messages with custom data.** It can post as a bot or show a member's name on a post, and attach structured data (for example a workout id and post type) that the app can read and render. | Preblasts, backblasts, reminders and announcements are posted by F3's systems and linked to workouts. | no |
+| C10 | **F3's server can post, edit and delete messages with custom data.** It can post as a bot or show a member's name on a post, and attach structured data (for example a workout id and post type) that the app can read and render, including as buttons. | In DOCO nearly every AO-channel post is a blast posted by the bot under a member's name, edited later, with HC and Edit buttons. | no |
 | C11 | **Push fits F3's pipeline.** Either the engine sends iOS, Android and web push that F3 can control per user, or it tells F3's server about new messages (webhook or event stream) so F3 sends push itself. | One notification pipeline for chat and for reminders. | no |
 | C12 | **Moderation is possible.** F3 can delete any message and block a member from contacting another, through the API or built-in tools. | Apple guideline 1.2 and Google Play rules for apps with member posts. | no |
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | Test messages must never reach real members. | no |
@@ -103,6 +135,9 @@ To be defined and weighted before round 2. Candidates from the Convergence plan 
 - Control over unread counts (for example announcements, mentions and DMs count; event chatter does not).
 - Custom message types and buttons inside posts (HC, Edit).
 - Private, visible-to-one-person messages.
+- Custom emoji for a region.
+- Linking to or forwarding a message from another channel.
+- `@here` (notify members who are active) as well as `@channel`.
 - Each undecided feature: full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, bots or MCP.
 - Getting F3's data out: export and no lock-in.
 - Vendor or project stability.
