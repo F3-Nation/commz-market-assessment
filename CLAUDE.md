@@ -8,13 +8,48 @@ this repo are the only source of truth.** Never rely on anything that is not wri
 
 ## Start of every session
 
-1. Run `python3 scripts/assess.py status`.
-2. Read `STATE.md`. It says what is done, what is in progress, and the single next step.
-3. Read `criteria.md`.
-4. If a round is in progress, read that round's `README.md`.
+1. Set up your branch as described under "Branches and pull requests" below. Never work on
+   `main`.
+2. Run `python3 scripts/assess.py status`.
+3. Read `STATE.md`. It says what is done, what is in progress, and the single next step.
+4. Read `criteria.md`.
+5. If a round is in progress, read that round's `README.md`.
 
 Do not read `rounds/00-research/source-list.md` or the `docs/` folder to find out where things
 stand. The first is a historical record; the second is generated output.
+
+## Branches and pull requests
+
+Every change reaches `main` through a pull request, so there is a reviewable record of what
+changed and why. `main` is protected: only the repo owner can merge, and a direct push is
+rejected.
+
+At the start of a session:
+
+1. Run `git fetch origin`, then `gh pr list`.
+2. If an open pull request already holds unfinished work (for example a round in progress),
+   tell the user and continue on that branch: `git worktree add .claude/worktrees/<branch>
+   <branch>`. Read `STATE.md` from that branch, not from `main`.
+3. Otherwise start a new branch from the latest `main`:
+   `git worktree add .claude/worktrees/<name> -b <name> origin/main`. Name it after the work
+   (`round-01-hard-requirements`, `criteria`).
+
+At the end of a session:
+
+1. Run `python3 scripts/assess.py build`, update `STATE.md`, and commit.
+2. Push the branch and open a pull request with `gh pr create`, or push to the existing one.
+   Say in the description what changed and what the reviewer should look at. Give the user
+   the link.
+3. Never merge a pull request yourself. The user reviews and merges.
+4. After a pull request is merged, remove its worktree and delete its branch.
+
+Keep one pull request to one piece of work: a round, a change to `criteria.md`, or a tooling
+change. A round that spans several sessions stays on one branch and one pull request until the
+user approves the round. Do not start new work on top of an unmerged branch unless the user
+asks; wait for the merge so `main` stays the single source of truth.
+
+Pushing a branch does not change the public site. The site is rebuilt from `main`, so work is
+published when the user merges.
 
 ## Where things live
 
@@ -50,7 +85,8 @@ a keep or cut decision for each one.
    - `evidence_url`: the page that supports the decision. Expected for cuts.
    - `checked_on`: the date you checked, as YYYY-MM-DD.
 4. Write the results summary in the round's `README.md`.
-5. Stop and ask the user to approve the round. Only after they say yes: set `Status: approved`
+5. Stop and ask the user to approve the round, with the round's pull request open so they can
+   read the results there. Only after they say yes: set `Status: approved`
    in the round's `README.md`, record who approved and when, then run
    `python3 scripts/assess.py apply NN` followed by `python3 scripts/assess.py build`.
 6. Update `STATE.md`.
@@ -103,8 +139,8 @@ maintained" requirement with evidence.
   `python3 scripts/assess.py check` to validate mid-session without rebuilding the site.
 - **Set `Status: approved` and run `apply` together.** Between the two, validation fails on
   purpose; never end a session in that gap.
-- **Commit at the end of every session; push only when the user asks.** The repo and its
-  GitHub Pages site are public, so a push publishes the work.
+- **All work goes through a pull request.** Never commit to `main` or push to it. See
+  "Branches and pull requests". The repo is public, so do not commit anything private.
 - **Do not hand-edit `docs/`** apart from `docs/_config.yml`.
 - Leadership readers are not technical. Summaries in round READMEs should be in plain language.
 
@@ -123,4 +159,5 @@ Each option belongs to one track (`track` column):
 ## End of every session
 
 Update `STATE.md`: what you did, what is unfinished, and the single next step. Write it for a
-reader who knows nothing about this session.
+reader who knows nothing about this session. Then commit, push, and open or update the pull
+request as described under "Branches and pull requests".
