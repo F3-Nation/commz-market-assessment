@@ -35,7 +35,9 @@ calendar and HCs in the Map/Cal tab). Record them, but they do not count for or 
 
 ## Sources
 
-- Slack: slack.com plans, pricing and Help Center pages (read 2026-12-20).
+- Slack: slack.com plans, pricing and Help Center pages (read 2026-12-20). **The Slack column
+  describes the Free plan**, because every F3 region and the nation use Slack Free. Paid-only
+  features are shown as "No (paid only)".
 - Band: band.us blocks automated readers, so Band rows rest on NAVER's own App Store listing
   (apps.apple.com/us/app/id542613198), NAVER's 2026 Terms of Service report to the New York
   Attorney General, and a 2020 NAVER press release. Rows marked "unconfirmed" need checking in
@@ -71,8 +73,8 @@ Ids are permanent and never reused.
 | P6 | Custom emoji per region | Yes | No | Yes (`:hc:`, `:vq:`) | Not planned | Important |
 | P7 | Mention a person | Yes | Unconfirmed | Yes | Commz, M2 | Must |
 | P8 | Alert everyone (`@channel`, `@here`), with admin control over who may | Yes, all plans | Partial (`@everyone`) | Yes | Commz, M2 (`@channel` only) | Must |
-| P9 | Announcements or notices | Partial (pins; announcement-only channels need a paid plan outside `#general`) | Yes (notice posts) | Yes | Elsewhere in Convergence (Home tab) | Must |
-| P10 | See who has and hasn't read a post | Partial (view counts, Business+) | Yes, for notices | No | Home tab: unread tracking | Important |
+| P9 | Announcements or notices | Partial (pins; only `#general` can be announcement-only) | Yes (notice posts) | Yes | Elsewhere in Convergence (Home tab) | Must |
+| P10 | See who has and hasn't read a post | No (paid only, and counts only) | Yes, for notices | No | Home tab: unread tracking | Important |
 | P11 | Pinned posts | Yes | Yes (notices) | No | Undecided | Important |
 | P12 | Edit and delete your own messages | Yes | Yes | Yes | Commz, M2 | Must |
 | P13 | Rich text (bold, lists, quotes) | Yes | Unconfirmed | Yes, in blasts and posts | Undecided | Important |
@@ -80,7 +82,7 @@ Ids are permanent and never reused.
 | P15 | Link to or forward a message | Yes | Unconfirmed | Yes | Not stated | Important |
 | P16 | Scheduled messages | Yes | Unconfirmed | Not visible | Not stated | Nice |
 | P17 | Personal and channel reminders (`/remind`) | Yes | Partial (event reminders) | Not visible | Q and blast reminders planned (M3) | Nice |
-| P18 | Full-text search of history | Yes (Free: last 90 days) | Unconfirmed | Not visible | Undecided | Important |
+| P18 | Full-text search of history | Partial (last 90 days only) | Unconfirmed | Not visible | Undecided | Important |
 | P19 | Notification settings per channel | Yes | Yes (per band) | Not visible | Per type at M2; per channel at M5 | Must |
 
 ### Organizing and events
@@ -92,8 +94,8 @@ Ids are permanent and never reused.
 | P22 | RSVP or HC to an event | No (apps only) | Yes, including non-members | Yes (HC button, reaction RSVPs) | Elsewhere in Convergence (HC) | Must |
 | P23 | Attendance record | No | Yes (attendance check) | Yes (backblasts) | Elsewhere in Convergence (backblast) | Must |
 | P24 | Polls and votes | No (apps or reaction workaround) | Yes | Not visible | Undecided | Important |
-| P25 | Sign-up sheets | No (paid workflows) | Yes | Yes (links to Google Forms) | Undecided | Nice |
-| P26 | Group to-do lists | Partial (paid) | Yes | No | Not planned | Nice |
+| P25 | Sign-up sheets | No | Yes | Yes (links to Google Forms) | Undecided | Nice |
+| P26 | Group to-do lists | No (Lists paid only) | Yes | No | Not planned | Nice |
 | P27 | Group challenges | No | Yes | Yes (Merkin, Yeti, MABA challenges) | Later (M5 challenge hubs) | Nice |
 | P28 | Collect dues or payments | No | Yes (Stripe payment posts) | No | Not planned | Nice |
 
@@ -102,10 +104,10 @@ Ids are permanent and never reused.
 | Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
 |---|---|---|---|---|---|---|
 | P29 | Share photos | Yes | Yes | Yes, often several MB | Commz, M2 | Must |
-| P30 | Share other files | Yes (Free: 90 days visible, deleted after 1 year) | Yes | Not visible | Undecided | Nice |
+| P30 | Share other files | Partial (visible 90 days, deleted after 1 year) | Yes | Not visible | Undecided | Nice |
 | P31 | Photo albums | No | Yes | No (photos posted loose) | Undecided | Nice |
 | P32 | Short video clips | Yes | Yes | Not visible | Not stated | Nice |
-| P33 | Voice or video calls | Partial (Free: 1:1 only) | Yes | Not visible | Not planned | Nice |
+| P33 | Voice or video calls | Partial (one-to-one huddles only) | Yes | Not visible | Not planned | Nice |
 | P34 | Live streaming | No | Yes | Not visible | Not planned | Nice |
 
 ### Admin and safety
@@ -114,9 +116,9 @@ Ids are permanent and never reused.
 |---|---|---|---|---|---|---|
 | P35 | Roles and co-admins | Yes | Yes | Yes (`#slt`, `#siteqs` channels) | Region admin controls, M2 | Must |
 | P36 | Approve and remove members | Yes | Yes | Not visible | FNG approvals, M2 | Must |
-| P37 | Control who can post in a channel | Partial (paid outside `#general`) | Yes (Page-type bands) | Not visible | Announcements on Home tab | Important |
+| P37 | Control who can post in a channel | Partial (`#general` only) | Yes (Page-type bands) | Not visible | Announcements on Home tab | Important |
 | P38 | Admins edit or delete anyone's post | Yes | Yes | Not visible | Moderation queue, M2 | Must |
-| P39 | Report content | Partial | Yes | Not visible | Required for app stores, M2 | Must |
+| P39 | Report content | Partial (report to Slack; no flagging to admins) | Yes | Not visible | Required for app stores, M2 | Must |
 | P40 | Block or hide a person | Partial (hide) | Unconfirmed | Not visible | Required for app stores, M2 | Must |
 | P41 | Member directory and profiles | Yes | Partial | Yes (mentions, avatars) | F3 profiles, M1 | Must |
 
@@ -124,9 +126,9 @@ Ids are permanent and never reused.
 
 | Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
 |---|---|---|---|---|---|---|
-| P42 | Bots, apps, webhooks and API for regions' own tools | Yes (Free: 10 apps) | Unconfirmed | Yes (F3 bot, calendar bot) | Undecided | Important |
-| P43 | No-code workflows | Paid only | No | Not visible | Not planned | Nice |
-| P44 | AI summaries | Paid only | No | Not visible | Not planned (no AI-written blasts) | Nice |
+| P42 | Bots, apps, webhooks and API for regions' own tools | Yes (up to 10 apps) | Unconfirmed | Yes (F3 bot, calendar bot) | Undecided | Important |
+| P43 | No-code workflows | No (paid only) | No | Not visible | Not planned | Nice |
+| P44 | AI summaries | No (paid only) | No | Not visible | Not planned (no AI-written blasts) | Nice |
 
 ### Access and history
 
@@ -136,8 +138,8 @@ Ids are permanent and never reused.
 | P46 | Public, private and invite-only groups | Yes | Yes (Secret, Closed, Public, Page) | Yes (`#slt`) | Commz, M2 | Must |
 | P47 | Visitors can see some content before joining | No | Yes (public bands; non-member RSVP) | No | Public map, calendar and preblasts, M1 | Important |
 | P48 | Belong to and follow several groups | Yes (several workspaces) | Yes | Yes (downrange cross-posts) | Downrange regions and Area-to-Nation rooms, M4 | Important |
-| P49 | Full history kept | Free: 90 days visible, deleted after 1 year; paid: unlimited | Chat kept per band setting; up to 1 year saved | — | Kept in F3's system | Important |
-| P50 | Export a region's messages | Partial (paid for everything) | Up to 1 year of chat | — | Not stated | Nice |
+| P49 | Full history kept | No (visible 90 days, deleted after 1 year) | Chat kept per band setting; up to 1 year saved | — | Kept in F3's system | Important |
+| P50 | Export a region's messages | Partial (public channels only) | Up to 1 year of chat | — | Not stated | Nice |
 | P51 | Web and desktop as well as mobile | Yes | Yes | Yes | Web at launch; desktop at M5 | Must |
 | P52 | Import existing Slack history | — | — | — | Optional, M5 | Nice |
 
@@ -145,10 +147,10 @@ Ids are permanent and never reused.
 
 Context for the adoption question: Convergence competes with what regions already have free.
 
-- **Slack Free:** history visible for 90 days and deleted after a year; one-to-one calls only;
-  10 apps. **Pro** is $7.25 per user a month billed yearly, but **free for nonprofits with 250
-  or fewer members** (85% off above that), through TechSoup verification. Whether each region
-  qualifies is an open question.
+- **Slack:** every F3 region and the nation use the **Free** plan: history visible for 90 days
+  and deleted after a year, one-to-one calls only, up to 10 apps, no workflows. Convergence
+  keeping full history would be a visible gain for Slack regions. (For reference, Slack Pro is
+  free for verified nonprofits with 250 or fewer members, but F3 does not use it.)
 - **Band:** free with ads; ad-free is $1.99 a month; 100 GB extra storage is $33.99 a year.
 
 ## Assessment table template
