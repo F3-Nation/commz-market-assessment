@@ -1,10 +1,12 @@
 # Commz market assessment
 
+**Results site: <https://f3-nation.github.io/commz-market-assessment/>**
+
 F3 Nation is choosing a replacement for the Slack workspaces used for member messaging. This
 repo holds the whole assessment: every option researched, each round of trimming with its
 criteria and results, and the final recommendation.
 
-- **To read the results:** open the published site (GitHub Pages, served from `docs/`), or
+- **To read the results:** open the [published site](https://f3-nation.github.io/commz-market-assessment/) (GitHub Pages, served from `docs/`), or
   browse `docs/index.md` here.
 - **To see where things stand:** read [STATE.md](STATE.md).
 - **To work on the assessment with Claude Code:** start a session in this folder. The
