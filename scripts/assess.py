@@ -244,6 +244,87 @@ def table(headers, rows):
     return "\n".join(out) + "\n"
 
 
+# Sorting and filtering for the all-options page. The page works as a plain table without it.
+OPTIONS_CONTROLS = """<div id="options-controls" markdown="0" style="margin:16px 0;display:none;gap:8px;flex-wrap:wrap;align-items:center">
+<input id="opt-q" type="search" placeholder="Search name, category or reason" aria-label="Search options" style="padding:5px 8px;min-width:260px">
+<select id="opt-track" aria-label="Filter by track"><option value="">All tracks</option></select>
+<select id="opt-category" aria-label="Filter by category"><option value="">All categories</option></select>
+<select id="opt-status" aria-label="Filter by status"><option value="">All statuses</option></select>
+<button id="opt-reset" type="button">Reset</button>
+<span id="opt-count" aria-live="polite"></span>
+</div>
+
+"""
+
+OPTIONS_SCRIPT = """
+<script>
+(function () {
+  var table = document.getElementById('options-table');
+  var box = document.getElementById('options-controls');
+  if (!table || !box || !table.tBodies.length) return;
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  var original = rows.slice();
+  var heads = Array.prototype.slice.call(table.tHead.rows[0].cells);
+  var q = document.getElementById('opt-q');
+  var selects = {1: document.getElementById('opt-track'), 2: document.getElementById('opt-category'),
+                 3: document.getElementById('opt-status')};
+  var count = document.getElementById('opt-count');
+  function text(row, i) { return row.cells[i].textContent.trim(); }
+  Object.keys(selects).forEach(function (i) {
+    var seen = {};
+    rows.forEach(function (r) { seen[text(r, i)] = true; });
+    Object.keys(seen).sort().forEach(function (v) {
+      var o = document.createElement('option'); o.value = v; o.textContent = v; selects[i].appendChild(o);
+    });
+    selects[i].addEventListener('change', apply);
+  });
+  function apply() {
+    var needle = q.value.trim().toLowerCase(), shown = 0;
+    rows.forEach(function (r) {
+      var ok = !needle || r.textContent.toLowerCase().indexOf(needle) !== -1;
+      Object.keys(selects).forEach(function (i) {
+        if (selects[i].value && text(r, i) !== selects[i].value) ok = false;
+      });
+      r.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    count.textContent = 'Showing ' + shown + ' of ' + rows.length;
+  }
+  var sortCol = -1, sortDir = 1;
+  function label() {
+    heads.forEach(function (h, i) {
+      h.textContent = h.getAttribute('data-label') + (i === sortCol ? (sortDir === 1 ? ' \\u25B2' : ' \\u25BC') : '');
+      h.setAttribute('aria-sort', i === sortCol ? (sortDir === 1 ? 'ascending' : 'descending') : 'none');
+    });
+  }
+  function sortBy(i) {
+    sortDir = (i === sortCol) ? -sortDir : 1; sortCol = i;
+    rows.sort(function (a, b) {
+      return sortDir * text(a, i).localeCompare(text(b, i), undefined, {numeric: true, sensitivity: 'base'});
+    });
+    rows.forEach(function (r) { body.appendChild(r); });
+    label();
+  }
+  heads.forEach(function (h, i) {
+    h.setAttribute('data-label', h.textContent.trim());
+    h.style.cursor = 'pointer'; h.style.whiteSpace = 'nowrap'; h.tabIndex = 0;
+    h.title = 'Click to sort';
+    h.addEventListener('click', function () { sortBy(i); });
+    h.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sortBy(i); } });
+  });
+  q.addEventListener('input', apply);
+  document.getElementById('opt-reset').addEventListener('click', function () {
+    q.value = ''; Object.keys(selects).forEach(function (i) { selects[i].value = ''; });
+    rows = original.slice(); rows.forEach(function (r) { body.appendChild(r); });
+    sortCol = -1; sortDir = 1; label(); apply();
+  });
+  box.style.display = 'flex'; label(); apply();
+})();
+</script>
+"""
+
+
 def cmd_build():
     info = require_valid()
     master, by_id = info["master"], info["by_id"]
@@ -308,10 +389,11 @@ def cmd_build():
     # All options page
     page = GENERATED + "# All options and their current status\n\n"
     page += table(["Status", "Options"], [[k, str(v)] for k, v in Counter(r["status"] for r in master).most_common()])
-    page += "\n"
+    page += "\nSearch, filter, or click a column heading to sort.\n\n" + OPTIONS_CONTROLS
     page += table(["Option", "Track", "Category", "Status", "Round decided", "Reason"],
                   [[link(r), TRACK_LABEL[r["track"]], esc(r["category"]), r["status"], r["decided_round"],
                     esc(r["decision_reason"])] for r in sorted(master, key=lambda r: (r["status"] == "eliminated", r["track"], r["name"].lower()))])
+    page += '{: #options-table}\n' + OPTIONS_SCRIPT
     (DOCS / "options.md").write_text(page, encoding="utf-8")
 
     # Index

@@ -52,3 +52,4 @@ None.
 ## Session log
 
 - 2026-12-19: Researched the market, built this repo, recorded round 0.
+- 2026-12-20: Added the site link to the README and search, filter and sort to the all-options page. No assessment work; the next step is unchanged.
