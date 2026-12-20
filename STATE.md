@@ -1,6 +1,6 @@
 # Current state
 
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## Where things stand
 
@@ -53,3 +53,4 @@ None.
 
 - 2026-12-19: Researched the market, built this repo, recorded round 0.
 - 2026-12-20: Added the site link to the README and search, filter and sort to the all-options page. No assessment work; the next step is unchanged.
+- 2026-12-20: Protected `main` and moved all work to pull requests (see CLAUDE.md). No assessment work; the next step is unchanged.
