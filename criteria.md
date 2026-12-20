@@ -96,21 +96,48 @@ How to read it:
 
 #### Messages per day (estimate)
 
-F3's database does not hold chat messages, so this is an estimate from one region.
+F3's database does not hold chat messages, so this is scaled up from one whole region.
 
-- **Sample:** F3 Douglas County (11 AOs, 62 men posting in November, 127 Slack members), 1 to 19
-  December 2026. The `#ao_parker` AO channel had about 39 member messages (including thread
-  replies) alongside 5 backblasts, about 8 messages per backblast. The `#1st_f` region channel had
-  about 31.
-- **Scaled to the nation:** about 640 backblasts a day means roughly 5,000 to 6,000 member
-  messages a day in AO and region channels. Allowing 1.5 to 3 times that for DMs and other
-  channels gives **about 8,000 to 17,000 member messages a day**.
-- **Posts by F3's systems:** about 640 backblasts and 600 preblasts a day, plus reminders, Q
-  lineups and calendars: **about 2,000 to 3,000 a day**.
-- **Total: roughly 10,000 to 20,000 messages a day nationwide**, if every region used Commz,
-  clustered around 5 to 7 AM local time. Reactions are not counted.
-- **Caveats:** one region, two channels, 19 days in winter. A busier or quieter region would
-  move this a lot. A sample from two or three more regions would narrow it.
+**Sample:** every channel in the F3 Douglas County (DOCO) Slack workspace, 1 to 19 December 2026
+(19 days). DOCO has 11 AOs, 62 men posting in November and 127 Slack members. Direct messages
+could not be counted.
+
+| | 19 days | Per day | Per backblast |
+|---|---|---|---|
+| Backblasts | 28 | 1.5 | 1 |
+| Member messages, top level | 148 | 7.8 | 5.3 |
+| Member thread replies | 229 | 12.1 | 8.2 |
+| **All member messages** | **377** | **19.8** | **13.5** |
+| Posts by F3's bot (blasts, Q lineups, calendars, welcomes) | 87 | 4.6 | 3.1 |
+| Reactions | 640 | 33.7 | 22.9 |
+
+The bot's 82 audit lines in a logging channel are left out: they are for admins, not members.
+The busiest member channels were the general chat channel, two AO channels and the leadership
+channel; four channels had no posts at all.
+
+**Scaled to the nation,** two ways:
+
+- *By backblasts:* about 640 backblasts a day nationally × 13.5 = about 8,600 member messages a
+  day.
+- *By active men:* DOCO's 62 posting men wrote 0.32 messages each a day; × 19,300 posting men
+  nationally = about 6,200 a day. DOCO logs fewer backblasts per man than the national average,
+  so this way gives the lower figure.
+
+Adding 25% to 100% for direct messages, which could not be seen:
+
+| Estimate per day, nationwide | Low | High |
+|---|---|---|
+| Member messages in channels | 6,000 | 8,600 |
+| Plus direct messages | 7,500 | 17,000 |
+| Posts by F3's systems | 1,500 | 2,000 |
+| **Total messages** | **9,000** | **19,000** |
+| Reactions | 10,000 | 15,000 |
+
+So plan for **about 10,000 to 20,000 messages and a similar number of reactions a day**, if
+every region used Commz, clustered around 5 to 7 AM local time.
+
+**Caveats:** one region, in winter (activity peaks in August). Other regions can only be sampled
+if the Slack connector is pointed at their workspaces.
 
 ### How the Slackbot uses Slack today
 
