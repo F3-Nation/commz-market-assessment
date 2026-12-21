@@ -91,7 +91,8 @@ wrong, the affected category is redone.
 
 ## Results summary
 
-Not started.
+Provisional: the first pass is done and the second-pass check is under way. Do not rely on these
+results yet.
 
 ## Notes for the next round
 

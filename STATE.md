@@ -21,9 +21,9 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Fill in `rounds/01-hard-requirements/results.csv` following that round's `README.md`. Rows with a
-blank `decision` are the remaining work. Then do the second-pass check, write the results summary
-and ask the user to approve the round.
+Every option in `rounds/01-hard-requirements/results.csv` has a **provisional** decision from the
+first pass. Finish the second-pass check described in that round's `README.md`, correct the
+results, write the results summary, and ask the user to approve the round.
 
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.
