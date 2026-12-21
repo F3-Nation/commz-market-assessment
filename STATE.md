@@ -22,8 +22,7 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Get the user's approval of round 1, including the six rule readings in its `README.md`, and an answer
-on which size to test C17 at (see "Channel size" there). Once approved, set `Status: approved` with name and
+Get the user's approval of round 1, including the six rule readings in its `README.md`. Once approved, set `Status: approved` with name and
 date, run `python3 scripts/assess.py apply 01`, then `build`, and mark pull request 4 ready to merge.
 
 After that, the suggested plan (not yet agreed with the user) is:
@@ -38,8 +37,6 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
-- Test C17 (one channel holds all members) at 30,000 active members or 150,000 accounts? It decides
-  CometChat, Lark, Feishu, grommunio Chat and possibly Sendbird.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -76,4 +73,4 @@ None.
 - 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
 - 2026-12-21: The user agreed C16. Created round 1 with its cutoff criteria and method; nothing assessed yet.
 - 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
-- 2026-12-21: The user required that one channel can hold all of F3's members. Added C17 and cut four options on it.
+- 2026-12-21: The user required that one channel can hold all of F3's members. Added C17, tested at 30,000 active members (the user's choice), and cut four options on it.

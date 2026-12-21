@@ -185,8 +185,10 @@ The full per-option decisions are in `results.csv`.
 
 Every kept product and chat engine was checked; `channel-size.csv` has the limit and source for each.
 
-**Large enough for 30,000 active members, but not shown to reach 150,000 accounts.** These stay in
-for now. Whether they pass depends on which size the user chooses:
+The user set the size at 30,000 monthly active members on 2026-12-21, not every account ever created
+(up to 150,000 in three years).
+
+**Pass, with a known ceiling.** Compare the room to grow in round 2. Sendbird needs a written figure:
 
 | Option | Limit for one channel |
 |---|---|
