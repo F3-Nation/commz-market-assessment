@@ -7,8 +7,8 @@ Last updated: 2026-12-21
 - **Round 0 (research) is complete.** 871 options were catalogued: 344 commercial, 222 open
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
   838 remain in consideration.
-- **Round 1 (hard requirements) is set up but no option has been assessed.** Branch
-  `round-01-hard-requirements`. Its `README.md` awaits the user's agreement.
+- **Round 1 (hard requirements) is in progress** on branch `round-01-hard-requirements`, draft
+  pull request 4. The user agreed its criteria and method on 2026-12-21.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
@@ -21,9 +21,9 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Get the user's agreement on `rounds/01-hard-requirements/README.md`: the "cut when" column, the
-proposed rule for products with no sign of a developer API, and the list of chat engines in the
-`build` track. Then fill in `results.csv`, one category at a time, on the same branch.
+Fill in `rounds/01-hard-requirements/results.csv` following that round's `README.md`. Rows with a
+blank `decision` are the remaining work. Then do the second-pass check, write the results summary
+and ask the user to approve the round.
 
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.

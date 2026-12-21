@@ -32,7 +32,7 @@ Another 16 that are complete chat services or servers, or the developer platform
 ## Cutoff criteria
 
 The requirements were agreed on 2026-12-20 and 2026-12-21; the wording comes from `criteria.md`.
-The "cut when" column is new and needs the user's agreement before any option is assessed. Checks
+The user agreed the "cut when" column on 2026-12-21. Checks
 run in this order, and an option is cut at the first one it fails.
 
 | Id | Criterion | An option is cut when |
@@ -71,10 +71,10 @@ Never a reason to cut:
 5. **When the answer cannot be found,** keep the option and start the reason with "could not
    verify".
 
-### Proposed rule: no sign of a developer API
+### Rule: no sign of a developer API
 
 Most products made only for their own apps never say "we have no API". Under step 5 alone, they
-would all be kept as "could not verify". **Proposed, needs the user's agreement:** cut under C7
+would all be kept as "could not verify". **Agreed by the user on 2026-12-21:** cut under C7
 when all three of these turn up no messaging API, SDK or documented protocol:
 
 1. the product's own website, including its footer and any developer or integrations page;
