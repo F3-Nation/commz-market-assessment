@@ -2,10 +2,14 @@
 
 # All options and their current status
 
+## Totals by status
+
 | Status | Options |
 |---|---|
 | candidate | 838 |
 | eliminated | 33 |
+
+## Every option
 
 Search, filter, or click a column heading to sort.
 

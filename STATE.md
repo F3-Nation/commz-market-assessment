@@ -76,3 +76,4 @@ None.
 - 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.
 - 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
 - 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
+- 2026-12-21: Every site page now has an "On this page" contents list and a "Back to top" link (`scripts/site/head-custom.html`).
