@@ -8,12 +8,12 @@ Last updated: 2026-12-21
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
   838 remain in consideration.
 - **Round 1 (hard requirements) is finished and awaits the user's approval** on branch
-  `round-01-hard-requirements`, draft pull request 4. 492 options cut, 346 kept. Nothing has been
+  `round-01-hard-requirements`, draft pull request 4. 496 options cut, 342 kept. Nothing has been
   applied to `data/options.csv` yet.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- **The hard requirements are agreed (2026-12-21):** C1 to C16 in `criteria.md`, with C2 and C6
+- **The hard requirements are agreed (2026-12-21):** C1 to C17 in `criteria.md`, with C2 and C6
   withdrawn. C14 (data ownership) is flagged for the user, never cut on.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
@@ -23,11 +23,8 @@ Last updated: 2026-12-21
 ## Next step
 
 Get the user's approval of round 1, including the six rule readings in its `README.md`, and an answer
-on whether to add a channel size requirement. Once approved, set `Status: approved` with name and
+on which size to test C17 at (see "Channel size" there). Once approved, set `Status: approved` with name and
 date, run `python3 scripts/assess.py apply 01`, then `build`, and mark pull request 4 ready to merge.
-
-Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
-those products work only through their own apps.
 
 After that, the suggested plan (not yet agreed with the user) is:
 
@@ -41,7 +38,8 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
-- Add a requirement for channel size? See "Notes for the next round" in round 1's `README.md`.
+- Test C17 (one channel holds all members) at 30,000 active members or 150,000 accounts? It decides
+  CometChat, Lark, Feishu, grommunio Chat and possibly Sendbird.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -78,3 +76,4 @@ None.
 - 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
 - 2026-12-21: The user agreed C16. Created round 1 with its cutoff criteria and method; nothing assessed yet.
 - 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
+- 2026-12-21: The user required that one channel can hold all of F3's members. Added C17 and cut four options on it.

@@ -32,7 +32,8 @@ Another 16 that are complete chat services or servers, or the developer platform
 ## Cutoff criteria
 
 The requirements were agreed on 2026-12-20 and 2026-12-21; the wording comes from `criteria.md`.
-The user agreed the "cut when" column on 2026-12-21. Checks
+The user agreed the "cut when" column on 2026-12-21. C17 was added the same day,
+after the first results, and tested on every product and chat engine still in. Checks
 run in this order, and an option is cut at the first one it fails.
 
 | Id | Criterion | An option is cut when |
@@ -48,6 +49,7 @@ run in this order, and an option is cut at the first one it fails.
 | C12 | **Moderation is possible.** F3 can delete any message, handle reported messages (including in private channels) and block a member from contacting another, through the API or built-in tools. Needed for 1.0; extras such as limiting who may use `@channel` can follow. | Messages cannot be deleted by F3, or there is no way to stop one member contacting another. |
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | The vendor allows only one environment, and a second account or server is not possible. |
 | C4 | Handles 30,000 monthly active members and 4,000 connected at once (planning figures from "Size of F3"). | A documented limit is below 30,000 monthly active members or 4,000 connected at once on every plan. |
+| C17 | **One channel can hold all of F3's members.** A single channel can have every F3 member in it, with its normal features. | A documented limit is below 30,000 members, or below 4,000 connected at once, on every plan, and cannot be raised by a setting or contract. |
 | C5 | Can be contracted for or used by a US nonprofit, with English documentation. | It is not sold to or licensed for US organizations, or has no English documentation. |
 
 For app frameworks only:
@@ -93,17 +95,17 @@ wrong, the affected category is redone.
 
 ## Results summary
 
-**492 of the 838 options are cut and 346 go forward.** These results await the user's approval.
+**496 of the 838 options are cut and 342 go forward.** These results await the user's approval.
 
 | Group | Entered | Cut | Kept | Of those kept, main question still open |
 |---|---|---|---|---|
-| Commercial products | 344 | 291 | 53 | 32 |
+| Commercial products | 344 | 293 | 51 | 32 |
 | Open source products | 222 | 160 | 62 | 12 |
-| Chat engines in the build track | 49 | 12 | 37 | 5 |
+| Chat engines in the build track | 49 | 14 | 35 | 5 |
 | App frameworks | 28 | 20 | 8 | 0 |
 | Other building blocks | 195 | 9 | 186 | 1 |
 
-So 152 products and chat engines remain in the running, some of them the same product listed twice.
+So 148 products and chat engines remain in the running, some of them the same product listed twice.
 The other 194 are parts that only matter if F3 builds its own chat.
 
 ### Why options were cut
@@ -117,6 +119,7 @@ The other 194 are parts that only matter if F3 builds its own chat.
 | Missing a core chat feature (C3) | 22 |
 | App framework that does not fit Expo (C16) | 20 |
 | Members would need their own account with the vendor (C8) | 11 |
+| One channel could not hold all of F3's members (C17) | 4 |
 | No English documentation (C5) | 3 |
 | All of F3 could not fit in one team (C15) | 1 |
 | F3 could not remove a member's message (C12) | 1 |
@@ -127,6 +130,7 @@ An option is counted once, under the first reason found. It may fail others too.
 
 - **Slack is cut.** Its API terms do not allow building a replacement for it.
 - **Microsoft Teams is cut.** One team holds at most 1,000 channels; F3 has more than 5,000 AOs.
+- **Twilio, Webex, Zoho Cliq and Liveblocks are cut on channel size (C17).**
 - **Band is cut.** Its API covers posts and albums, not chat.
 - **Kept does not mean good.** This round only asks whether an option could work. Several kept
   options are young, small or awkward fits. Round 2 compares them.
@@ -141,7 +145,6 @@ Nothing was cut for these.
 |---|---|
 | Stream Chat | If its AI moderation is used, its terms let it use customer data to improve its models. |
 | CometChat | Listed plans keep messages for 6 months, and the terms allow deletion after that. |
-| Liveblocks | Its terms allow it to use content to promote its service, with no end date. |
 
 This check is incomplete. Terms were not read for every kept commercial product, so no flag does
 not mean a pass. Where a gap is known, the option's reason says so.
@@ -178,12 +181,33 @@ need the user's agreement with the round:**
 
 The full per-option decisions are in `results.csv`.
 
+### Channel size (C17)
+
+Every kept product and chat engine was checked; `channel-size.csv` has the limit and source for each.
+
+**Large enough for 30,000 active members, but not shown to reach 150,000 accounts.** These stay in
+for now. Whether they pass depends on which size the user chooses:
+
+| Option | Limit for one channel |
+|---|---|
+| CometChat | 100,000 members; unread counts and receipts switch off above 300 |
+| Lark, Feishu | 50,000 members |
+| grommunio Chat | 50,000 active users for the whole server |
+| Sendbird | "Tens of thousands", set by plan. No exact figure is published |
+
+**Pass only because the limit can be raised by contract or setting.** Get a written figure before
+relying on these: TalkJS ("10,000+"), Agora (5,000 by default), ConnectyCube ("250+"), Symphony and
+MangoApps (1,000 by default).
+
+**Not known:** no limit could be confirmed for 54 options, including social.plus, Circle, Whop,
+MirrorFly, Ethora and Weavy. For most self-hosted software, a pass means no limit was found, not that anyone has shown it
+working at F3's size.
+
 ## Notes for the next round
 
-- **Channel size is not covered by any requirement.** Several engines cap how many people one channel
-  can hold: Liveblocks 100 connected at once, ConnectyCube 100 to 250, Twilio 1,000, Agora 1,000 to
-  5,000, ZEGOCLOUD 200 to 2,000, Nexconn 3,000 and Tencent 2,000 to 6,000. Large regions and nationwide
-  channels could exceed these. Ask the user whether to add a requirement.
+- **Large channels lose features by default.** Mattermost turns off `@channel` above 1,000 members and
+  Rocket.Chat turns off all-message notifications above 100. Both are settings. Check this for
+  every finalist, and ask for proof at F3's size.
 - **Time limits:** Agora can recall a message for 7 days and ZEGOCLOUD for 24 hours, which weakens
   moderation. Ably keeps history for at most 365 days.
 - **Separate test environments (C13)** were confirmed for only a few hosted vendors.
@@ -197,7 +221,7 @@ The full per-option decisions are in `results.csv`.
 
 | Entered | Cut | Kept | Kept because it could not be verified | Undecided |
 |---|---|---|---|---|
-| 838 | 492 | 346 | 50 | 0 |
+| 838 | 496 | 342 | 50 | 0 |
 
 ### Cut, by criterion
 
@@ -210,16 +234,18 @@ The full per-option decisions are in `results.csv`.
 | C3 | 22 |
 | C16 | 20 |
 | C8 | 11 |
+| C17 | 4 |
 | C5 | 3 |
 | C15 | 1 |
 | C12 | 1 |
 
-### Options cut (492)
+### Options cut (496)
 
 | Option | Track | Criterion | Reason | Evidence | Checked |
 |---|---|---|---|---|---|
 | [Slack](https://slack.com) | Commercial | C7 | API terms do not allow using the APIs to replicate or compete with Slack's services, which would cover a replacement client. | [source](https://slack.com/terms-of-service/api) | 2026-12-21 |
 | [Microsoft Teams](https://www.microsoft.com/microsoft-teams) | Commercial | C15 | One team holds at most 1,000 channels and 25,000 members; F3 has over 5,000 AO channels, so F3 cannot fit in one team. | [source](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams) | 2026-12-21 |
+| [Webex](https://www.webex.com) | Commercial | C17 | One space or team holds at most 5,000 members, with no way to raise it. | [source](https://help.webex.com/en-us/article/n8vw82eb/Webex-App-Capacities) | 2026-12-21 |
 | [Discord](https://discord.com) | Commercial | C7 | Consumer chat app; its Social SDK is for games and does not support web, and its bot API needs members to use Discord's own app. | [source](https://discord.com/developers/social-sdk) | 2026-12-21 |
 | [Root](https://rootapp.com) | Commercial | C7 | Community chat app; its developer platform only runs apps and bots inside Root's own client. | [source](https://www.rootapp.com/developer-terms-of-service) | 2026-12-21 |
 | [Pumble](https://pumble.com) | Commercial | C7 | Service terms do not allow using the service to produce a substantially similar product, which would cover a replacement chat client. | [source](https://cake.com/terms) | 2026-12-21 |
@@ -227,6 +253,7 @@ The full per-option decisions are in `results.csv`.
 | [Flock](https://www.flock.com) | Commercial | C10 | The API can send and fetch messages, but its method list has no way to edit or delete one. | [source](https://docs.flock.com/) | 2026-12-21 |
 | [Ryver](https://ryver.com) | Commercial | C10 | The documented API creates messages, teams and memberships, but shows no way to edit or delete a message. | [source](https://api.ryver.com/ryvrest_api_examples.html) | 2026-12-21 |
 | [Twist](https://twist.com) | Commercial | C1 | The site no longer offers sign-up, points new customers to Todoist Comms, and says Twist closes on March 1, 2027. | [source](https://twist.com/pricing) | 2026-12-21 |
+| [Zoho Cliq](https://www.zoho.com/cliq/) | Commercial | C17 | One channel holds at most 20,000 members, on the top two plans. | [source](https://www.zoho.com/cliq/pricing) | 2026-12-21 |
 | [Zoho Connect](https://www.zoho.com/connect/) | Commercial | C7 | Intranet product; its API covers posts, groups, tasks, events and manuals, not chat messaging. | [source](https://www.zoho.com/connect/api/introduction.html) | 2026-12-21 |
 | [Brosix](https://www.brosix.com) | Commercial | C7 | Team messenger; its API only sends one-way notifications into Brosix. | [source](https://www.brosix.com/integrations/) | 2026-12-21 |
 | [Rock](https://rock.so) | Commercial | C9 | The public API only creates messages, tasks and notes through a bot in one space; it cannot create spaces or manage members. | [source](https://www.rock.so/public-api) | 2026-12-21 |
@@ -669,10 +696,12 @@ The full per-option decisions are in `results.csv`.
 | [OpenTalk](https://opentalk.eu) | Open source | C10 | Meeting chat can be sent and its history cleared, but there is no documented command to edit or delete a single message. | [source](https://docs.opentalk.eu/developer/controller/signaling/chat) | 2026-12-21 |
 | [MiroTalk](https://sfu.mirotalk.com) | Open source | C7 | Video conferencing; its REST API lists, creates and ends meetings and issues join links and tokens, not messages. | [source](https://docs.mirotalk.com/mirotalk-sfu/api/) | 2026-12-21 |
 | [plugNmeet](https://www.plugnmeet.org) | Open source | C7 | Web conferencing used through its own client; the server API manages rooms, tokens and recordings, not messages. | [source](https://www.plugnmeet.org/docs/api/intro) | 2026-12-21 |
+| [Twilio Conversations](https://www.twilio.com/en-us/messaging/apis/conversations-api) | Build ourselves | C17 | One conversation holds at most 1,000 members, with no way to raise it. | [source](https://www.twilio.com/docs/conversations-classic/conversations-limits) | 2026-12-21 |
 | [Vonage Conversation API](https://developer.vonage.com/en/conversation/overview) | Build ourselves | C1 | Vonage discontinued In-App Messaging for all customers on 2026-04-30. | [source](https://developer.vonage.com/en/legacy-client-sdk/in-app-messaging/overview) | 2026-12-21 |
 | [Easemob](https://www.easemob.com) | Build ourselves | C5 | Current developer docs are in Chinese only; the English address serves the same Chinese pages. | [source](https://doc.easemob.com/en/) | 2026-12-21 |
 | [Photon Chat](https://www.photonengine.com/chat) | Build ourselves | C9 | Channels are created when clients subscribe; docs show outgoing webhooks but no server API to create channels or manage members. | [source](https://doc.photonengine.com/chat/current/reference/webhooks) | 2026-12-21 |
 | [MinChat](https://www.minchat.io) | Build ourselves | C1 | The domain now shows a registrar parking page and the docs are offline; last SDK release was 2025-09-12. | [source](https://www.minchat.io/) | 2026-12-21 |
+| [Liveblocks](https://liveblocks.io) | Build ourselves | C17 | One room allows at most 100 people connected at once on its top plan; F3 expects up to 4,000. | [source](https://liveblocks.io/docs/platform/limits) | 2026-12-21 |
 | [Velt](https://velt.dev) | Build ourselves | C7 | Commenting and review SDK for documents on the web; its full docs describe no React Native or mobile client. | [source](https://velt.dev/docs/get-started/overview) | 2026-12-21 |
 | [SuperViz](https://www.superviz.com) | Build ourselves | C1 | The company's site says SuperViz is closing; last release and commit were on 2025-03-10. | [source](https://www.superviz.com/) | 2026-12-21 |
 | [Infobip](https://www.infobip.com) | Build ourselves | C9 | Live Chat connects customers with support agents; no API to create member channels or add and remove members. | [source](https://www.infobip.com/docs/live-chat) | 2026-12-21 |
@@ -711,14 +740,12 @@ The full per-option decisions are in `results.csv`.
 | [Campfire source](https://github.com/basecamp/once-campfire) | Build ourselves | C9 | The API lets bots post, edit, delete and react to messages in rooms; it has no calls to create rooms or manage members. | [source](https://github.com/basecamp/once-campfire/blob/main/config/routes.rb) | 2026-12-21 |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Build ourselves | C9 | Customer support desk; its APIs manage contact-to-agent conversations, not channels with member lists. | [source](https://developers.chatwoot.com/api-reference/introduction.md) | 2026-12-21 |
 
-### Options kept (346)
+### Options kept (342)
 
 | Option | Decision | Track | Category | Reason | Evidence |
 |---|---|---|---|---|---|
 | [Google Chat](https://workspace.google.com/products/chat/) | keep | Commercial | Team chat (Slack-style) | Chat API acts as the signed-in member for spaces, messages, threads, reactions, edits and events, and policy allows apps that read and send; could not verify: account creation and SSO pages not opened. | [source](https://developers.google.com/workspace/workspace-api-user-data-developer-policy) |
 | [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | keep | Commercial | Team chat (Slack-style) | SCIM creates SSO users and the account-level API reads, sends, edits and deletes chat as any member, with webhooks; could not verify: whether API terms on storing copied data limit exports. | [source](https://developers.zoom.us/docs/api/chat/) |
-| [Webex](https://www.webex.com) | keep | Commercial | Team chat (Slack-style) | Member accounts through the People API with SSO, OAuth tokens read and send as the member, with threads and webhooks; could not verify: emoji reactions through the API. | [source](https://developer.webex.com/terms-of-service) |
-| [Zoho Cliq](https://www.zoho.com/cliq/) | keep | Commercial | Team chat (Slack-style) | REST API v3 acts for each member through OAuth for channels, chats and messages; could not verify: member accounts created by server and sign-in through an outside login. | [source](https://www.zoho.com/cliq/help/restapi/v3/introduction/) |
 | [Troop Messenger](https://www.troopmessenger.com) | keep | Commercial | Team chat (Slack-style) | Chat API and SDK create users and groups from the back end, with real-time events, edit, recall, push, SAML and self-hosting; could not verify: emoji reactions and message threads. | [source](https://www.troopmessenger.com/chat-api) |
 | [Fleep](https://fleep.io) | keep | Commercial | Team chat (Slack-style) | could not verify: access, as the API that creates accounts and issues member tickets is open to approved customers only, and no thread endpoint was seen; messages, edits, members and polling are covered. | [source](https://fleep.io/fleepapi/ref-paas.html) |
 | [Convo](https://www.convo.com) | keep | Commercial | Team chat (Slack-style) | could not verify: API coverage; the product has chat and issues API keys, and a third-party connector allows general API calls, but no public API reference was found. | [source](https://apps.make.com/convo) |
@@ -731,9 +758,9 @@ The full per-option decisions are in `results.csv`.
 | [ArmorText](https://armortext.com) | keep | Commercial | Secure and enterprise messengers | could not verify: API coverage; the vendor advertises two-way integrations through its Secure Gateway but publishes no API reference. |  |
 | [Olvid](https://olvid.io) | keep | Commercial | Secure and enterprise messengers | could not verify: whether its self-hosted daemon, documented for bots, may host every member's profile at F3's size; its API manages groups and sends, edits and deletes messages as a hosted profile. | [source](https://doc.bot.olvid.io/en/stable/glossary.html) |
 | [Citadel Team](https://www.citadel.team) | keep | Commercial | Secure and enterprise messengers | could not verify: API coverage; the vendor describes a Matrix-based service with secure APIs for business tools, but no public API reference was found. |  |
-| [Rainbow](https://www.openrainbow.com) | keep | Commercial | Secure and enterprise messengers | Current SDKs cover user creation, SSO settings, group bubbles, members and messages; could not verify: emoji reactions and threads. | [source](https://unpkg.com/rainbow-node-sdk@2.42.0-lts.12/lib/services/AdminService.d.ts) |
+| [Rainbow](https://www.openrainbow.com) | keep | Commercial | Secure and enterprise messengers | Current SDKs cover user creation, SSO settings, group bubbles, members and messages; could not verify: emoji reactions and threads; a group chat limit of 300 people. | [source](https://unpkg.com/rainbow-node-sdk@2.42.0-lts.12/lib/services/AdminService.d.ts) |
 | [Infomaniak kChat](https://www.infomaniak.com/en/ksuite/kchat) | keep | Commercial | Secure and enterprise messengers | The vendor's own connector reads history, posts, replies in threads, reacts and sends DMs with a member token; could not verify: tokens issued by F3's server, edit and delete, and API terms. | [source](https://github.com/Infomaniak/mcp-server-kchat) |
-| [Beekeeper](https://www.beekeeper.io) | keep | Commercial | Frontline and employee communication apps | Chat API creates group chats, manages members, posts/edits/moderates; server creates users and login tokens; could not verify: reading message history, reactions, threads, member API tokens, contract terms | [source](https://api.lumapps.com/docs/beekeeper-api/e6ae5556d518b-create-a-new-group-chat) |
+| [Beekeeper](https://www.beekeeper.io) | keep | Commercial | Frontline and employee communication apps | Chat API creates group chats, manages members, posts/edits/moderates; server creates users and login tokens; could not verify: reading message history, reactions, threads, member API tokens, contract terms; a group chat limit of 260 people. | [source](https://api.lumapps.com/docs/beekeeper-api/e6ae5556d518b-create-a-new-group-chat) |
 | [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | keep | Commercial | Frontline and employee communication apps | could not verify: live group channels and sign-in through F3's own login; Microsoft's API creates communities and adds and removes their members. | [source](https://learn.microsoft.com/en-us/graph/api/resources/engagement-api-overview?view=graph-rest-1.0) |
 | [MangoApps](https://www.mangoapps.com) | keep | Commercial | Frontline and employee communication apps | API covers rooms, members, DMs, threads, reactions, edit, delete and live updates, with SSO token exchange; could not verify: account creation by API and whether the competing-product term affects F3. | [source](https://www.mangoapps.com/api-docs/openapi.yaml) |
 | [Jostle](https://jostle.me) | keep | Commercial | Frontline and employee communication apps | could not verify: changing who is in an existing discussion; its API creates discussions and posts messages, and manages users and groups. | [source](https://api.jostle.me/llms.txt) |
@@ -743,8 +770,8 @@ The full per-option decisions are in `results.csv`.
 | [WorkJam](https://www.workjam.com) | keep | Commercial | Frontline and employee communication apps | could not verify: documentation and support need a login; search found no public API documentation. | [source](https://docs.workjam.com/) |
 | [iTacit](https://www.itacit.com) | keep | Commercial | Frontline and employee communication apps | could not verify: advertises an open API and has messaging, but no public reference or help center could be read. | [source](https://itacit.com/integrations/) |
 | [Keephub](https://www.keephub.io) | keep | Commercial | Frontline and employee communication apps | could not verify: advertises full API access and webhooks and has chat, but publishes no reference. | [source](https://www.keephub.io/oplossingen/integraties) |
-| [Lark](https://www.larksuite.com) | keep | Commercial | Regional team chat | Server API creates members, and OAuth tokens let an app read, send and react as the member; could not verify: real-time delivery of chats without the bot, and API terms. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) |
-| [Feishu](https://www.feishu.cn) | keep | Commercial | Regional team chat | Shares its API with Lark: members created by server, and OAuth tokens to read, send and react as the member; could not verify: real-time member chats, API terms and availability to a US nonprofit. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) |
+| [Lark](https://www.larksuite.com) | keep | Commercial | Regional team chat | Server API creates members, and OAuth tokens let an app read, send and react as the member; could not verify: real-time delivery of chats without the bot, and API terms; one group holds at most 50,000 members. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) |
+| [Feishu](https://www.feishu.cn) | keep | Commercial | Regional team chat | Shares its API with Lark: members created by server, and OAuth tokens to read, send and react as the member; could not verify: real-time member chats, API terms and availability to a US nonprofit; one group holds at most 50,000 members. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) |
 | [WeCom](https://work.weixin.qq.com) | keep | Commercial | Regional team chat | could not verify: official developer documentation could not be read, so sending as a member from another app is unconfirmed. |  |
 | [Swit](https://swit.io) | keep | Commercial | Regional team chat | SCIM creates accounts, and OAuth user tokens carry message permissions; could not verify: edit and delete, real-time events, API terms, and current upkeep (mobile app last updated May 2025). | [source](https://help.swit.io/docs/administration/provisioning?lang=en) |
 | [Wimi](https://www.wimi-teamwork.com) | keep | Commercial | Regional team chat | Public API creates channels, manages members and users, posts/edits/deletes, loads history, reactions and mentions; could not verify: threaded replies, deleting others' messages, contract terms | [source](https://pegasus.wimi.pro/wapi-doc-api) |
@@ -784,7 +811,7 @@ The full per-option decisions are in `results.csv`.
 | [Databag](https://github.com/balzack/databag) | keep | Open source | Team chat (Slack-style) | Admin API creates accounts and login tokens, and a host account adds and removes channel members; could not verify: whether one host account can manage tens of thousands of members. | [source](https://github.com/balzack/databag/blob/HEAD/doc/api.oa3) |
 | [Tinode](https://tinode.co) | keep | Open source | Team chat (Slack-style) | Documented API covers accounts, group topics, members and structured messages, with custom sign-in and push. | [source](https://github.com/tinode/chat/blob/HEAD/docs/API.md) |
 | [Carbonio CE](https://github.com/zextras/carbonio-ws-collaboration-ce) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can edit or delete messages and sign members in; the REST API covers rooms and members, with messages sent over XMPP. | [source](https://github.com/zextras/carbonio-ws-collaboration-ce) |
-| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | keep | Open source | Team chat (Slack-style) | Mattermost-based server that keeps its API for channels, members, posts and users, with a raised user limit. | [source](https://github.com/grommunio/grommunio-chat) |
+| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | keep | Open source | Team chat (Slack-style) | Mattermost-based server that keeps its API for channels, members, posts and users, with a raised user limit. Hard limit of 50,000 active users for the whole server. | [source](https://github.com/grommunio/grommunio-chat) |
 | [OpenIM](https://github.com/openimsdk/open-im-server) | keep | Open source | Team chat (Slack-style) | Server API covers user tokens, groups, members, blocking, sending and deleting messages; could not verify: message editing in the open-source edition, which the documentation lists as an enterprise feature. | [source](https://github.com/openimsdk/open-im-server/blob/HEAD/internal/api/router.go) |
 | [WuKongIM](https://github.com/WuKongIM/WuKongIM) | keep | Open source | Team chat (Slack-style) | English API covers tokens, channels, members, sending bans, messages, message replacement and webhooks; could not verify: a delete call, though a message's content can be replaced. | [source](https://docs.githubim.com/en/api/product-http/messages/updateMessage) |
 | [Teamgram](https://github.com/teamgram/teamgram-server) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3 can get the enterprise edition and control it by server; channels, reactions, bots and push are not in the free edition. | [source](https://github.com/teamgram/teamgram-server/blob/HEAD/specs/roadmap.md) |
@@ -831,11 +858,10 @@ The full per-option decisions are in `results.csv`.
 | [Session](https://getsession.org) | keep | Open source | Peer-to-peer and privacy messengers | could not verify: threads, sign-in at F3's size and prompt delivery; F3 could run a community server with room, member and message APIs, but clients must poll it for new messages. | [source](https://github.com/session-foundation/session-pysogs/blob/HEAD/sogs/routes/messages.py) |
 | [SimpleX Chat](https://simplex.chat) | keep | Open source | Peer-to-peer and privacy messengers | could not verify: threaded replies (only quotes found) and running thousands of member profiles on F3's server; its command API does create profiles and groups, add and remove members, and edit, delete and react. | [source](https://github.com/simplex-chat/simplex-chat/blob/stable/bots/api/COMMANDS.md) |
 | [Stream Chat](https://getstream.io/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: if its AI moderation is used, the terms let Stream use customer data to improve its models. Otherwise passes: Expo SDK, server API, webhooks, user blocking, channel export; no limit on channel members. | [source](https://getstream.io/legal/) |
-| [Sendbird Chat](https://sendbird.com/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Server API covers members, messages, deletion, blocking and webhooks; ordinary groups hold 100 (300 on dedicated servers), Supergroups tens of thousands by plan. Terms allow lasting use of de-identified data. | [source](https://sendbird.com/docs/chat/platform-api/v3/channel/channel-overview) |
-| [CometChat](https://www.cometchat.com) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: listed plans keep messages 6 months, and the terms allow deletion after that unless agreed otherwise. Otherwise passes: React Native, delete, block and webhooks; groups to 100,000 (300 with receipts and unread counts). | [source](https://www.cometchat.com/legal-terms-of-service) |
+| [Sendbird Chat](https://sendbird.com/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Server API covers members, messages, deletion, blocking and webhooks; ordinary groups hold 100 (300 on dedicated servers), Supergroups tens of thousands by plan. Terms allow lasting use of de-identified data. Exact Supergroup limit is not published. | [source](https://sendbird.com/docs/chat/platform-api/v3/channel/channel-overview) |
+| [CometChat](https://www.cometchat.com) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: listed plans keep messages 6 months, and the terms allow deletion after that unless agreed otherwise. Otherwise passes: React Native, delete, block and webhooks; groups to 100,000 (300 with receipts and unread counts). One group holds at most 100,000 members. | [source](https://www.cometchat.com/legal-terms-of-service) |
 | [PubNub Chat](https://www.pubnub.com/products/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | Chat SDK runs in React Native; server-side access tokens, mute and ban per channel, message deletion, mobile push and webhooks for new messages; customer keeps ownership. Blocking one member is done by withholding channel access. | [source](https://www.pubnub.com/docs/chat/chat-sdk/build/features/users/moderation.md) |
 | [TalkJS](https://talkjs.com) | keep | Build ourselves | Commercial chat SDKs and APIs | REST API posts, edits and deletes as a member with custom data; webhooks; separate test and live modes; F3 enforces blocks through conversation access; 300 per conversation on Growth, 10,000+ on Enterprise. | [source](https://talkjs.com/docs/features/moderation.md) |
-| [Twilio Conversations](https://www.twilio.com/en-us/messaging/apis/conversations-api) | keep | Build ourselves | Commercial chat SDKs and APIs | Now named Conversations (classic); no closure to new customers found and the SDK was updated 2026-12-18. API sets author and custom data, deletes messages, sends webhooks; roles control who can start chats. Limits: 1,000 people per conversation, 1,000 conversations each. | [source](https://www.twilio.com/docs/conversations-classic/conversations-limits) |
 | [Agora Chat](https://www.agora.io/en/products/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API sends as a member, edits and recalls messages (recall within 7 days only); webhooks; groups 1,000 on Pro, 5,000 on Enterprise. Terms give Agora a broad licence to content, though users keep ownership. | [source](https://docs.agora.io/en/api-reference/api-ref/im/message-management.md) |
 | [social.plus](https://www.social.plus) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API for channels, members and messages; reporting, member blocking, webhooks and push settings; up to 50 separate applications; terms bar other uses of content without consent. could not verify: a channel member limit. | [source](https://learn.social.plus/analytics-and-moderation/social+-portal/application-management.md) |
 | [Weavy](https://www.weavy.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Published API covers members, tokens, messages with metadata, deletion, reports, blocks and webhooks, so F3's app can work through F3's server; block only silences the sender for the blocker. could not verify: realtime client for React Native, and data ownership terms (none found). | [source](https://docs.weavy.com/reference/api/blocks) |
@@ -852,7 +878,6 @@ The full per-option decisions are in `results.csv`.
 | [Ably Chat](https://ably.com/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK and REST API with edits, deletes, reactions and metadata; webhooks. F3 grants access by token, which also enforces blocks; deleted messages stay hidden in history, which lasts 365 days at most on listed plans. | [source](https://ably.com/docs/chat/moderation.md) |
 | [Ethora](https://ethora.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK works with Expo; API creates rooms, members and posts as a user; webhooks, reports, blocking and a moderation queue that deletes; open XMPP protocol. could not verify: a direct server call to edit or delete any message, and room size limit. | [source](https://ethora.com/chat-sdk/docs/rest-api/) |
 | [ChatKitty](https://www.chatkitty.com) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: current API documentation. Still sold in 2026, now as a container F3 can host; older API reference shows adding members, posting for a user and deleting messages but no server edit; site lists blocking, reporting and webhooks. | [source](https://hexdocs.pm/chatkitty_platform_sdk/ChatKitty.Api.Channels.html) |
-| [Liveblocks](https://liveblocks.io) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: terms allow perpetual use of content to promote or advertise the service. Otherwise passes: server API posts, edits and deletes feed messages, and F3 sets room access. Limit of 100 people connected per room on the top plan. | [source](https://liveblocks.io/terms) |
 | [NetEase Yunxin IM](https://www.netease.im) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: server posting, membership and US terms (site and docs refused connections). React Native SDK was updated 2026-11-25; search results show some English guides and a server recall call. | [source](https://registry.npmjs.org/@yxim/nim-rn-sdk-ng) |
 | [Apphitect](https://www.apphitect.ae) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: what its API covers (no public documentation found). Still sold, with 2026 blog posts; site lists groups, member blocking, push and self-hosting, and its feature page refers to MirrorFly's server. | [source](https://www.apphitect.ae/chat-features.php) |
 | [matrix-js-sdk](https://github.com/matrix-org/matrix-js-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/matrix-org/matrix-js-sdk/releases/tag/v45.4.0) |
@@ -1070,7 +1095,7 @@ The full per-option decisions are in `results.csv`.
 | [Microsoft Teams](https://www.microsoft.com/microsoft-teams) | cut |
 | [Google Chat](https://workspace.google.com/products/chat/) | keep |
 | [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | keep |
-| [Webex](https://www.webex.com) | keep |
+| [Webex](https://www.webex.com) | cut |
 | [Discord](https://discord.com) | cut |
 | [Root](https://rootapp.com) | cut |
 | [Pumble](https://pumble.com) | cut |
@@ -1078,7 +1103,7 @@ The full per-option decisions are in `results.csv`.
 | [Flock](https://www.flock.com) | cut |
 | [Ryver](https://ryver.com) | cut |
 | [Twist](https://twist.com) | cut |
-| [Zoho Cliq](https://www.zoho.com/cliq/) | keep |
+| [Zoho Cliq](https://www.zoho.com/cliq/) | cut |
 | [Zoho Connect](https://www.zoho.com/connect/) | cut |
 | [Troop Messenger](https://www.troopmessenger.com) | keep |
 | [Brosix](https://www.brosix.com) | cut |
@@ -1637,7 +1662,7 @@ The full per-option decisions are in `results.csv`.
 | [CometChat](https://www.cometchat.com) | keep |
 | [PubNub Chat](https://www.pubnub.com/products/chat/) | keep |
 | [TalkJS](https://talkjs.com) | keep |
-| [Twilio Conversations](https://www.twilio.com/en-us/messaging/apis/conversations-api) | keep |
+| [Twilio Conversations](https://www.twilio.com/en-us/messaging/apis/conversations-api) | cut |
 | [Agora Chat](https://www.agora.io/en/products/chat/) | keep |
 | [social.plus](https://www.social.plus) | keep |
 | [Weavy](https://www.weavy.com) | keep |
@@ -1658,7 +1683,7 @@ The full per-option decisions are in `results.csv`.
 | [Ethora](https://ethora.com) | keep |
 | [MinChat](https://www.minchat.io) | cut |
 | [ChatKitty](https://www.chatkitty.com) | keep |
-| [Liveblocks](https://liveblocks.io) | keep |
+| [Liveblocks](https://liveblocks.io) | cut |
 | [Velt](https://velt.dev) | cut |
 | [SuperViz](https://www.superviz.com) | cut |
 | [Infobip](https://www.infobip.com) | cut |

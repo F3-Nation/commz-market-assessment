@@ -30,7 +30,8 @@ Another 16 that are complete chat services or servers, or the developer platform
 ## Cutoff criteria
 
 The requirements were agreed on 2026-12-20 and 2026-12-21; the wording comes from `criteria.md`.
-The user agreed the "cut when" column on 2026-12-21. Checks
+The user agreed the "cut when" column on 2026-12-21. C17 was added the same day,
+after the first results, and tested on every product and chat engine still in. Checks
 run in this order, and an option is cut at the first one it fails.
 
 | Id | Criterion | An option is cut when |
@@ -46,6 +47,7 @@ run in this order, and an option is cut at the first one it fails.
 | C12 | **Moderation is possible.** F3 can delete any message, handle reported messages (including in private channels) and block a member from contacting another, through the API or built-in tools. Needed for 1.0; extras such as limiting who may use `@channel` can follow. | Messages cannot be deleted by F3, or there is no way to stop one member contacting another. |
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | The vendor allows only one environment, and a second account or server is not possible. |
 | C4 | Handles 30,000 monthly active members and 4,000 connected at once (planning figures from "Size of F3"). | A documented limit is below 30,000 monthly active members or 4,000 connected at once on every plan. |
+| C17 | **One channel can hold all of F3's members.** A single channel can have every F3 member in it, with its normal features. | A documented limit is below 30,000 members, or below 4,000 connected at once, on every plan, and cannot be raised by a setting or contract. |
 | C5 | Can be contracted for or used by a US nonprofit, with English documentation. | It is not sold to or licensed for US organizations, or has no English documentation. |
 
 For app frameworks only:
@@ -91,17 +93,17 @@ wrong, the affected category is redone.
 
 ## Results summary
 
-**492 of the 838 options are cut and 346 go forward.** These results await the user's approval.
+**496 of the 838 options are cut and 342 go forward.** These results await the user's approval.
 
 | Group | Entered | Cut | Kept | Of those kept, main question still open |
 |---|---|---|---|---|
-| Commercial products | 344 | 291 | 53 | 32 |
+| Commercial products | 344 | 293 | 51 | 32 |
 | Open source products | 222 | 160 | 62 | 12 |
-| Chat engines in the build track | 49 | 12 | 37 | 5 |
+| Chat engines in the build track | 49 | 14 | 35 | 5 |
 | App frameworks | 28 | 20 | 8 | 0 |
 | Other building blocks | 195 | 9 | 186 | 1 |
 
-So 152 products and chat engines remain in the running, some of them the same product listed twice.
+So 148 products and chat engines remain in the running, some of them the same product listed twice.
 The other 194 are parts that only matter if F3 builds its own chat.
 
 ### Why options were cut
@@ -115,6 +117,7 @@ The other 194 are parts that only matter if F3 builds its own chat.
 | Missing a core chat feature (C3) | 22 |
 | App framework that does not fit Expo (C16) | 20 |
 | Members would need their own account with the vendor (C8) | 11 |
+| One channel could not hold all of F3's members (C17) | 4 |
 | No English documentation (C5) | 3 |
 | All of F3 could not fit in one team (C15) | 1 |
 | F3 could not remove a member's message (C12) | 1 |
@@ -125,6 +128,7 @@ An option is counted once, under the first reason found. It may fail others too.
 
 - **Slack is cut.** Its API terms do not allow building a replacement for it.
 - **Microsoft Teams is cut.** One team holds at most 1,000 channels; F3 has more than 5,000 AOs.
+- **Twilio, Webex, Zoho Cliq and Liveblocks are cut on channel size (C17).**
 - **Band is cut.** Its API covers posts and albums, not chat.
 - **Kept does not mean good.** This round only asks whether an option could work. Several kept
   options are young, small or awkward fits. Round 2 compares them.
@@ -139,7 +143,6 @@ Nothing was cut for these.
 |---|---|
 | Stream Chat | If its AI moderation is used, its terms let it use customer data to improve its models. |
 | CometChat | Listed plans keep messages for 6 months, and the terms allow deletion after that. |
-| Liveblocks | Its terms allow it to use content to promote its service, with no end date. |
 
 This check is incomplete. Terms were not read for every kept commercial product, so no flag does
 not mean a pass. Where a gap is known, the option's reason says so.
@@ -176,12 +179,33 @@ need the user's agreement with the round:**
 
 The full per-option decisions are in `results.csv`.
 
+### Channel size (C17)
+
+Every kept product and chat engine was checked; `channel-size.csv` has the limit and source for each.
+
+**Large enough for 30,000 active members, but not shown to reach 150,000 accounts.** These stay in
+for now. Whether they pass depends on which size the user chooses:
+
+| Option | Limit for one channel |
+|---|---|
+| CometChat | 100,000 members; unread counts and receipts switch off above 300 |
+| Lark, Feishu | 50,000 members |
+| grommunio Chat | 50,000 active users for the whole server |
+| Sendbird | "Tens of thousands", set by plan. No exact figure is published |
+
+**Pass only because the limit can be raised by contract or setting.** Get a written figure before
+relying on these: TalkJS ("10,000+"), Agora (5,000 by default), ConnectyCube ("250+"), Symphony and
+MangoApps (1,000 by default).
+
+**Not known:** no limit could be confirmed for 54 options, including social.plus, Circle, Whop,
+MirrorFly, Ethora and Weavy. For most self-hosted software, a pass means no limit was found, not that anyone has shown it
+working at F3's size.
+
 ## Notes for the next round
 
-- **Channel size is not covered by any requirement.** Several engines cap how many people one channel
-  can hold: Liveblocks 100 connected at once, ConnectyCube 100 to 250, Twilio 1,000, Agora 1,000 to
-  5,000, ZEGOCLOUD 200 to 2,000, Nexconn 3,000 and Tencent 2,000 to 6,000. Large regions and nationwide
-  channels could exceed these. Ask the user whether to add a requirement.
+- **Large channels lose features by default.** Mattermost turns off `@channel` above 1,000 members and
+  Rocket.Chat turns off all-message notifications above 100. Both are settings. Check this for
+  every finalist, and ask for proof at F3's size.
 - **Time limits:** Agora can recall a message for 7 days and ZEGOCLOUD for 24 hours, which weakens
   moderation. Ably keeps history for at most 365 days.
 - **Separate test environments (C13)** were confirmed for only a few hosted vendors.
