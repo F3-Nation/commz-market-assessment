@@ -1,6 +1,6 @@
 # Current state
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Where things stand
 
@@ -8,27 +8,40 @@ Last updated: 2026-12-20
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
   838 remain in consideration.
 - No trimming round has started.
-- `criteria.md` is a draft. F3 has not yet agreed its requirements.
+- **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
+  F3's own app (codename Convergence, built with Expo), not a separate app for members. No
+  interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
+- **The hard requirements are agreed (2026-12-21):** C1 to C15 in `criteria.md`, with C2 and C6
+  withdrawn. C14 (data ownership) is flagged for the user, never cut on.
+- The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
+  reviews each option's cost (W2) and effort to run (W3) instead.
+- `parity.md` (draft) lists 58 features with draft priorities and target releases, for weighted
+  criterion W1. The user is reviewing the priorities. Round 1 does not need them.
 
 ## Next step
 
-Agree F3's requirements with the user and write them into `criteria.md`. The open questions are
-listed there. Do not start round 1 until the hard requirements are agreed.
+Once the pull request that agreed the requirements is merged, start round 1 on a new branch from
+`main`: `python3 scripts/assess.py new-round hard-requirements`. Write its `README.md` first
+(cutoff criteria, method, and which `build` rows count as chat engines) and get the user's
+agreement, including a yes or no on C16, before assessing anything.
+
+Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
+those products work only through their own apps.
 
 After that, the suggested plan (not yet agreed with the user) is:
 
 1. **Round 1, hard requirements.** Cut anything that fails a must-have or is abandoned. Expect
    this to remove most of the list.
-2. **Round 2, fit.** Score the survivors against the weighted criteria; cut the weak ones.
+2. **Round 2, fit.** Score the survivors on parity (W1) and record cost (W2) and effort to run
+   (W3) for the user to review; cut the weak ones.
 3. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
    at F3's scale, and pick the short list for leadership.
 4. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
 
 ## Open questions for the user
 
-- How should the `build` track be handled? Its 272 entries are building blocks, not finished
-  options. The default in `CLAUDE.md` is to carry them through round 1 untouched and compare two
-  or three complete build approaches against the surviving products later. Confirm or change.
+- Agree C16, which would cut the app frameworks that do not work with Expo? The 28 app frameworks
+  are kept until it is agreed.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -54,3 +67,12 @@ None.
 - 2026-12-19: Researched the market, built this repo, recorded round 0.
 - 2026-12-20: Added the site link to the README and search, filter and sort to the all-options page. No assessment work; the next step is unchanged.
 - 2026-12-20: Protected `main` and moved all work to pull requests (see CLAUDE.md). No assessment work; the next step is unchanged.
+- 2026-12-20: Read the Convergence planning documents and the Slackbot; recorded the engine-only scope; drafted Facts and hard requirements in `criteria.md` (not agreed).
+- 2026-12-20: Measured F3's size and growth from read-only production database queries and estimated message volume from the DOCO Slack workspace; added to Facts in `criteria.md`.
+- 2026-12-20: Added a second region (Front Range) to the message-volume sample; estimate is about 10,000 messages and 10,000 reactions a day, up to 20,000 each.
+- 2026-12-20: Added `parity.md` (Slack and Band feature checklist) and weighted criterion W1 for parity; build now publishes it.
+- 2026-12-21: Removed the deadline question from Facts at the user's direction; timing will come from a later "1.0 release plan" for leadership.
+- 2026-12-21: Withdrew C6 (budget ceiling); added W2 (cost), W3 (effort to run) and C14 (data ownership, flag only), with cost and effort tables in `assessments/README.md`.
+- 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.
+- 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
+- 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.

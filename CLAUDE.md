@@ -12,7 +12,7 @@ this repo are the only source of truth.** Never rely on anything that is not wri
    `main`.
 2. Run `python3 scripts/assess.py status`.
 3. Read `STATE.md`. It says what is done, what is in progress, and the single next step.
-4. Read `criteria.md`.
+4. Read `criteria.md` (and `parity.md` once rounds use weighted criteria).
 5. If a round is in progress, read that round's `README.md`.
 
 Do not read `rounds/00-research/source-list.md` or the `docs/` folder to find out where things
@@ -57,6 +57,7 @@ published when the user merges.
 |---|---|---|
 | `STATE.md` | Current state and the next step | You, at the end of every session |
 | `criteria.md` | F3's requirements and weights | Only with the user's agreement |
+| `parity.md` | Slack and Band features regions rely on, with ids `P1`, `P2`..., used for criterion W1 | Only with the user's agreement |
 | `data/options.csv` | Every option and its current status. The master list | Only `assess.py apply` |
 | `rounds/00-research/` | Frozen record of everything researched | Nobody. Never edit |
 | `rounds/NN-slug/` | One folder per trimming round | You, while that round is a draft |
@@ -104,12 +105,40 @@ a round; add it to `criteria.md` first, with the user's agreement.
 
 ### The build track in early rounds
 
-Building blocks cannot be judged one by one against product requirements. Unless `STATE.md`
-records a different decision by the user, give every `build` row `keep` in the hard-requirements
-round with the reason "building block; judged as part of a build approach", cutting only those
-that are discontinued. Complete build approaches (for example "chat toolkit X with app framework
+The `build` track mixes chat engines with parts. In the hard-requirements round (user decision,
+2026-12-21):
+
+- **Chat engines are assessed one by one,** like any other option: every row in "Commercial chat
+  SDKs and APIs", and any other `build` row that is itself a complete chat service or server,
+  meaning it stores and delivers channel messages (for example `tinode-build` or
+  `mattermost-server`). List the chosen ids in the round's `README.md`.
+- **App frameworks** are checked against C16 only, and only once the user has agreed C16.
+- **Everything else is a part.** Give it `keep` with the reason "building block; judged as part of
+  a build approach", cutting it only if it is discontinued.
+
+Complete build approaches (for example "chat toolkit X with app framework
 Y") are written up as `assessments/build-<name>.md` in a later round and compared against the
 surviving products there. They do not get rows in `data/options.csv`.
+
+### Cost, effort and data ownership: report, do not cut
+
+The user reviews these before they eliminate anything:
+
+- **Cost (W2) and effort to run (W3):** record both for every option that passes the hard
+  requirements, using the tables in `assessments/README.md`.
+- **Data ownership (C14):** for an option that fails or partly fails, use `keep` with a reason
+  starting "C14 flag:", say which part (a to d) fails, and give the evidence link. List every
+  flagged option in the round's `README.md` for the user. If the user makes C14 a knockout,
+  update `criteria.md` first.
+
+### Slack and Band parity
+
+`parity.md` lists the Slack and Band features regions rely on today. It is not used in the
+hard-requirements round. From the first round that applies weighted criteria, score each option
+against it as `parity.md` describes (levels E, B, F, X, ?; effort S, M, L), and include its
+assessment table in every `assessments/<id>.md`. Feature ids are permanent and never reused.
+Verify Band features in the Band help center where you can; band.us blocks automated readers,
+so say "could not verify" rather than guessing.
 
 ### Options listed twice
 
