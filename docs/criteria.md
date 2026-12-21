@@ -45,9 +45,9 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | How many members need accounts, now and in three years? | About 25,000 men posted at least once in the last 90 days (November 2026); about 107,000 people are linked to F3 Slack accounts and 115,000 user records exist. Plan for 25,000 to 30,000 monthly active members and up to 150,000 accounts in three years. See "Size of F3" below. |
 | How many people might be using chat at the same moment at peak? | Estimate only: 2,000 to 4,000, from about 4,200 men posting on an average day and the 5:30 to 6:30 AM local peak spread across US time zones. See "Size of F3". |
 | How many regions? | 580 active regions and 5,298 active AOs listed (December 2026). 333 regions and about 3,200 AOs posted at least one backblast in November. 383 regions are linked to a Slack workspace. |
-| Annual budget ceiling for the Commz engine (licence or hosting plus running costs)? | |
-| How much volunteer time is available to run and upgrade a self-hosted server? | |
-| Any data ownership, export or data-location requirements? | |
+| Is there a budget ceiling? | No figure will be set in advance (user, 2026-12-21). Leadership cannot give one. The user will judge prices once they can see each option's purchase and ongoing costs. See W2. |
+| How much volunteer time is available to run and upgrade a server? | No figure will be set in advance (user, 2026-12-21). The user will judge once they can see the time each option needs. See W3. |
+| Any data ownership requirements? | F3 leadership would most likely require F3 to own all of its data (user, 2026-12-21). See C14. No data-location requirement has been raised. |
 | Is there a deadline? | No (user, 2026-12-21). The team is all volunteers and does not commit to dates. Later, F3 leadership will be offered a "1.0 release plan" with a timeline estimate, and can approve it or remove content to shorten it. Do not cut or score an option on a delivery date; do record build effort, which feeds that estimate. |
 
 ### Size of F3
@@ -194,8 +194,8 @@ copied here.
 
 ## Hard requirements (an option failing any of these is cut)
 
-First-pass proposal. Each needs the user's agreement before round 1. Ids are permanent: C2 is
-withdrawn, not reused. C10 was agreed as a knockout on 2026-12-20; the rest are still open.
+First-pass proposal. Each needs the user's agreement before round 1. Ids are permanent: C2 and C6
+are withdrawn, not reused. C10 was agreed as a knockout on 2026-12-20; the rest are still open.
 
 Path (A), building on F3's own systems, meets C7 to C13 by design. Its building blocks are judged
 as part of a build approach, as `CLAUDE.md` describes, not one by one against this table.
@@ -205,9 +205,9 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C1 | Still sold or actively maintained: a release or documented update in the last 12 months. | Abandoned engines cannot pass app store and security upkeep. | no |
 | C2 | *Withdrawn 2026-12-20.* Was "native iOS and Android apps, plus web". Members use Convergence, not the engine's apps; C7 replaces it. | | withdrawn |
 | C3 | Supports group channels, threaded replies, one-to-one and group direct messages, emoji reactions, mentions, and photo uploads. | Core of the Commz tab at launch. DOCO uses reactions as RSVPs and shares phone photos constantly. | no |
-| C4 | Handles F3's member count and peak concurrent users (numbers needed in Facts). | 5:30 AM nationwide peak. | no |
+| C4 | Handles 30,000 monthly active members and 4,000 connected at once (planning figures from "Size of F3"). | 5:30 AM nationwide peak. | no |
 | C5 | Can be contracted for or used by a US nonprofit, with English documentation. | Basic availability. | no |
-| C6 | Total yearly cost at F3's scale fits the budget ceiling (number needed in Facts). | Budget. | no |
+| C6 | *Withdrawn 2026-12-21.* Was "total yearly cost fits the budget ceiling". There is no ceiling to test against; W2 records costs for the user to review instead. | | withdrawn |
 | C7 | **Can sit behind F3's own app.** Offers a server API plus a client SDK or documented protocol usable from React Native (Expo) and the web, so F3 builds the screens. A product usable only through its own apps or an embedded web page fails. | Commz is a tab in Convergence. | no |
 | C8 | **Uses F3's accounts.** Members sign in through F3's existing sign-in, for example by F3's server issuing the engine's tokens. No separate sign-up or engine-held passwords for members. | One login; F3's user id is the key. | no |
 | C9 | **F3's server controls membership and permissions.** Through a server API, F3 can create and archive channels, add and remove members, and decide who can read or post in each channel. | Region membership, the FNG rule (a newcomer may post only in the preblast thread of a workout they HC'd to) and the @channel policy all come from F3's database. | no |
@@ -215,6 +215,7 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C11 | **Push fits F3's pipeline.** Either the engine sends iOS, Android and web push that F3 can control per user, or it tells F3's server about new messages (webhook or event stream) so F3 sends push itself. | One notification pipeline for chat and for reminders. | no |
 | C12 | **Moderation is possible.** F3 can delete any message and block a member from contacting another, through the API or built-in tools. | Apple guideline 1.2 and Google Play rules for apps with member posts. | no |
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | Test messages must never reach real members. | no |
+| C14 | **F3 owns its data. Flag for the user; do not cut.** All of: (a) the terms say F3 or its members own the content; (b) F3 can export every message, file and membership record, including private channels and direct messages, in a usable format, at any time and when leaving; (c) the vendor deletes its copy on request; (d) the vendor does not use the content for advertising or AI training. | Leadership would most likely require it. Expected to become a knockout after the user has seen which options fail and why. | user to review |
 
 ## Weighted criteria (used to rank the survivors)
 
@@ -223,12 +224,12 @@ To be defined and weighted before round 2. Ids are permanent, like the C ids.
 | Id | Criterion | How it is scored | Weight | Agreed? |
 |---|---|---|---|---|
 | W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a draft priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). More E and B on Must features scores higher; an X on a Must feature scores very low. Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | not set | no |
+| W2 | **Cost.** Purchase price plus every ongoing cost. | Fill in the cost table in `assessments/README.md`. **For the user to review; do not cut or score an option on cost until they have.** | not set | approach agreed 2026-12-21 |
+| W3 | **Effort to run.** People's time to set up and maintain the engine. | Fill in the effort table in `assessments/README.md`. **For the user to review; do not cut or score an option on effort until they have.** | not set | approach agreed 2026-12-21 |
 
 Other candidates from the Convergence plan and the Slackbot:
 
 - Fit with F3's hosting: works with stateless Cloud Run, or is fully managed.
-- Effort for volunteers to run, upgrade and secure.
-- Cost at F3's scale, now and in three years.
 - Control over unread counts (for example announcements, mentions and DMs count; event chatter does not).
 - Custom message types and buttons inside posts (HC, Edit).
 - Private, visible-to-one-person messages.
@@ -236,6 +237,5 @@ Other candidates from the Convergence plan and the Slackbot:
 - Linking to or forwarding a message from another channel.
 - `@here` (notify members who are active) as well as `@channel`.
 - Each undecided feature: full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, bots or MCP.
-- Getting F3's data out: export and no lock-in.
 - Vendor or project stability.
 - Effort to import Slack history later.

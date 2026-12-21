@@ -112,6 +112,17 @@ that are discontinued. Complete build approaches (for example "chat toolkit X wi
 Y") are written up as `assessments/build-<name>.md` in a later round and compared against the
 surviving products there. They do not get rows in `data/options.csv`.
 
+### Cost, effort and data ownership: report, do not cut
+
+The user reviews these before they eliminate anything:
+
+- **Cost (W2) and effort to run (W3):** record both for every option that passes the hard
+  requirements, using the tables in `assessments/README.md`.
+- **Data ownership (C14):** for an option that fails or partly fails, use `keep` with a reason
+  starting "C14 flag:", say which part (a to d) fails, and give the evidence link. List every
+  flagged option in the round's `README.md` for the user. If the user makes C14 a knockout,
+  update `criteria.md` first.
+
 ### Slack and Band parity
 
 `parity.md` lists the Slack and Band features regions rely on today. It is not used in the
