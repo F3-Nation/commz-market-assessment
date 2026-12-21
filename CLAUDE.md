@@ -105,10 +105,18 @@ a round; add it to `criteria.md` first, with the user's agreement.
 
 ### The build track in early rounds
 
-Building blocks cannot be judged one by one against product requirements. Unless `STATE.md`
-records a different decision by the user, give every `build` row `keep` in the hard-requirements
-round with the reason "building block; judged as part of a build approach", cutting only those
-that are discontinued. Complete build approaches (for example "chat toolkit X with app framework
+The `build` track mixes chat engines with parts. In the hard-requirements round (user decision,
+2026-12-21):
+
+- **Chat engines are assessed one by one,** like any other option: every row in "Commercial chat
+  SDKs and APIs", and any other `build` row that is itself a complete chat service or server,
+  meaning it stores and delivers channel messages (for example `tinode-build` or
+  `mattermost-server`). List the chosen ids in the round's `README.md`.
+- **App frameworks** are checked against C16 only, and only once the user has agreed C16.
+- **Everything else is a part.** Give it `keep` with the reason "building block; judged as part of
+  a build approach", cutting it only if it is discontinued.
+
+Complete build approaches (for example "chat toolkit X with app framework
 Y") are written up as `assessments/build-<name>.md` in a later round and compared against the
 surviving products there. They do not get rows in `data/options.csv`.
 

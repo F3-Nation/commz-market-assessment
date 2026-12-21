@@ -1,7 +1,8 @@
 # Requirements and criteria
 
 **Status: hard requirements agreed by the user on 2026-12-21.** They can be used to cut options in
-round 1, except C14, which is flagged for the user and never cut on. The weighted criteria are
+round 1, except C14, which is flagged for the user and never cut on, and C16, which is only
+proposed. The weighted criteria are
 still a draft.
 
 ## Scope: what this assessment chooses
@@ -195,7 +196,7 @@ copied here.
 
 ## Hard requirements (an option failing any of these is cut)
 
-Agreed by the user: C10 on 2026-12-20, the rest on 2026-12-21. Ids are permanent: C2 and C6 are
+Agreed by the user: C10 on 2026-12-20, the rest on 2026-12-21, except C16 (proposed). Ids are permanent: C2 and C6 are
 withdrawn, not reused. Change the wording only with the user's agreement.
 
 Path (A), building on F3's own systems, meets C7 to C15 by design. Its building blocks are judged
@@ -218,6 +219,7 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | Test messages must never reach real members. | yes, 2026-12-21 |
 | C14 | **F3 owns its data. Flag for the user; do not cut.** All of: (a) the terms say F3 or its members own the content; (b) F3 can export every message, file and membership record, including private channels and direct messages, in a usable format, at any time and when leaving; (c) the vendor deletes its copy on request; (d) the vendor does not use the content for advertising or AI training. | Leadership would most likely require it. Expected to become a knockout after the user has seen which options fail and why. | yes, as a flag, 2026-12-21 |
 | C15 | **Channels are not locked to one group.** With one account, a member can be in channels belonging to one org at any level (AO to Nation), several orgs, or no org. An engine that shuts each channel inside a single team or workspace fails, unless all of F3 can work inside one. | Area-to-Nation channels are needed for 1.0. Interest channels and multi-region events come later, but the structure must allow them. | yes, 2026-12-21 |
+| C16 | **Fits Convergence's choice of Expo.** Applies only to the "App frameworks" category: the framework must be Expo, something Expo is built on, or usable with an Expo app (including as its later desktop wrapper). | Convergence has already chosen Expo, so competing frameworks are not needed. | proposed, not agreed |
 
 ### Channel access rules belong to Convergence
 

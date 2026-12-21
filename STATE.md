@@ -20,9 +20,10 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Get the user's answer on how round 1 treats the `build` track (first open question below). Then
-start round 1 on a new branch from `main`, once the pull request that agreed the requirements is
-merged: `python3 scripts/assess.py new-round hard-requirements`.
+Once the pull request that agreed the requirements is merged, start round 1 on a new branch from
+`main`: `python3 scripts/assess.py new-round hard-requirements`. Write its `README.md` first
+(cutoff criteria, method, and which `build` rows count as chat engines) and get the user's
+agreement, including a yes or no on C16, before assessing anything.
 
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.
@@ -39,13 +40,8 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
-- How should round 1 treat the `build` track? The default in `CLAUDE.md` keeps all 272 rows
-  untouched, but it was written before the engine-only scope. Some rows are now real candidates
-  for the engine, above all the 33 in "Commercial chat SDKs and APIs" (path C) and the complete
-  chat backends among the 43 in "Open source backends, SDKs and UI kits" (path B). Proposed:
-  assess those one by one in round 1 like any other option, and keep the remaining building
-  blocks for path (A). Also decide what to do with the 28 app frameworks, since Convergence has
-  already chosen Expo.
+- Agree C16, which would cut the app frameworks that do not work with Expo? The 28 app frameworks
+  are kept until it is agreed.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -79,3 +75,4 @@ None.
 - 2026-12-21: Withdrew C6 (budget ceiling); added W2 (cost), W3 (effort to run) and C14 (data ownership, flag only), with cost and effort tables in `assessments/README.md`.
 - 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.
 - 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
+- 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
