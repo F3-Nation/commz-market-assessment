@@ -11,7 +11,7 @@ Last updated: 2026-12-21
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- `criteria.md` holds a first-pass draft of Facts and hard requirements (C1 to C14, C2
+- `criteria.md` holds a first-pass draft of Facts and hard requirements (C1 to C15, C2
   and C6 withdrawn), taken from the Convergence planning documents and the current Slackbot. Only C10
   (F3's server can post under a member's name, with custom data) is agreed, as a knockout.
 
@@ -23,7 +23,7 @@ figure: the user reviews each option's cost (W2) and effort to run (W3) instead.
 (C14) is flagged for the user, not cut. Do not start round 1 until the hard requirements
 are agreed.
 
-`parity.md` (new, draft) lists 52 Slack and Band features with draft priorities, for weighted
+`parity.md` (new, draft) lists 58 features with draft priorities and target releases, for weighted
 criterion W1 in later rounds. Its priorities also need the user's agreement, ideally with input
 from regional leaders.
 
@@ -76,3 +76,4 @@ None.
 - 2026-12-20: Added `parity.md` (Slack and Band feature checklist) and weighted criterion W1 for parity; build now publishes it.
 - 2026-12-21: Removed the deadline question from Facts at the user's direction; timing will come from a later "1.0 release plan" for leadership.
 - 2026-12-21: Withdrew C6 (budget ceiling); added W2 (cost), W3 (effort to run) and C14 (data ownership, flag only), with cost and effort tables in `assessments/README.md`.
+- 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.

@@ -57,91 +57,110 @@ advisory group.
 - **Important:** noticeably missed; a region might delay moving.
 - **Nice:** used by some regions; not a reason to stay.
 
+## Target release
+
+Priority says how much regions would miss a feature. Target release says when Convergence means to
+offer it:
+
+- **1.0:** planned for the 1.0 release (milestones up to M4 in the Convergence plan).
+- **1.0 if possible:** wanted in 1.0, but first to go if leadership wants a shorter timeline.
+- **Later:** after 1.0.
+- **Not set:** neither the F3 tech leads nor the Convergence plan has placed it yet.
+
+Replacing an engine later is expensive, so timing does not excuse one that can never support a
+feature. For every **Later** feature, whatever its priority, record any engine that scores X.
+
 ## The checklist
 
 Ids are permanent and never reused.
 
 ### Communication
 
-| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
-|---|---|---|---|---|---|---|
-| P1 | Group channels or rooms | Yes | Yes (chat rooms, event chats) | Yes | Commz, M2 | Must |
-| P2 | Threaded replies | Yes | Yes (comments on posts) | Yes, two thirds of messages | Commz, M2 | Must |
-| P3 | One-to-one direct messages | Yes | Unconfirmed | Not visible | Commz, M2 | Must |
-| P4 | Group direct messages | Yes | Partial (chats) | Not visible | Commz, M2 | Must |
-| P5 | Emoji reactions | Yes | Yes | Yes, used as RSVPs | Commz, M2 | Must |
-| P6 | Custom emoji per region | Yes | No | Yes (`:hc:`, `:vq:`) | Not planned | Important |
-| P7 | Mention a person | Yes | Unconfirmed | Yes | Commz, M2 | Must |
-| P8 | Alert everyone (`@channel`, `@here`), with admin control over who may | Yes, all plans | Partial (`@everyone`) | Yes | Commz, M2 (`@channel` only) | Must |
-| P9 | Announcements or notices | Partial (pins; only `#general` can be announcement-only) | Yes (notice posts) | Yes | Elsewhere in Convergence (Home tab) | Must |
-| P10 | See who has and hasn't read a post | No (paid only, and counts only) | Yes, for notices | No | Home tab: unread tracking | Important |
-| P11 | Pinned posts | Yes | Yes (notices) | No | Undecided | Important |
-| P12 | Edit and delete your own messages | Yes | Yes | Yes | Commz, M2 | Must |
-| P13 | Rich text (bold, lists, quotes) | Yes | Unconfirmed | Yes, in blasts and posts | Undecided | Important |
-| P14 | Link previews | Yes | Unconfirmed | Yes (maps, forms, videos) | Not stated | Important |
-| P15 | Link to or forward a message | Yes | Unconfirmed | Yes | Not stated | Important |
-| P16 | Scheduled messages | Yes | Unconfirmed | Not visible | Not stated | Nice |
-| P17 | Personal and channel reminders (`/remind`) | Yes | Partial (event reminders) | Not visible | Q and blast reminders planned (M3) | Nice |
-| P18 | Full-text search of history | Partial (last 90 days only) | Unconfirmed | Not visible | Undecided | Important |
-| P19 | Notification settings per channel | Yes | Yes (per band) | Not visible | Per type at M2; per channel at M5 | Must |
+| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority | Target release |
+|---|---|---|---|---|---|---|---|
+| P1 | Group channels or rooms | Yes | Yes (chat rooms, event chats) | Yes | Commz, M2 | Must | 1.0 |
+| P2 | Threaded replies | Yes | Yes (comments on posts) | Yes, two thirds of messages | Commz, M2 | Must | 1.0 |
+| P3 | One-to-one direct messages | Yes | Unconfirmed | Not visible | Commz, M2 | Must | 1.0 |
+| P4 | Group direct messages | Yes | Partial (chats) | Not visible | Commz, M2 | Must | 1.0 |
+| P5 | Emoji reactions | Yes | Yes | Yes, used as RSVPs | Commz, M2 | Must | 1.0 |
+| P6 | Custom emoji per region | Yes | No | Yes (`:hc:`, `:vq:`) | Not planned | Important | Not set |
+| P7 | Mention a person | Yes | Unconfirmed | Yes | Commz, M2 | Must | 1.0 |
+| P8 | Alert everyone (`@channel`, `@here`), with admin control over who may | Yes, all plans | Partial (`@everyone`) | Yes | Commz, M2 (`@channel` only) | Must | 1.0 |
+| P9 | Announcements or notices | Partial (pins; only `#general` can be announcement-only) | Yes (notice posts) | Yes | Elsewhere in Convergence (Home tab) | Must | 1.0 |
+| P10 | See who has and hasn't read a post | No (paid only, and counts only) | Yes, for notices | No | Home tab: unread tracking | Important | Not set |
+| P11 | Pinned posts | Yes | Yes (notices) | No | Undecided | Important | Not set |
+| P12 | Edit and delete your own messages | Yes | Yes | Yes | Commz, M2 | Must | 1.0 |
+| P13 | Basic rich text: bold, italic, underline, links, emoji | Yes | Unconfirmed | Yes, in blasts and posts | Undecided | Must | 1.0 |
+| P14 | Link previews | Yes | Unconfirmed | Yes (maps, forms, videos) | Not stated | Nice | Later |
+| P15 | Link to or forward a message | Yes | Unconfirmed | Yes | Not stated | Important | Not set |
+| P16 | Scheduled messages | Yes | Unconfirmed | Not visible | Not stated | Nice | Not set |
+| P17 | Personal and channel reminders (`/remind`) | Yes | Partial (event reminders) | Not visible | Q and blast reminders planned (M3) | Nice | Not set |
+| P18 | Full-text search of history | Partial (last 90 days only) | Unconfirmed | Not visible | Undecided | Nice | Later |
+| P19 | Notification settings per channel | Yes | Yes (per band) | Not visible | Per type at M2; per channel at M5 | Important | Later |
+| P53 | More rich text: bulleted and numbered lists, block quotes | Yes | Unconfirmed | Yes, in blasts | Undecided | Important | 1.0 if possible |
+| P54 | Channels for an Area, Territory, Sector or the Nation | No (each region has its own workspace) | Unconfirmed | Not visible | Commz, M4 | Must | 1.0 |
+| P55 | App-wide notification choice: all messages, mentions including `@channel`, direct mentions only, or none | Not checked | Unconfirmed | Not visible | Notification settings, M2 | Must | 1.0 |
+| P56 | Animated GIFs play in the conversation | Not checked | Unconfirmed | Not visible | Not stated | Important | 1.0 if possible |
+| P57 | Code blocks and Markdown | Not checked | Unconfirmed | Not visible | Undecided | Nice | Later |
+| P58 | Interest channels tied to no org, and channels shared by several regions | No (each region has its own workspace) | Unconfirmed | Not visible | Not stated | Important | Later |
 
 ### Organizing and events
 
-| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
-|---|---|---|---|---|---|---|
-| P20 | Posts from F3's systems with buttons (preblasts, backblasts, lineups) | Yes (apps) | No API confirmed | Yes, most AO posts | Commz, M2 (hard requirement C10) | Must |
-| P21 | Group calendar of events | No (apps only) | Yes | Yes (weekly Q calendar posts) | Elsewhere in Convergence (Map/Cal tab) | Must |
-| P22 | RSVP or HC to an event | No (apps only) | Yes, including non-members | Yes (HC button, reaction RSVPs) | Elsewhere in Convergence (HC) | Must |
-| P23 | Attendance record | No | Yes (attendance check) | Yes (backblasts) | Elsewhere in Convergence (backblast) | Must |
-| P24 | Polls and votes | No (apps or reaction workaround) | Yes | Not visible | Undecided | Important |
-| P25 | Sign-up sheets | No | Yes | Yes (links to Google Forms) | Undecided | Nice |
-| P26 | Group to-do lists | No (Lists paid only) | Yes | No | Not planned | Nice |
-| P27 | Group challenges | No | Yes | Yes (Merkin, Yeti, MABA challenges) | Later (M5 challenge hubs) | Nice |
-| P28 | Collect dues or payments | No | Yes (Stripe payment posts) | No | Not planned | Nice |
+| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority | Target release |
+|---|---|---|---|---|---|---|---|
+| P20 | Posts from F3's systems with buttons (preblasts, backblasts, lineups) | Yes (apps) | No API confirmed | Yes, most AO posts | Commz, M2 (hard requirement C10) | Must | 1.0 |
+| P21 | Group calendar of events | No (apps only) | Yes | Yes (weekly Q calendar posts) | Elsewhere in Convergence (Map/Cal tab) | Must | 1.0 |
+| P22 | RSVP or HC to an event | No (apps only) | Yes, including non-members | Yes (HC button, reaction RSVPs) | Elsewhere in Convergence (HC) | Must | 1.0 |
+| P23 | Attendance record | No | Yes (attendance check) | Yes (backblasts) | Elsewhere in Convergence (backblast) | Must | 1.0 |
+| P24 | Polls and votes | No (apps or reaction workaround) | Yes | Not visible | Undecided | Important | Not set |
+| P25 | Sign-up sheets | No | Yes | Yes (links to Google Forms) | Undecided | Nice | Not set |
+| P26 | Group to-do lists | No (Lists paid only) | Yes | No | Not planned | Nice | Not set |
+| P27 | Group challenges | No | Yes | Yes (Merkin, Yeti, MABA challenges) | Later (M5 challenge hubs) | Nice | Later |
+| P28 | Collect dues or payments | No | Yes (Stripe payment posts) | No | Not planned | Nice | Not set |
 
 ### Photos, files and calls
 
-| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
-|---|---|---|---|---|---|---|
-| P29 | Share photos | Yes | Yes | Yes, often several MB | Commz, M2 | Must |
-| P30 | Share other files | Partial (visible 90 days, deleted after 1 year) | Yes | Not visible | Undecided | Nice |
-| P31 | Photo albums | No | Yes | No (photos posted loose) | Undecided | Nice |
-| P32 | Short video clips | Yes | Yes | Not visible | Not stated | Nice |
-| P33 | Voice or video calls | Partial (one-to-one huddles only) | Yes | Not visible | Not planned | Nice |
-| P34 | Live streaming | No | Yes | Not visible | Not planned | Nice |
+| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority | Target release |
+|---|---|---|---|---|---|---|---|
+| P29 | Share photos | Yes | Yes | Yes, often several MB | Commz, M2 | Must | 1.0 |
+| P30 | Share other files | Partial (visible 90 days, deleted after 1 year) | Yes | Not visible | Undecided | Nice | Not set |
+| P31 | Photo albums | No | Yes | No (photos posted loose) | Undecided | Nice | Not set |
+| P32 | Short video clips | Yes | Yes | Not visible | Not stated | Important | 1.0 if possible |
+| P33 | Voice or video calls | Partial (one-to-one huddles only) | Yes | Not visible | Not planned | Nice | Not set |
+| P34 | Live streaming | No | Yes | Not visible | Not planned | Nice | Not set |
 
 ### Admin and safety
 
-| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
-|---|---|---|---|---|---|---|
-| P35 | Roles and co-admins | Yes | Yes | Yes (`#slt`, `#siteqs` channels) | Region admin controls, M2 | Must |
-| P36 | Approve and remove members | Yes | Yes | Not visible | FNG approvals, M2 | Must |
-| P37 | Control who can post in a channel | Partial (`#general` only) | Yes (Page-type bands) | Not visible | Announcements on Home tab | Important |
-| P38 | Admins edit or delete anyone's post | Yes | Yes | Not visible | Moderation queue, M2 | Must |
-| P39 | Report content | Partial (report to Slack; no flagging to admins) | Yes | Not visible | Required for app stores, M2 | Must |
-| P40 | Block or hide a person | Partial (hide) | Unconfirmed | Not visible | Required for app stores, M2 | Must |
-| P41 | Member directory and profiles | Yes | Partial | Yes (mentions, avatars) | F3 profiles, M1 | Must |
+| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority | Target release |
+|---|---|---|---|---|---|---|---|
+| P35 | Roles and co-admins | Yes | Yes | Yes (`#slt`, `#siteqs` channels) | Region admin controls, M2 | Must | 1.0 |
+| P36 | Approve and remove members | Yes | Yes | Not visible | FNG approvals, M2 | Must | 1.0 |
+| P37 | Control who can post in a channel | Partial (`#general` only) | Yes (Page-type bands) | Not visible | Announcements on Home tab | Important | Not set |
+| P38 | Admins edit or delete anyone's post | Yes | Yes | Not visible | Moderation queue, M2 | Must | 1.0 |
+| P39 | Report content | Partial (report to Slack; no flagging to admins) | Yes | Not visible | Required for app stores, M2 | Must | 1.0 |
+| P40 | Block or hide a person | Partial (hide) | Unconfirmed | Not visible | Required for app stores, M2 | Must | 1.0 |
+| P41 | Member directory and profiles | Yes | Partial | Yes (mentions, avatars) | F3 profiles, M1 | Must | 1.0 |
 
 ### Integrations and automation
 
-| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
-|---|---|---|---|---|---|---|
-| P42 | Bots, apps, webhooks and API for regions' own tools | Yes (up to 10 apps) | Unconfirmed | Yes (F3 bot, calendar bot) | Undecided | Important |
-| P43 | No-code workflows | No (paid only) | No | Not visible | Not planned | Nice |
-| P44 | AI summaries | No (paid only) | No | Not visible | Not planned (no AI-written blasts) | Nice |
+| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority | Target release |
+|---|---|---|---|---|---|---|---|
+| P42 | Bots, apps, webhooks and API for regions' own tools | Yes (up to 10 apps) | Unconfirmed | Yes (F3 bot, calendar bot) | Undecided | Nice | Later |
+| P43 | No-code workflows | No (paid only) | No | Not visible | Not planned | Nice | Not set |
+| P44 | AI summaries | No (paid only) | No | Not visible | Not planned (no AI-written blasts) | Nice | Not set |
 
 ### Access and history
 
-| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority |
-|---|---|---|---|---|---|---|
-| P45 | Join by invite link | Yes (30 days, 400 uses per link) | Yes | Not visible | Sign-up and FNG flow, M1 | Must |
-| P46 | Public, private and invite-only groups | Yes | Yes (Secret, Closed, Public, Page) | Yes (`#slt`) | Commz, M2 | Must |
-| P47 | Visitors can see some content before joining | No | Yes (public bands; non-member RSVP) | No | Public map, calendar and preblasts, M1 | Important |
-| P48 | Belong to and follow several groups | Yes (several workspaces) | Yes | Yes (downrange cross-posts) | Downrange regions and Area-to-Nation rooms, M4 | Important |
-| P49 | Full history kept | No (visible 90 days, deleted after 1 year) | Chat kept per band setting; up to 1 year saved | — | Kept in F3's system | Important |
-| P50 | Export a region's messages | Partial (public channels only) | Up to 1 year of chat | — | Not stated | Nice |
-| P51 | Web and desktop as well as mobile | Yes | Yes | Yes | Web at launch; desktop at M5 | Must |
-| P52 | Import existing Slack history | — | — | — | Optional, M5 | Nice |
+| Id | Feature | Slack | Band | Seen in use | Convergence plan | Draft priority | Target release |
+|---|---|---|---|---|---|---|---|
+| P45 | Join by invite link | Yes (30 days, 400 uses per link) | Yes | Not visible | Sign-up and FNG flow, M1 | Must | 1.0 |
+| P46 | Public, private and invite-only groups | Yes | Yes (Secret, Closed, Public, Page) | Yes (`#slt`) | Commz, M2 | Must | 1.0 |
+| P47 | Visitors can see some content before joining | No | Yes (public bands; non-member RSVP) | No | Public map, calendar and preblasts, M1 | Important | 1.0 |
+| P48 | Belong to and follow several groups | Yes (several workspaces) | Yes | Yes (downrange cross-posts) | Following downrange regions, M4 | Important | 1.0 |
+| P49 | Full history kept | No (visible 90 days, deleted after 1 year) | Chat kept per band setting; up to 1 year saved | — | Kept in F3's system | Important | 1.0 |
+| P50 | Export a region's messages | Partial (public channels only) | Up to 1 year of chat | — | Not stated | Nice | Not set |
+| P51 | Web and desktop as well as mobile | Yes | Yes | Yes | Web at launch; desktop at M5 | Must | 1.0 |
+| P52 | Import existing Slack history | — | — | — | Optional, M5 | Nice | Later |
 
 ## What Slack and Band cost regions today
 
@@ -155,8 +174,8 @@ Context for the adoption question: Convergence competes with what regions alread
 
 ## Assessment table template
 
-Each deep assessment includes this table, one row per feature with a draft priority of Must or
-Important, then Nice features if time allows:
+Each deep assessment includes this table: one row per feature with a draft priority of Must or
+Important, any Later feature that scores X, then Nice features if time allows:
 
 | Id | Level (E/B/F/X/?) | Effort (S/M/L) | Evidence (link) | Notes |
 |---|---|---|---|---|

@@ -39,7 +39,7 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | Which regions are in scope? | Regions on Slack today and regions on Band or no chat tool. Slack regions move over one way, with no sync bridge. |
 | Does Slack history need to be migrated? | Not for launch. Importing Slack exports is an optional later item (M5). Workout, Q and badge history already lives in F3's database and carries over. |
 | Which messaging features does launch need? | Region channels, AO channels, workout preblast and backblast threads, one-to-one and group direct messages, reactions, mentions, image uploads, announcements, unread counts and push. Org-level rooms (Area to Nation) and following other regions come at nationwide launch (M4). |
-| Which features are still undecided? | Full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, and bots or MCP. The Convergence plan sorts these into launch, later or never with a regional advisory group. |
+| Which features are still undecided? | Those marked "Not set" in `parity.md`, for example polls, pinned posts and photo albums. The F3 tech leads have placed rich text, video, search, bots and link previews; see "Requests from the F3 tech leads" below. |
 | Are there separate test and live environments? | Required. Staging must be fully separate so test messages never reach real members. |
 | When is the busiest time? | Around 5:30 to 6:30 AM local time nationwide, when workouts start and backblasts are posted. |
 | How many members need accounts, now and in three years? | About 25,000 men posted at least once in the last 90 days (November 2026); about 107,000 people are linked to F3 Slack accounts and 115,000 user records exist. Plan for 25,000 to 30,000 monthly active members and up to 150,000 accounts in three years. See "Size of F3" below. |
@@ -204,18 +204,53 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 |---|---|---|---|
 | C1 | Still sold or actively maintained: a release or documented update in the last 12 months. | Abandoned engines cannot pass app store and security upkeep. | no |
 | C2 | *Withdrawn 2026-12-20.* Was "native iOS and Android apps, plus web". Members use Convergence, not the engine's apps; C7 replaces it. | | withdrawn |
-| C3 | Supports group channels, threaded replies, one-to-one and group direct messages, emoji reactions, mentions, and photo uploads. | Core of the Commz tab at launch. DOCO uses reactions as RSVPs and shares phone photos constantly. | no |
+| C3 | Supports public and private group channels, threaded replies, one-to-one and group direct messages, emoji reactions, mentions, and photo uploads. | Core of the Commz tab at launch. DOCO uses reactions as RSVPs and shares phone photos constantly. | no |
 | C4 | Handles 30,000 monthly active members and 4,000 connected at once (planning figures from "Size of F3"). | 5:30 AM nationwide peak. | no |
 | C5 | Can be contracted for or used by a US nonprofit, with English documentation. | Basic availability. | no |
 | C6 | *Withdrawn 2026-12-21.* Was "total yearly cost fits the budget ceiling". There is no ceiling to test against; W2 records costs for the user to review instead. | | withdrawn |
 | C7 | **Can sit behind F3's own app.** Offers a server API plus a client SDK or documented protocol usable from React Native (Expo) and the web, so F3 builds the screens. A product usable only through its own apps or an embedded web page fails. | Commz is a tab in Convergence. | no |
 | C8 | **Uses F3's accounts.** Members sign in through F3's existing sign-in, for example by F3's server issuing the engine's tokens. No separate sign-up or engine-held passwords for members. | One login; F3's user id is the key. | no |
-| C9 | **F3's server controls membership and permissions.** Through a server API, F3 can create and archive channels, add and remove members, and decide who can read or post in each channel. | Region membership, the FNG rule (a newcomer may post only in the preblast thread of a workout they HC'd to) and the @channel policy all come from F3's database. | no |
+| C9 | **F3's server controls membership and permissions.** Through a server API, F3 can create and archive channels, add and remove members, and decide who can read or post in each channel. This includes managing the members and settings of private channels without an admin having to join them. | Region membership, the FNG rule (a newcomer may post only in the preblast thread of a workout they HC'd to) and the @channel policy all come from F3's database. | no |
 | C10 | **F3's server can post, edit and delete messages with custom data.** It can post as a bot or show a member's name on a post, and attach structured data (for example a workout id and post type) that the app can read and render, including as buttons. | In DOCO nearly every AO-channel post is a blast posted by the bot under a member's name, edited later, with HC and Edit buttons. | yes, 2026-12-20 |
-| C11 | **Push fits F3's pipeline.** Either the engine sends iOS, Android and web push that F3 can control per user, or it tells F3's server about new messages (webhook or event stream) so F3 sends push itself. | One notification pipeline for chat and for reminders. | no |
-| C12 | **Moderation is possible.** F3 can delete any message and block a member from contacting another, through the API or built-in tools. | Apple guideline 1.2 and Google Play rules for apps with member posts. | no |
+| C11 | **Push fits F3's pipeline.** Either the engine sends iOS, Android and web push that F3 can control per user, or it tells F3's server about new messages (webhook or event stream) so F3 sends push itself. Either way, a member can choose all messages, mentions including `@channel`, direct mentions only, or none. | One notification pipeline for chat and for reminders. | no |
+| C12 | **Moderation is possible.** F3 can delete any message, handle reported messages (including in private channels) and block a member from contacting another, through the API or built-in tools. Needed for 1.0; extras such as limiting who may use `@channel` can follow. | Apple guideline 1.2 and Google Play rules for apps with member posts. | no |
 | C13 | **Separate test and live environments.** F3 can run a staging setup fully isolated from production (separate instance, project or keys). | Test messages must never reach real members. | no |
 | C14 | **F3 owns its data. Flag for the user; do not cut.** All of: (a) the terms say F3 or its members own the content; (b) F3 can export every message, file and membership record, including private channels and direct messages, in a usable format, at any time and when leaving; (c) the vendor deletes its copy on request; (d) the vendor does not use the content for advertising or AI training. | Leadership would most likely require it. Expected to become a knockout after the user has seen which options fail and why. | user to review |
+| C15 | **Channels are not locked to one group.** With one account, a member can be in channels belonging to one org at any level (AO to Nation), several orgs, or no org. An engine that shuts each channel inside a single team or workspace fails, unless all of F3 can work inside one. | Area-to-Nation channels are needed for 1.0. Interest channels and multi-region events come later, but the structure must allow them. | no |
+
+### Channel access rules belong to Convergence
+
+C9 and C15 only ask whether an engine lets F3 apply its own rules. The rules themselves (which
+roles in which orgs can see or manage a channel) still need designing, as part of Convergence.
+Working assumptions until then, accepted by the user on 2026-12-21:
+
+- Channels "open to everyone" are open to approved PAX, not to FNGs awaiting approval.
+- Admins manage the members and settings of private channels. They do not read messages in
+  channels they have not joined, except messages that were reported.
+
+### Requests from the F3 tech leads
+
+Collected 2026-12-20 and 2026-12-21. This shows where each request landed.
+
+| Request | Their timing | Where it is |
+|---|---|---|
+| One-to-one, group and channel messaging, public and private | Must for 1.0 | C3, P1, P3, P4, P46 |
+| Threads | Must for 1.0 | C3, P2 |
+| Emoji reactions (a short preset list is enough to start) | Must for 1.0 | C3, P5 |
+| Photos | Must for 1.0 | C3, P29 |
+| Bold, italic, underline, links, emoji | Must for 1.0 | P13 |
+| Channels for an Area, Territory, Sector and so on | Must for 1.0 | C15, P54 |
+| App-wide notification choices | Must for 1.0 | C11, P55 |
+| Admins can manage private channels | Not stated | C9 |
+| Bulleted and numbered lists, block quotes | 1.0 if possible | P53 |
+| Video | 1.0 if possible | P32 |
+| Animated GIFs | 1.0 if possible | P56 |
+| Admins edit or delete posts, limit `@channel`, create and change channels | 1.0 if possible | Deleting posts and managing channels are hard requirements (C12, C9), because app stores require moderation. The rest is P8 and P38. |
+| Channels tied to several orgs or none | Later, but the structure must allow it | C15, P58 |
+| Third-party bots and API | Later | P42 |
+| Code and Markdown | Later | P57 |
+| Text search | Later | P18 |
+| Link previews and link safety | Later | P14 |
 
 ## Weighted criteria (used to rank the survivors)
 
@@ -236,6 +271,5 @@ Other candidates from the Convergence plan and the Slackbot:
 - Custom emoji for a region.
 - Linking to or forwarding a message from another channel.
 - `@here` (notify members who are active) as well as `@channel`.
-- Each undecided feature: full-text search, rich text, polls and RSVPs, photo albums, pinned posts and files, webhooks, bots or MCP.
 - Vendor or project stability.
 - Effort to import Slack history later.
