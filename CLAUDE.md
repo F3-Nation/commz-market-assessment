@@ -64,6 +64,7 @@ published when the user merges.
 | `assessments/<id>.md` | Deep write-up of one surviving option | You, in later rounds |
 | `docs/` | The public GitHub Pages site | Only `assess.py build` |
 | `scripts/assess.py` | Tooling (standard-library Python) | Rarely |
+| `scripts/site/head-custom.html` | The contents list and "Back to top" link on every page of the site. Built from the page's headings, so never write a contents list by hand | Rarely |
 
 ## How a round works
 

@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MASTER = ROOT / "data" / "options.csv"
 ROUNDS = ROOT / "rounds"
 DOCS = ROOT / "docs"
+SITE = ROOT / "scripts" / "site"  # hand-written page furniture, copied into docs/ by build
 
 MASTER_FIELDS = ["id", "name", "url", "track", "category", "link_check", "note",
                  "status", "decided_round", "decision_reason"]
@@ -333,6 +334,8 @@ def cmd_build():
             if p.name != "_config.yml":
                 shutil.rmtree(p) if p.is_dir() else p.unlink()
     (DOCS / "rounds").mkdir(parents=True, exist_ok=True)
+    (DOCS / "_includes").mkdir(exist_ok=True)
+    shutil.copy(SITE / "head-custom.html", DOCS / "_includes" / "head-custom.html")
     today = datetime.date.today().isoformat()
 
     # Round 0 page
@@ -387,9 +390,9 @@ def cmd_build():
                        str(len(results)), str(len(cut)), str(len(results) - len(cut))])
 
     # All options page
-    page = GENERATED + "# All options and their current status\n\n"
+    page = GENERATED + "# All options and their current status\n\n## Totals by status\n\n"
     page += table(["Status", "Options"], [[k, str(v)] for k, v in Counter(r["status"] for r in master).most_common()])
-    page += "\nSearch, filter, or click a column heading to sort.\n\n" + OPTIONS_CONTROLS
+    page += "\n## Every option\n\nSearch, filter, or click a column heading to sort.\n\n" + OPTIONS_CONTROLS
     page += table(["Option", "Track", "Category", "Status", "Round decided", "Reason"],
                   [[link(r), TRACK_LABEL[r["track"]], esc(r["category"]), r["status"], r["decided_round"],
                     esc(r["decision_reason"])] for r in sorted(master, key=lambda r: (r["status"] == "eliminated", r["track"], r["name"].lower()))])
