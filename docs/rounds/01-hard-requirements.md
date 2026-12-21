@@ -93,71 +93,167 @@ wrong, the affected category is redone.
 
 ## Results summary
 
-Provisional: the first pass is done and the second-pass check is under way. Do not rely on these
-results yet.
+**492 of the 838 options are cut and 346 go forward.** These results await the user's approval.
+
+| Group | Entered | Cut | Kept | Of those kept, main question still open |
+|---|---|---|---|---|
+| Commercial products | 344 | 291 | 53 | 32 |
+| Open source products | 222 | 160 | 62 | 12 |
+| Chat engines in the build track | 49 | 12 | 37 | 5 |
+| App frameworks | 28 | 20 | 8 | 0 |
+| Other building blocks | 195 | 9 | 186 | 1 |
+
+So 152 products and chat engines remain in the running, some of them the same product listed twice.
+The other 194 are parts that only matter if F3 builds its own chat.
+
+### Why options were cut
+
+| Reason | Options |
+|---|---|
+| F3 could not build its own screens on it (C7) | 320 |
+| Shut down, closing or not updated in 12 months (C1) | 43 |
+| F3's server could not control channels or who is in them (C9) | 40 |
+| F3's server could not post, edit or delete messages as needed (C10) | 31 |
+| Missing a core chat feature (C3) | 22 |
+| App framework that does not fit Expo (C16) | 20 |
+| Members would need their own account with the vendor (C8) | 11 |
+| No English documentation (C5) | 3 |
+| All of F3 could not fit in one team (C15) | 1 |
+| F3 could not remove a member's message (C12) | 1 |
+
+An option is counted once, under the first reason found. It may fail others too.
+
+### Worth knowing
+
+- **Slack is cut.** Its API terms do not allow building a replacement for it.
+- **Microsoft Teams is cut.** One team holds at most 1,000 channels; F3 has more than 5,000 AOs.
+- **Band is cut.** Its API covers posts and albums, not chat.
+- **Kept does not mean good.** This round only asks whether an option could work. Several kept
+  options are young, small or awkward fits. Round 2 compares them.
+- **Huly** passes on dates, but its own page says the project is frozen. Intabia Fusion is a fork
+  that is still maintained.
+
+### Data ownership flags for the user (C14)
+
+Nothing was cut for these.
+
+| Option | Concern |
+|---|---|
+| Stream Chat | If its AI moderation is used, its terms let it use customer data to improve its models. |
+| CometChat | Listed plans keep messages for 6 months, and the terms allow deletion after that. |
+| Liveblocks | Its terms allow it to use content to promote its service, with no end date. |
+
+This check is incomplete. Terms were not read for every kept commercial product, so no flag does
+not mean a pass. Where a gap is known, the option's reason says so.
+
+### How the shared rules were read
+
+Reviewers first read some rules differently, so one reading was set for everyone. **These readings
+need the user's agreement with the round:**
+
+1. **Custom data (C10):** an engine passes if the message text can carry a link or id.
+2. **F3's accounts (C8):** an engine passes if F3's server can create the accounts and members sign
+   in through F3's own login.
+3. **Controlling membership (C9):** it counts if F3's server holds a member's access and joins or
+   leaves channels for them. Changing the product's source code does not count.
+4. **Blocking (C12):** an engine without its own blocking passes if F3's server can control who may
+   message whom.
+5. **Terms of use (C7):** terms that bar replacing the vendor's own app are a cut. General wording
+   about "competing products" is not, but is noted.
+6. **Unpublished APIs (C7):** a product with chat that advertises an open API without saying what it
+   covers is kept as "could not verify".
+
+### How reliable this is
+
+- A second pass re-checked every option kept in the first pass. 39 of them were then cut, and 19
+  first-pass cuts were brought back, mostly because of the shared readings above.
+- A separate reviewer assessed 48 randomly chosen cuts without seeing the first decision and agreed
+  on 46 (96%). That is inside the 1-in-20 limit, but not by much. Both differences were restored
+  as "could not verify".
+- Most cuts under C7 rest on finding no messaging API, which is weaker than a vendor saying there
+  is none. A few products had no public help center to check.
+- Some sites block automated reading. Where an archived copy was used, the reason says so.
+- phpBB and Simple Machines Forum were cut from their source code, because their sites could not be
+  read.
+
+The full per-option decisions are in `results.csv`.
 
 ## Notes for the next round
 
-None yet.
+- **Channel size is not covered by any requirement.** Several engines cap how many people one channel
+  can hold: Liveblocks 100 connected at once, ConnectyCube 100 to 250, Twilio 1,000, Agora 1,000 to
+  5,000, ZEGOCLOUD 200 to 2,000, Nexconn 3,000 and Tencent 2,000 to 6,000. Large regions and nationwide
+  channels could exceed these. Ask the user whether to add a requirement.
+- **Time limits:** Agora can recall a message for 7 days and ZEGOCLOUD for 24 hours, which weakens
+  moderation. Ably keeps history for at most 365 days.
+- **Separate test environments (C13)** were confirmed for only a few hosted vendors.
+- **Same product, two ids:** compare each product once, for example `mattermost` and
+  `mattermost-server`.
+- **Hosted services closing while the open source version continues:** InstantDB, ElectricSQL and
+  PartyKit, all kept as building blocks.
+- **50 options are kept only as "could not verify".** Most need a vendor conversation or a login.
 
 ## Results
 
 | Entered | Cut | Kept | Kept because it could not be verified | Undecided |
 |---|---|---|---|---|
-| 838 | 472 | 366 | 95 | 0 |
+| 838 | 492 | 346 | 50 | 0 |
 
 ### Cut, by criterion
 
 | Criterion | Options cut |
 |---|---|
-| C7 | 291 |
-| C9 | 44 |
-| C1 | 41 |
-| C10 | 37 |
-| C8 | 20 |
+| C7 | 320 |
+| C1 | 43 |
+| C9 | 40 |
+| C10 | 31 |
+| C3 | 22 |
 | C16 | 20 |
-| C3 | 17 |
+| C8 | 11 |
+| C5 | 3 |
 | C15 | 1 |
-| C5 | 1 |
+| C12 | 1 |
 
-### Options cut (472)
+### Options cut (492)
 
 | Option | Track | Criterion | Reason | Evidence | Checked |
 |---|---|---|---|---|---|
-| [Slack](https://slack.com) | Commercial | C7 | Slack API terms bar using its APIs to replicate or compete with Slack, so F3 could not build its own chat screens on it. | [source](https://slack.com/terms-of-service/api) | 2026-12-21 |
+| [Slack](https://slack.com) | Commercial | C7 | API terms do not allow using the APIs to replicate or compete with Slack's services, which would cover a replacement client. | [source](https://slack.com/terms-of-service/api) | 2026-12-21 |
 | [Microsoft Teams](https://www.microsoft.com/microsoft-teams) | Commercial | C15 | One team holds at most 1,000 channels and 25,000 members; F3 has over 5,000 AO channels, so F3 cannot fit in one team. | [source](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams) | 2026-12-21 |
 | [Discord](https://discord.com) | Commercial | C7 | Consumer chat app; its Social SDK is for games and does not support web, and its bot API needs members to use Discord's own app. | [source](https://discord.com/developers/social-sdk) | 2026-12-21 |
 | [Root](https://rootapp.com) | Commercial | C7 | Community chat app; its developer platform only runs apps and bots inside Root's own client. | [source](https://www.rootapp.com/developer-terms-of-service) | 2026-12-21 |
-| [Pumble](https://pumble.com) | Commercial | C8 | The API cannot create users, and each person must generate their own key inside Pumble. | [source](https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/) | 2026-12-21 |
+| [Pumble](https://pumble.com) | Commercial | C7 | Service terms do not allow using the service to produce a substantially similar product, which would cover a replacement chat client. | [source](https://cake.com/terms) | 2026-12-21 |
 | [Chanty](https://www.chanty.com) | Commercial | C7 | Team chat app: no messaging API found (site, help and search checked); it offers one-way webhooks only. | [source](https://www.chanty.com/apps/) | 2026-12-21 |
 | [Flock](https://www.flock.com) | Commercial | C10 | The API can send and fetch messages, but its method list has no way to edit or delete one. | [source](https://docs.flock.com/) | 2026-12-21 |
 | [Ryver](https://ryver.com) | Commercial | C10 | The documented API creates messages, teams and memberships, but shows no way to edit or delete a message. | [source](https://api.ryver.com/ryvrest_api_examples.html) | 2026-12-21 |
-| [Twist](https://twist.com) | Commercial | C1 | Twist has announced it closes on March 1, 2027 and is moving workspaces to Todoist Comms. | [source](https://twist.com/help/articles/move-your-team-from-twist-to-todoist-comms-cAhB9a6GO) | 2026-12-21 |
+| [Twist](https://twist.com) | Commercial | C1 | The site no longer offers sign-up, points new customers to Todoist Comms, and says Twist closes on March 1, 2027. | [source](https://twist.com/pricing) | 2026-12-21 |
 | [Zoho Connect](https://www.zoho.com/connect/) | Commercial | C7 | Intranet product; its API covers posts, groups, tasks, events and manuals, not chat messaging. | [source](https://www.zoho.com/connect/api/introduction.html) | 2026-12-21 |
 | [Brosix](https://www.brosix.com) | Commercial | C7 | Team messenger; its API only sends one-way notifications into Brosix. | [source](https://www.brosix.com/integrations/) | 2026-12-21 |
 | [Rock](https://rock.so) | Commercial | C9 | The public API only creates messages, tasks and notes through a bot in one space; it cannot create spaces or manage members. | [source](https://www.rock.so/public-api) | 2026-12-21 |
 | [Clariti](https://clariti.app) | Commercial | C7 | Email and team chat app: no messaging API found (site, help and search checked). | [source](https://clariti.app/features/integrations/) | 2026-12-21 |
 | [Glue](https://glue.ai) | Commercial | C7 | Team chat app; its API acts only as an app user, and tokens for ordinary members are not yet offered, so F3's screens could not post as members. | [source](https://docs.glue.ai/developers/authentication/oauth-2-0-authentication) | 2026-12-21 |
-| [Pronto](https://pronto.io) | Commercial | C10 | The message API takes only text and files, with no field for custom data. | [source](https://developers.pronto.io/) | 2026-12-21 |
+| [Pronto](https://pronto.io) | Commercial | C8 | Each member's API token is created inside the Pronto app by an administrator, and no way for F3's server to issue tokens or use its own login is documented. | [source](https://developers.pronto.io/overview) | 2026-12-21 |
 | [Chatstead](https://chatstead.com) | Commercial | C7 | Self-hosted team chat sold with source code: no messaging API found (site, help and search checked). | [source](https://chatstead.com/docs) | 2026-12-21 |
 | [Teamwork Chat](https://www.teamwork.com/chat/) | Commercial | C7 | Team chat app; the vendor's developer site covers its other products but has no API for Chat. | [source](https://www.teamwork.com/developers/) | 2026-12-21 |
-| [ClickUp Chat](https://clickup.com/features/chat) | Commercial | C10 | The chat API is marked experimental and its message format has no field for custom data. | [source](https://developer.clickup.com/reference/createchatmessage) | 2026-12-21 |
-| [Basecamp](https://basecamp.com) | Commercial | C10 | The chat API posts plain or rich text lines and has no field for custom data. | [source](https://raw.githubusercontent.com/basecamp/bc3-api/master/sections/campfires.md) | 2026-12-21 |
+| [Basecamp](https://basecamp.com) | Commercial | C8 | Members sign in with a vendor account through 37signals Launchpad; no sign-in through F3's own login or server-issued member tokens is documented. | [source](https://raw.githubusercontent.com/basecamp/bc3-api/master/sections/authentication.md) | 2026-12-21 |
 | [Hive](https://hive.com) | Commercial | C7 | Project management app; its API covers projects and posts one-way automated messages to a group, not member chat. | [source](https://developers.hive.com/reference/post_messages-1) | 2026-12-21 |
 | [ProofHub](https://www.proofhub.com) | Commercial | C7 | Project management app; its API covers projects, tasks, discussion topics, files and people, not chat. | [source](https://github.com/ProofHub/api_v3) | 2026-12-21 |
+| [Bitrix24](https://www.bitrix24.com) | Commercial | C3 | Chat API offers a single like on a message and lists no emoji reactions or threads, and these cannot be added using the engine's own message data. | [source](https://apidocs.bitrix24.com/api-reference/chats/messages/index.html) | 2026-12-21 |
 | [Missive](https://missiveapp.com) | Commercial | C7 | Shared email inbox app; its API adds posts to email conversations and does not cover members' chat. | [source](https://missiveapp.com/docs/developers/rest-api/endpoints) | 2026-12-21 |
 | [Spike](https://www.spikenow.com) | Commercial | C7 | Email and chat app: no messaging API found (site, help and search checked). | [source](https://www.spikenow.com/help/) | 2026-12-21 |
+| [RingCentral Team Messaging](https://www.ringcentral.com) | Commercial | C7 | API license terms do not allow apps that substantially replicate RingCentral's products or its own client apps. | [source](https://www.ringcentral.com/legal/apilitos.html) | 2026-12-21 |
 | [Dialpad](https://www.dialpad.com) | Commercial | C10 | The API manages channels and members, but can only send messages and has no way to edit or delete one. | [source](https://developers.dialpad.com/llms.txt) | 2026-12-21 |
 | [Nextiva](https://www.nextiva.com) | Commercial | C7 | Business phone and contact center service; its SDKs cover contact center work, and no team chat API was found (site, help and search checked). | [source](https://developer.nextiva.com/nextiva/docs/overview-of-sdks) | 2026-12-21 |
 | [8x8 Work](https://www.8x8.com) | Commercial | C9 | The beta chat API only sends and fetches messages in a room; it does not manage rooms or members. | [source](https://developer.8x8.com/actions-events/docs/getting-started-chapi) | 2026-12-21 |
 | [GoTo Connect](https://www.goto.com/connect) | Commercial | C7 | Business phone service; its messaging API covers customer channels such as SMS and WhatsApp, not team chat. | [source](https://developer.goto.com/guides/GoToConnect/18_HOW_useMessagingV2Api/) | 2026-12-21 |
 | [Roam](https://ro.am) | Commercial | C7 | Virtual office app; a member's API token posts only as a personal bot, so F3's screens could not post as members. | [source](https://developer.ro.am/docs/guides/chat) | 2026-12-21 |
 | [Gather](https://www.gather.town) | Commercial | C7 | Virtual office app: no messaging API found (site, help and search checked). | [source](https://support.help.gather.town/) | 2026-12-21 |
+| [Kumospace](https://www.kumospace.com) | Commercial | C7 | Virtual office with built-in chat; no messaging API found (site, help and search checked). | [source](https://www.kumospace.com/team-chat) | 2026-12-21 |
 | [Tandem](https://tandem.chat) | Commercial | C7 | Virtual office app: no messaging API found (site, help and search checked). | [source](https://tandem.chat/integrations) | 2026-12-21 |
 | [Trillian for Business](https://trillian.im) | Commercial | C10 | The server API manages group chats, members and history, but documents no way to send or edit a message. | [source](https://trillian.im/help/api/v2/) | 2026-12-21 |
 | [Output Messenger](https://www.outputmessenger.com) | Commercial | C10 | The API creates users and rooms and sends messages, but documents no way to edit or delete one. | [source](https://support.outputmessenger.com/send-chat-api/) | 2026-12-21 |
 | [BigAnt Office Messenger](https://www.bigantsoft.com) | Commercial | C7 | Office messenger; its SDK sends messages into BigAnt's own client and does not support building another client. | [source](https://www.bigantsoft.com/im/bigantsdk.aspx) | 2026-12-21 |
-| [Ando](https://ando.so) | Commercial | C9 | The API can create channels and add members, but its published specification has no way to remove a member. | [source](https://api.ando.so/openapi.json) | 2026-12-21 |
+| [Thirdlane Connect](https://www.thirdlane.com) | Commercial | C7 | The published messaging API only sends texts or posts into a Connect channel or direct message; no way to read, edit or delete team chat is documented. | [source](https://www.thirdlane.com/platform/api/) | 2026-12-21 |
 | [SuperApp](https://superapp.chat) | Commercial | C7 | AI team chat app: no messaging API found (site, help and search checked). | [source](https://superapp.chat/) | 2026-12-21 |
 | [PromptQL](https://promptql.io) | Commercial | C7 | AI workspace with shared rooms; its SDK for building on it is listed as coming soon. | [source](https://promptql.io/multiplayer-ai-sdk) | 2026-12-21 |
 | [Threema Work](https://threema.com/work) | Commercial | C7 | Secure messenger; its Gateway API exchanges messages with people who use Threema's own apps. | [source](https://threema.com/en/products/work/gateway) | 2026-12-21 |
@@ -167,50 +263,54 @@ None yet.
 | [stashcat](https://stashcat.com) | Commercial | C7 | Secure messenger: no messaging API found (site, help and search checked); it offers incoming webhooks only. | [source](https://stashcat.com/download-support) | 2026-12-21 |
 | [ginlo Business](https://www.ginlo.net) | Commercial | C7 | Secure messenger; its documented API covers importing and syncing users, not messaging. | [source](https://app-help.ginlo.net/docs/en/cockpit/index.html) | 2026-12-21 |
 | [Stackfield](https://www.stackfield.com) | Commercial | C7 | Collaboration app; its API covers tasks and one-way webhooks that create messages. | [source](https://www.stackfield.com/developer-api) | 2026-12-21 |
-| [Olvid](https://olvid.io) | Commercial | C7 | Secure messenger; its developer tool is a bot that runs as an Olvid app, with no server API for members' chat. | [source](https://doc.bot.olvid.io/en/stable/) | 2026-12-21 |
+| [BlackBerry Messenger Enterprise](https://www.blackberry.com) | Commercial | C7 | Secure messaging app whose SDK is no longer listed among BlackBerry developer products; no messaging API found (site, help and search checked). | [source](https://www.blackberry.com/en/secure-communications/support/developers) | 2026-12-21 |
 | [Tixeo](https://www.tixeo.com) | Commercial | C7 | Secure video meeting product: no messaging API found (site, help and search checked). | [source](https://www.tixeo.com/en/) | 2026-12-21 |
 | [Diode Collab](https://diode.io) | Commercial | C7 | Peer-to-peer collaboration app; its API controls one installed copy of the app, with no server for F3 to call. | [source](https://app.docs.diode.io/docs/admin/diode-api-docs/) | 2026-12-21 |
 | [Grape](https://www.grape.io) | Commercial | C1 | The company behind Grape filed for insolvency in November 2021 and its website no longer responds. | [source](https://www.trendingtopics.eu/grape-insolvenz/) | 2026-12-21 |
 | [Connecteam](https://connecteam.com) | Commercial | C7 | Chat API only creates conversations and posts as a custom publisher; no endpoint to read history or send as a member, and no client SDK. | [source](https://developer.connecteam.com/docs/chat-overview.md) | 2026-12-21 |
 | [Staffbase](https://staffbase.com) | Commercial | C7 | Chat API only creates and deletes conversations; it has no endpoint to read messages, so members would chat in Staffbase's apps. | [source](https://developers.staffbase.com/openapi/chatapi.yaml) | 2026-12-21 |
 | [Blink](https://www.joinblink.com) | Commercial | C7 | Chat API acts only as an app identity (bot); no member-level API or client SDK, so members chat in Blink's own apps. | [source](https://developer.joinblink.com/reference/sendmessage.md) | 2026-12-21 |
+| [LumApps](https://www.lumapps.com) | Commercial | C7 | Intranet platform; its public API covers content, communities, users and notifications, not chat; chat is the separate Beekeeper product. | [source](https://api.lumapps.com/docs/lumapps-public-api/0f8fac59d1995-api-reference) | 2026-12-21 |
 | [Flip](https://www.getflip.com) | Commercial | C7 | Public API covers channel posts, comments, tasks and users; no chat or direct message API found. | [source](https://developers.getflip.com/llms.txt) | 2026-12-21 |
 | [Speakap](https://www.speakap.com) | Commercial | C7 | API covers users, groups and timeline messages (posts); no chat or direct message resource (site, docs and search checked). | [source](https://developer.speakap.io/portal/reference/resources/message/introduction) | 2026-12-21 |
 | [Workvivo](https://www.workvivo.com) | Commercial | C7 | Chat API creates channels, adds members and posts as bots; no endpoint to read history or send as a member. | [source](https://developer.workvivo.com/openapi/api-reference.json) | 2026-12-21 |
-| [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | Commercial | C8 | Yammer API access is by Microsoft Entra or Yammer tokens per user, so every member would need an account in a Microsoft network. | [source](https://learn.microsoft.com/en-us/rest/api/yammer/oauth-2) | 2026-12-21 |
 | [Firstup](https://firstup.io) | Commercial | C7 | Employee communications platform; no messaging API found (site, help and search checked); API covers content publishing, feeds, users and groups. | [source](https://developers.firstup.io/endpoints/openapi.md) | 2026-12-21 |
 | [Poppulo](https://www.poppulo.com) | Commercial | C7 | Employee communications platform; no messaging API found (site, help and search checked); GraphQL API covers feeds, content, users and reporting. | [source](https://developer.poppulo.com/api-reference/graphql/overview/getting-started) | 2026-12-21 |
-| [MangoApps](https://www.mangoapps.com) | Commercial | C10 | Chat API message post takes text and attachments only; message metadata is written by the server only, so F3 cannot attach custom data. | [source](https://www.mangoapps.com/api-docs/openapi.yaml) | 2026-12-21 |
+| [HubEngage](https://www.hubengage.com) | Commercial | C7 | Employee communications app; no messaging API found (site, help and search checked). | [source](https://www.hubengage.com/platform/enterprise-integrations/) | 2026-12-21 |
 | [Simpplr](https://www.simpplr.com) | Commercial | C7 | Intranet product; no messaging API found (site, help and search checked); public API lists people and content endpoints. | [source](https://developer.simpplr.com/llms.txt) | 2026-12-21 |
-| [Jostle](https://jostle.me) | Commercial | C9 | API creates discussions and posts messages, but has no endpoint to add or remove members of an existing discussion. | [source](https://api.jostle.me/llms.txt) | 2026-12-21 |
+| [Humand](https://humand.co) | Commercial | C7 | Employee app whose Chat API sends only as bot users through an API key; no way to issue member tokens to another app is documented. | [source](https://api-prod.humand.co/marty/docs/api) | 2026-12-21 |
 | [Oneteam](https://www.oneteam.io) | Commercial | C7 | Frontline employee app; no messaging API found (site, help and search checked); help center covers HR syncs, webhooks and SSO. | [source](https://help.oneteam.io/nl/collections/2848556-integraties-api) | 2026-12-21 |
 | [YOOBIC](https://yoobic.com) | Commercial | C7 | Public API chat support is a single send-message endpoint (POST /public/api/chats); no way to read messages or manage chats. | [source](https://docs.yoobic.com/api.html) | 2026-12-21 |
 | [theEMPLOYEEapp](https://theemployeeapp.com) | Commercial | C7 | Frontline employee app; no messaging API found (site, help and search checked); integrations cover user provisioning and learning. | [source](https://help.theemployeeapp.com/integrations?hsLang=en) | 2026-12-21 |
 | [weavix](https://weavix.com) | Commercial | C7 | REST API is for administrators to send and search channel messages; no member-level API or client SDK found. | [source](https://artifacts.apis.io/weavix/openapi/weavix-channels-messaging-api-openapi.yml) | 2026-12-21 |
 | [Zello](https://zello.com) | Commercial | C10 | Channel API can send text and images but has no command to edit or delete a message or attach custom data. | [source](https://raw.githubusercontent.com/zelloptt/zello-channel-api/master/API.md) | 2026-12-21 |
-| [Lark](https://www.larksuite.com) | Commercial | C8 | Acting as a member needs a user_access_token from Lark's own sign-in and consent page, so every member needs a Lark account. | [source](https://open.larksuite.com/document/common-capabilities/sso/api/obtain-oauth-code.md) | 2026-12-21 |
-| [Feishu](https://www.feishu.cn) | Commercial | C8 | Acting as a member needs a user_access_token from Feishu's own sign-in and consent, so every member needs a Feishu account. | [source](https://open.feishu.cn/document/common-capabilities/sso/api/obtain-oauth-code.md) | 2026-12-21 |
-| [DingTalk](https://www.dingtalk.com) | Commercial | C8 | Acting as a member needs a user token from DingTalk's own OAuth sign-in, so every member needs a DingTalk account. | [source](https://help.dingtalk.io/open/development/obtain-identity-credentials.md) | 2026-12-21 |
-| [Chatwork](https://go.chatwork.com) | Commercial | C8 | API access for a member is by OAuth sign-in to that member's Chatwork account. | [source](https://developer.chatwork.com/docs/oauth) | 2026-12-21 |
-| [LINE WORKS](https://line-works.com) | Commercial | C8 | Member-level API access requires logging in with a LINE WORKS account (OAuth). | [source](https://developers.worksmobile.com/en/docs/auth-oauth) | 2026-12-21 |
+| [Voxer](https://www.voxer.com) | Commercial | C7 | Push-to-talk app; its only developer offering is a 2021 beta client SDK whose sign-up page is gone; no server messaging API found (site, help and search checked). | [source](https://www.voxer.com/blog/voxer-sdk/) | 2026-12-21 |
+| [DingTalk](https://www.dingtalk.com) | Commercial | C7 | The server API index lists chat messages sent and recalled by robots only; no way to read and send as a member was found. | [source](https://open.dingtalk.com/llms-docs/zh-CN/llms-open-app-server-api.txt) | 2026-12-21 |
+| [Chatwork](https://go.chatwork.com) | Commercial | C3 | The API lists no emoji reactions or threads, and messages are plain text, so these cannot be added using the engine's own message data. | [source](https://developer.chatwork.com/llms.txt) | 2026-12-21 |
+| [LINE WORKS](https://line-works.com) | Commercial | C7 | The API sends chat messages as a bot only; no way to read and send as a member is documented. | [source](https://developers.worksmobile.com/en/docs/api) | 2026-12-21 |
 | [WowTalk](https://www.wowtalk.jp) | Commercial | C7 | Japanese business chat; no messaging API found (site, help and search checked). | [source](https://support.wowtalk.jp/) | 2026-12-21 |
 | [direct](https://direct4b.com) | Commercial | C7 | Japanese field chat; its developer offering is a bot SDK (daab), so members would chat in direct's own apps. | [source](https://daab.direct4b.com/) | 2026-12-21 |
-| [Talknote](https://talknote.com) | Commercial | C8 | Each access token is issued to a Talknote user after that user logs in, so every member needs a Talknote account. | [source](https://developer.talknote.com/doc/tag/contents/tn-token.tag) | 2026-12-21 |
-| [NAVER WORKS](https://naver.worksmobile.com) | Commercial | C8 | Member-level API access requires logging in with a NAVER WORKS account (OAuth). | [source](https://developers.worksmobile.com/kr/docs/auth-oauth) | 2026-12-21 |
+| [Talknote](https://talknote.com) | Commercial | C9 | The API only reads and posts messages; it lists no calls to create groups or to add and remove members. | [source](https://developer.talknote.com/doc/tag/tn-left-menu.tag) | 2026-12-21 |
+| [NAVER WORKS](https://naver.worksmobile.com) | Commercial | C7 | Shares the LINE WORKS API, which sends chat messages as a bot only; no way to read and send as a member is documented. | [source](https://developers.worksmobile.com/en/docs/api) | 2026-12-21 |
 | [Kakao Work](https://www.kakaowork.com) | Commercial | C7 | Web API is for bots (app key); members chat in Kakao Work's own apps and there is no member-level client API. | [source](https://docs.kakaowork.com/kakao_work/webapireference/messages/) | 2026-12-21 |
 | [JANDI](https://www.jandi.com) | Commercial | C7 | Korean team chat; no messaging API found (site, help and search checked); only incoming and outgoing webhooks are documented. | [source](https://support.jandi.com/en) | 2026-12-21 |
-| [Swit](https://swit.io) | Commercial | C8 | API access is by Swit OAuth authorization with message scopes, so every member needs a Swit account. | [source](https://swit-christiankim.github.io/node-swit-sdk/docs/getting-started/oauth/) | 2026-12-21 |
-| [Dooray!](https://dooray.com) | Commercial | C8 | API calls use a personal authentication token of a Dooray member, so every member needs a Dooray account. | [source](https://github.com/dooray-go/dooray-sdk) | 2026-12-21 |
+| [Dooray!](https://dooray.com) | Commercial | C8 | The API uses a personal token tied to each member, and no way for F3's server to issue those tokens was found. | [source](https://github.com/dooray-go/dooray-sdk) | 2026-12-21 |
 | [Talkspirit](https://www.talkspirit.com) | Commercial | C7 | REST API is a partner API for directory, roles, tasks, meetings and documents; it lists no chat message endpoints. | [source](https://support.talkspirit.com/en/integrations/partner-api) | 2026-12-21 |
+| [Jamespot](https://www.jamespot.com) | Commercial | C7 | Social intranet; its published API covers users, groups, articles and comments, not chat. | [source](https://jamespot.com/documents-techniques/) | 2026-12-21 |
+| [Arattai](https://www.arattai.in) | Commercial | C7 | Consumer messenger; no messaging API found (site, help and search checked); its Zapier connector only posts to channels. | [source](https://help.arattai.in/portal/en/kb/articles/integrating-zapier-with-arattai) | 2026-12-21 |
 | [JioChat](https://www.jiochat.com) | Commercial | C7 | Consumer messenger; no messaging API found (site, help and search checked). | [source](https://www.jio.com/help/faq/jio-apps/jiochat/what-is-jiochat/) | 2026-12-21 |
-| [Pachca](https://pachca.com) | Commercial | C8 | API tokens belong to Pachca employees or bots; acting for a member needs that member's Pachca account and consent. | [source](https://github.com/pachca/openapi/blob/HEAD/apps/docs/content/api/authorization.mdx) | 2026-12-21 |
-| [Mighty Networks](https://www.mightynetworks.com) | Commercial | C10 | GraphQL message create takes text, assets and link only, with no custom data field. | [source](https://docs.onmighty.com/graphql-reference/types/CreateMessageInput.md) | 2026-12-21 |
-| [Circle](https://circle.so) | Commercial | C10 | Chat and DM APIs exist, but message create takes only rich text, with no custom data field. | [source](https://api-headless.circle.so/api/headless_client/v1/swagger.yaml) | 2026-12-21 |
+| [Compass](https://getcompass.ru) | Commercial | C7 | Team messenger; its published API is bot-only (send messages, reactions, list groups) and cannot act as a member. | [source](https://github.com/getCompass/userbot) | 2026-12-21 |
+| [VK Teams](https://biz.mail.ru/teams/) | Commercial | C7 | Team messenger; its published API is a Bot API that works only through bot accounts, not as a member. | [source](https://github.com/mail-ru-im/bot-python) | 2026-12-21 |
+| [eXpress](https://express.ms) | Commercial | C7 | Team messenger; its developer docs cover only chatbots and in-app mini apps, with no API to act as a member (docs index read as archived 2026-05-16). | [source](http://web.archive.org/web/20260516080350/https://docs.express.ms/) | 2026-12-21 |
+| [Mighty Networks](https://www.mightynetworks.com) | Commercial | C10 | The API can create and delete chat messages, but its full list of changes has none for editing a chat message. | [source](https://docs.onmighty.com/_llms/mighty-api.txt) | 2026-12-21 |
 | [Skool](https://www.skool.com) | Commercial | C7 | Community platform with Zapier integration only; no messaging API found (site, help and search checked). | [source](https://help.skool.com/article/56-zapier-integration) | 2026-12-21 |
 | [Heartbeat](https://www.heartbeat.chat) | Commercial | C10 | API can create chat messages but has no endpoint to edit or delete them. | [source](https://heartbeat.readme.io/llms.txt) | 2026-12-21 |
 | [Bettermode](https://bettermode.com) | Commercial | C10 | Chat mutations have no custom data field and no single-message delete. | [source](https://developers.bettermode.com/docs/types/common/inputs/send-message-to-chat-input/) | 2026-12-21 |
+| [Hivebrite](https://hivebrite.io) | Commercial | C7 | Community platform; its public APIs cover users, groups, posts, comments, forums and events, with no chat or messaging endpoints. | [source](https://docs.hivebrite.com/partner/user) | 2026-12-21 |
+| [Higher Logic Vanilla](https://www.higherlogic.com/vanilla/) | Commercial | C3 | Forum platform with an API; its product page lists forums and knowledge base but no real-time channels (read as archived 2026-12-20). | [source](http://web.archive.org/web/20261220001140/https://www.higherlogic.com/vanilla/) | 2026-12-21 |
 | [Gainsight Customer Communities](https://www.gainsight.com/customer-communities/) | Commercial | C3 | API covers topics, questions, ideas and replies; no chat or private messages. | [source](https://developer-portal.gainsight.com/docs/api/) | 2026-12-21 |
 | [Verint Community](https://www.verint.com/channel-automation/engagement-channels/verint-community/) | Commercial | C3 | REST API has forums and private conversations; no real-time chat channels. | [source](https://community.telligent.com/community/13/w/api-documentation/75275/get-conversation-rest-endpoint) | 2026-12-21 |
+| [Salesforce Experience Cloud](https://www.salesforce.com/products/experience-cloud/) | Commercial | C7 | Community sites built on Chatter feeds; the API guide limits polling for feed updates to once a minute, so another app cannot show near real-time chat. | [source](https://resources.docs.salesforce.com/260/latest/en-us/sfdc/pdf/salesforce_chatter_rest_api.pdf) | 2026-12-21 |
 | [Zoho CommunitySpaces](https://www.zoho.com/communityspaces/) | Commercial | C3 | API covers spaces, posts, events and manuals; no chat or direct messages. | [source](https://www.zoho.com/communityspaces/api/introduction.html) | 2026-12-21 |
 | [Jive](https://ignitetech.ai/software-library/jive/) | Commercial | C3 | REST API has discussions and direct messages; no real-time chat channels. | [source](https://developers.jivesoftware.com/api/v3/rest) | 2026-12-21 |
 | [Zapnito](https://zapnito.com) | Commercial | C7 | API covers users, groups, rooms and posts; no chat messaging. | [source](https://docs.zapnito.com/llms.txt) | 2026-12-21 |
@@ -224,8 +324,11 @@ None yet.
 | [Talkbase](https://talkbase.io) | Commercial | C1 | talkbase.io shows a domain registration expired page. | [source](https://talkbase.io/) | 2026-12-21 |
 | [Ning](https://www.ning.com) | Commercial | C3 | Posts, comments, photos and users; no chat or direct messages. | [source](https://developer.ning.com/docs/ningapi/1.0/index.html) | 2026-12-21 |
 | [Crowdstack](https://www.crowdstack.com) | Commercial | C10 | REST API reads chat rooms and reads and posts messages, but cannot edit or delete chat messages. | [source](https://pro.crowdstack.com/api/) | 2026-12-21 |
+| [Forumbee](https://forumbee.com) | Commercial | C7 | Forum and Q&A platform; its API retrieves community content and does not cover messaging. | [source](https://community.forumbee.com/t/p8yfw5q/api-overview-accessing-your-content-programmatically) | 2026-12-21 |
 | [Website Toolbox](https://www.websitetoolbox.com) | Commercial | C3 | Forum posts and private conversations; no real-time channels. | [source](https://cdn.websitetoolbox.com/docs/api/Forums-v1-swagger.json) | 2026-12-21 |
 | [XenForo](https://xenforo.com) | Commercial | C3 | Forums and private conversations; no real-time chat channels. | [source](https://docs.xenforo.com/api/openapi.json) | 2026-12-21 |
+| [ProBoards](https://www.proboards.com) | Commercial | C7 | Hosted forum with in-page plugins only; no messaging API found (site, help and search checked). | [source](https://www.proboards.com/forum-help-guide) | 2026-12-21 |
+| [Tapatalk Groups](https://www.tapatalk.com) | Commercial | C7 | Hosted forum service; no messaging API found (site, help and search checked); site and support pages read as archived in 2026. | [source](http://web.archive.org/web/20261220084837/https://www.tapatalk.com/) | 2026-12-21 |
 | [Groups.io](https://groups.io) | Commercial | C10 | Email group service: chat API has join, leave and history but no send, edit or delete of chat messages. | [source](https://groups.io/api) | 2026-12-21 |
 | [Gaggle Mail](https://gaggle.email) | Commercial | C10 | Email list service: API sends group messages but cannot edit or delete them. | [source](https://developers.gaggle.email/llms.txt) | 2026-12-21 |
 | [Answerbase](https://answerbase.com) | Commercial | C7 | Product Q&A platform; headless API is Q&A content, not messaging. | [source](https://answerbase.com/headless-customer-community-forum-api) | 2026-12-21 |
@@ -234,7 +337,6 @@ None yet.
 | [Thinkific Communities](https://www.thinkific.com) | Commercial | C7 | Admin API covers courses, users, groups and orders; no community or chat endpoints. | [source](https://developers.thinkific.com/api/api-documentation/) | 2026-12-21 |
 | [Podia](https://www.podia.com) | Commercial | C7 | Help center says there is no public API; no messaging API found (site, help and search checked). | [source](https://help.podia.com/en/?q=api) | 2026-12-21 |
 | [Uscreen](https://www.uscreen.tv) | Commercial | C7 | Video membership platform; Publisher API has no chat messaging. | [source](https://help.uscreen.tv/developers/api/) | 2026-12-21 |
-| [Whop](https://whop.com) | Commercial | C10 | Chat message API takes Markdown, attachments, GIFs and polls only, with no custom data field. | [source](https://docs.whop.com/api-reference/messages/send-message.md) | 2026-12-21 |
 | [Teachable](https://www.teachable.com) | Commercial | C7 | API covers courses, users, enrollments and sales; no messaging. | [source](https://docs.teachable.com/llms.txt) | 2026-12-21 |
 | [LearnWorlds](https://www.learnworlds.com) | Commercial | C10 | API manages community spaces and members but can only read community posts; no chat. | [source](https://www.learnworlds.dev/docs/api/17ce94ba40ba9-api) | 2026-12-21 |
 | [Graphy](https://graphy.com) | Commercial | C7 | Course platform; API gets school data; no messaging API found (site, help and search checked). | [source](https://help.graphy.com/support/solutions/articles/1060000131905-how-to-use-apis-to-get-data-from-your-graphy-course-platform-) | 2026-12-21 |
@@ -252,11 +354,13 @@ None yet.
 | [Locals](https://locals.com) | Commercial | C7 | Creator community site; no messaging API found (site, help and search checked). | [source](https://support.locals.com/en/) | 2026-12-21 |
 | [Memberful](https://memberful.com) | Commercial | C7 | Membership billing; GraphQL API covers members and plans, not messaging. | [source](https://memberful.com/docs/api-reference/memberful-api.md) | 2026-12-21 |
 | [Wix Groups](https://www.wix.com) | Commercial | C9 | Messaging API is between a business and a contact; no member group channels can be created. | [source](https://dev.wix.com/docs/api-reference/crm/communication/inbox/introduction.md) | 2026-12-21 |
+| [Clubhouse](https://www.clubhouse.com) | Commercial | C7 | Consumer audio and chat app; no messaging API found (site, help and search checked); help center read as archived 2026-10-19. | [source](https://www.clubhouse.com/) | 2026-12-21 |
 | [Disciple](https://www.disciple.community) | Commercial | C7 | API covers users, groups, posts and events; no chat messaging. | [source](https://api-docs.disciplemedia.com/) | 2026-12-21 |
-| [Mighty Pro](https://www.mightynetworks.com/mighty-pro) | Commercial | C10 | Same Mighty API: message create has no custom data field. | [source](https://docs.onmighty.com/graphql-reference/types/CreateMessageInput.md) | 2026-12-21 |
-| [Circle Plus](https://circle.so/plus/branded-app) | Commercial | C10 | Same Circle engine and API: chat message create takes only rich text, with no custom data field. | [source](https://api-headless.circle.so/api/headless_client/v1/swagger.yaml) | 2026-12-21 |
+| [Mighty Pro](https://www.mightynetworks.com/mighty-pro) | Commercial | C10 | Uses the same API as Mighty Networks, which can create and delete chat messages but lists no call for editing one. | [source](https://docs.onmighty.com/_llms/mighty-api.txt) | 2026-12-21 |
+| [Honeycommb](https://www.honeycommb.com) | Commercial | C7 | Community app builder; offers outgoing webhooks and Zapier actions; no API to read and send chat found (archived site and help, and search checked). | [source](http://web.archive.org/web/20260513032820/https://help.honeycommb.com/en/articles/12524239-webhooks) | 2026-12-21 |
 | [Passion.io](https://passion.io) | Commercial | C9 | Only programmatic messaging seen is Zapier send-to-channel and send-DM actions; no channel creation or member management. | [source](https://zapier.com/apps/passion-io/integrations.md) | 2026-12-21 |
-| [GroupApp](https://www.group.app) | Commercial | C10 | Public API creates channels and DMs, but message bodies have no custom data field. | [source](https://developers.group.app/openapi.yaml) | 2026-12-21 |
+| [BuddyBoss](https://buddyboss.com) | Commercial | C10 | WordPress community plugin; its REST API creates and deletes whole message threads but cannot edit or delete a single message. | [source](https://buddyboss.com/resources/api/) | 2026-12-21 |
+| [GroupApp](https://www.group.app) | Commercial | C8 | Direct messages need each member to connect a GroupApp account; no sign-in through F3's own login or server-issued member tokens is documented. | [source](https://developers.group.app/openapi.yaml) | 2026-12-21 |
 | [BuildFire](https://buildfire.com) | Commercial | C7 | SDK is for plugins inside BuildFire apps; public APIs have no messaging. | [source](https://sdk.buildfire.com/docs/public-apis) | 2026-12-21 |
 | [GoodBarber](https://www.goodbarber.com) | Commercial | C7 | App builder; public APIs cover users, groups, push and content; no chat messaging. | [source](https://classic.goodbarber.dev/api/schema_v1/) | 2026-12-21 |
 | [Shoutem](https://shoutem.com) | Commercial | C7 | App builder whose chat is a Sendbird extension; no messaging API of its own found. | [source](https://support.shoutem.com/article/367-sendbird-chat-extension) | 2026-12-21 |
@@ -270,11 +374,10 @@ None yet.
 | [Apollos](https://apollos.com) | Commercial | C7 | Church app service; no messaging API found (site, help and search checked). | [source](https://apollos.com/) | 2026-12-21 |
 | [Higher Logic Thrive](https://www.higherlogic.com/thrive/) | Commercial | C9 | The API handles discussions, private messages and community invitations but cannot create communities or remove members. | [source](https://api.connectedcommunity.org/v2.0/Help) | 2026-12-21 |
 | [Momentive Community](https://momentivesoftware.com/products/community/) | Commercial | C7 | Association online community with its own apps; no messaging API found (site, help and search checked) | [source](https://momentivesoftware.com/products/community/) | 2026-12-21 |
-| [MemberClicks Community](https://memberclicks.com/add-ons/community/) | Commercial | C7 | Community add-on advertising undocumented 'Open API Access'; documented MC API covers profiles and groups; no messaging API found (site, help and search checked) | [source](https://help.memberclicks.com/hc/en-us/articles/15442882637453-API-overview) | 2026-12-21 |
 | [Wild Apricot](https://www.wildapricot.com) | Commercial | C7 | API covers contacts, events, payments and one-off push messages to a contact (send only); no chat channels or message history. | [source](https://api.wildapricot.org/ui/swagger/publicAccess) | 2026-12-21 |
-| [Tradewing](https://www.tradewing.com) | Commercial | C7 | Association community platform advertising undocumented integration APIs; no messaging API found (site, help and search checked) | [source](https://www.tradewing.com/integrations/) | 2026-12-21 |
+| [Tradewing](https://www.tradewing.com) | Commercial | C7 | Association community platform with vendor-built integrations; no messaging API found (site, help and search checked). | [source](https://www.tradewing.com/integrations/custom-integrations/) | 2026-12-21 |
 | [Forj](https://www.forj.ai) | Commercial | C7 | The public API (Journey by Forj) covers groups, members, activities, courses and purchases; it has no messages or posts. | [source](https://mobilize.readme.io/llms.txt) | 2026-12-21 |
-| [Breezio](https://breezio.com) | Commercial | C7 | Community platform advertising undocumented AMS integration APIs; no messaging API found (site, help and search checked) | [source](https://breezio.com/integration/) | 2026-12-21 |
+| [Breezio](https://breezio.com) | Commercial | C7 | Community platform with threaded discussions that advertises undocumented AMS integration APIs; no messaging API found (site, help and search checked). | [source](https://breezio.com/integration/) | 2026-12-21 |
 | [Glue Up](https://www.glueup.com) | Commercial | C7 | The open API covers users, events, subscriptions, memberships and finance; no messaging. | [source](https://support.glueup.com/hc/en-us/articles/46960548123673-Glue-Up-open-API-v2) | 2026-12-21 |
 | [Raklet](https://www.raklet.com) | Commercial | C7 | REST API covers contacts, memberships, payments, events and board posts; no chat or direct messages. | [source](https://api.raklet.com/swagger/docs/v1) | 2026-12-21 |
 | [YourMembership](https://www.yourmembership.com) | Commercial | C3 | Member feed with posts, comments, likes and one-recipient private messages; no emoji reactions or group direct messages. | [source](https://ws.yourmembership.com/openapi) | 2026-12-21 |
@@ -284,6 +387,7 @@ None yet.
 | [Fonteva](https://fonteva.com) | Commercial | C7 | Salesforce membership software whose API covers membership, orders and payments; no messaging API found (site, help and search checked) | [source](https://restapi.fonteva.io) | 2026-12-21 |
 | [Nimble AMS](https://www.nimbleams.com) | Commercial | C7 | Salesforce association management software; no messaging API found (site, help and search checked) | [source](https://help.nimbleams.com/help/live/api) | 2026-12-21 |
 | [Novi AMS](https://www.noviams.com) | Commercial | C7 | API covers members, events, blogs, ecommerce and webhooks; no messaging. | [source](https://api-docs.noviams.com/api/collections/metadata/S11GQKak) | 2026-12-21 |
+| [Rhythm](https://www.rhythmsoftware.com) | Commercial | C7 | Association management software; its API covers contacts, membership, committees, events and finance, not messaging (docs index read as archived 2026-11-19). | [source](http://web.archive.org/web/20261119074307/https://docs.api.rhythmsoftware.com/) | 2026-12-21 |
 | [Wicket](https://wicket.io) | Commercial | C7 | Member data API; its Messages resource can only list, read and delete records, with no send and no chat. | [source](https://developers.wicket.io/docs/mdp/reference) | 2026-12-21 |
 | [SilkStart](https://www.silkstart.com) | Commercial | C7 | Association management software; no messaging API found (site, help and search checked) | [source](https://silkstartsupport.zendesk.com/hc/en-us) | 2026-12-21 |
 | [ClubExpress](https://www.clubexpress.com) | Commercial | C7 | The only documented web service verifies membership; no messaging. | [source](https://help.clubexpress.com/hc/en-us/articles/24623082171291-About-Web-Services) | 2026-12-21 |
@@ -328,7 +432,6 @@ None yet.
 | [Stack Team App](https://www.teamapp.com) | Commercial | C7 | Team and club app builder used through its own apps: no messaging API found (site, help and search checked) | [source](https://support.teamapp.com/en/result?q=API) | 2026-12-21 |
 | [Pitchero](https://www.pitchero.com) | Commercial | C7 | Sports club website and app service: no messaging API found (site, help and search checked) | [source](https://help.pitchero.com/sitemap.xml) | 2026-12-21 |
 | [BenchApp](https://www.benchapp.com) | Commercial | C7 | Its AI assistant connector handles attendance, rosters, schedules, reminders and payments, with no chat send or read; no messaging API found. | [source](https://www.benchapp.com/features/ai-assistant) | 2026-12-21 |
-| [Klubraum](https://klubraum.com) | Commercial | C10 | REST API posts only text or HTML, authored by the token's owner: no custom data and no way to post under another member's name. | [source](https://api.klubraum.com/v1/openapi.json) | 2026-12-21 |
 | [SportEasy](https://www.sporteasy.net) | Commercial | C7 | Team and club management app: no messaging API found (site, help and search checked) | [source](https://www.sporteasy.net/en/) | 2026-12-21 |
 | [SportMember](https://www.sportmember.com) | Commercial | C7 | Club management app used through its own apps and website: no messaging API found (site, help and search checked) | [source](https://www.sportmember.com/en/faq) | 2026-12-21 |
 | [TeamLinkt](https://teamlinkt.com) | Commercial | C7 | Youth sports management app: no messaging API found (site, help and search checked) | [source](https://help.teamlinkt.com/en/?q=API) | 2026-12-21 |
@@ -344,6 +447,7 @@ None yet.
 | [Teamstuff](https://teamstuff.com) | Commercial | C1 | App Store listing was last updated 2018-05-27 and the teamstuff.com domain is for sale. | [source](https://itunes.apple.com/lookup?id=569378409&country=us) | 2026-12-21 |
 | [Clubspot](https://theclubspot.com) | Commercial | C7 | Club management software whose API covers members, orders, reservations and events only: no messaging API found (site, help and search checked) | [source](https://api.theclubspot.com/) | 2026-12-21 |
 | ClubSpace | Commercial | C7 | Two unrelated club apps use this name, both used through their own apps and sites: no messaging API found (site, help and search checked) | [source](https://www.club-space.de/) | 2026-12-21 |
+| TinyClub | Commercial | C1 | The App Store entry is no longer available, and no Google Play listing or official site was found. | [source](https://itunes.apple.com/lookup?id=6742506237&country=us) | 2026-12-21 |
 | Pinch | Commercial | C7 | Community and event management app: no messaging API found (site, help and search checked) | [source](https://www.addpinch.com/) | 2026-12-21 |
 | Clubster | Commercial | C7 | Club engagement app used through its own apps and website: no messaging API found (site, help and search checked) | [source](https://clubster.com/support) | 2026-12-21 |
 | Society | Commercial | C7 | Club and society app used through its own apps: no messaging API found (site, help and search checked) | [source](https://www.createyoursociety.com/) | 2026-12-21 |
@@ -357,6 +461,7 @@ None yet.
 | MemberDay | Commercial | C7 | Club management software with a built-in member chat: no messaging API found (site, help and search checked) | [source](https://help.memberday.com/app) | 2026-12-21 |
 | [Subsplash](https://www.subsplash.com) | Commercial | C7 | REST API covers groups, members, events, media, giving and push notifications; no chat messages. | [source](https://support.subsplash.com/en/articles/11610463-subsplash-api) | 2026-12-21 |
 | [Planning Center](https://www.planningcenter.com) | Commercial | C7 | The public Chat API documents only the organization record, with no message or channel endpoints. | [source](https://api.planningcenteronline.com/chat/v2/documentation/2026-11-10) | 2026-12-21 |
+| [Realm](https://www.acstechnologies.com) | Commercial | C7 | Church management software with its own chat; no messaging API found (site, help and search checked); the vendor's developer docs cover other products. | [source](https://help.acst.com/en/search?queryString=API&page=1&) | 2026-12-21 |
 | [MinistryPlatform](https://www.acstechnologies.com/ministryplatform/) | Commercial | C7 | REST API covers records, files and email and text communications; no chat channels. | [source](https://help.acst.com/en/ministryplatform/developer-resources/developer-resources/rest-api) | 2026-12-21 |
 | [Pushpay / ChurchStaq](https://pushpay.com) | Commercial | C7 | APIs cover church database records, groups, events and giving; no chat messaging. | [source](https://docs.pushpay.io/) | 2026-12-21 |
 | [Tithely](https://get.tithe.ly) | Commercial | C7 | Public API covers payments, accounts and organizations; nothing for its app's group chat. | [source](https://docs.tithe.ly/reference/introduction) | 2026-12-21 |
@@ -364,6 +469,7 @@ None yet.
 | [Elvanto](https://www.elvanto.com) | Commercial | C7 | API covers people, groups, services, songs, calendar and financials; no messaging. | [source](https://www.elvanto.com/api/) | 2026-12-21 |
 | [Flocknote](https://flocknote.com) | Commercial | C7 | Church email and text messaging service; no messaging API found (site, help and search checked) | [source](https://help.flocknote.com/) | 2026-12-21 |
 | [Gloo](https://gloo.com) | Commercial | C7 | Developer APIs are for AI text generation (its AI chat API is retired); no member-to-member messaging. | [source](https://docs.gloo.com/api-guides/chat.md) | 2026-12-21 |
+| [Faithlife](https://faithlife.com) | Commercial | C7 | Church and Bible study platform; its API covers accounts, groups, notes and comments, not messaging (docs read as archived 2026-11-09). | [source](http://web.archive.org/web/20261109193239/https://developer.faithlife.com/) | 2026-12-21 |
 | [Text In Church](https://textinchurch.com) | Commercial | C7 | API sends and lists SMS, email and voice broadcasts; no in-app chat or channels. | [source](https://api-docs.textinchurch.com/reference/get_message.md) | 2026-12-21 |
 | [Ekklesia](https://ekklesia.app) | Commercial | C7 | The listed site shows only a placeholder for an NFT Bible project (dated 2022); no messaging API found (site, help and search checked) | [source](https://ekklesia.app) | 2026-12-21 |
 | [Church Social](https://churchsocial.com) | Commercial | C7 | REST API covers only public events and sermons. | [source](https://help.churchsocial.com/article/29-rest-api) | 2026-12-21 |
@@ -382,11 +488,12 @@ None yet.
 | [ParentSquare](https://www.parentsquare.com) | Commercial | C7 | School and family communication platform; no messaging API found (site, help and search checked) | [source](https://www.parentsquare.com/resources/help-center/) | 2026-12-21 |
 | [ClassDojo](https://www.classdojo.com) | Commercial | C7 | ClassDojo says it is only exploring an API, which is not yet available. | [source](https://www.classdojo.com/classdojo-api-mcp/) | 2026-12-21 |
 | [Bloomz](https://bloomz.com) | Commercial | C7 | Partner API is read-only (posts, events, documents, athletics) with webhooks; it cannot send messages. | [source](https://bloomz.com/platform-partner-api) | 2026-12-21 |
+| [Konstella](https://www.konstella.com) | Commercial | C7 | Parent-group app with its own chat; no messaging API found (site, help and search checked). | [source](https://www.konstella.com/faq.html) | 2026-12-21 |
 | [BAND](https://www.band.us) | Commercial | C7 | BAND Open API reads and writes bands, posts, comments and albums; it has no chat messaging API. | [source](https://developers.band.us/develop/guide/api) | 2026-12-21 |
 | [GroupMe](https://groupme.com) | Commercial | C8 | Every API call uses a GroupMe user's access token, so every member needs a GroupMe account. | [source](https://dev.groupme.com/docs/v3) | 2026-12-21 |
 | [WhatsApp Communities](https://www.whatsapp.com/communities) | Commercial | C7 | Business APIs only; group participants join by invite and chat in WhatsApp itself. | [source](https://developers.facebook.com/documentation/business-messaging/whatsapp/groups) | 2026-12-21 |
 | [Telegram](https://telegram.org) | Commercial | C8 | Client API requires each user to log in to a Telegram account. | [source](https://core.telegram.org/api/auth) | 2026-12-21 |
-| [Signal](https://signal.org) | Commercial | C7 | Consumer messenger; no messaging API found (site, help and search checked); published docs are encryption protocol specifications. | [source](https://signal.org/docs/) | 2026-12-21 |
+| [Signal](https://signal.org) | Commercial | C7 | Consumer messenger; no messaging API found (site, help and search checked); published docs are encryption specifications (support pages read as archived 2026-12-20). | [source](https://signal.org/docs/) | 2026-12-21 |
 | [Facebook Groups](https://www.facebook.com/groups/) | Commercial | C7 | Meta deprecated the Groups API in Graph API v19.0, so groups are usable only in Facebook's apps. | [source](https://developers.facebook.com/documentation/development/graph-api/changelog/version19.0) | 2026-12-21 |
 | [Messenger](https://www.messenger.com) | Commercial | C7 | Messenger Platform only lets business Pages reply to people who message them in Messenger; no client or group API. | [source](https://developers.facebook.com/documentation/business-messaging/messenger-platform/overview) | 2026-12-21 |
 | [Microsoft Teams Free Communities](https://support.microsoft.com/en-us/teams/free/communities/what-are-communities-and-channels-in-microsoft-teams-free) | Commercial | C7 | Microsoft Graph chat messaging does not support personal Microsoft accounts, so communities are usable only in Teams. | [source](https://learn.microsoft.com/en-us/graph/api/chatmessage-post) | 2026-12-21 |
@@ -401,32 +508,38 @@ None yet.
 | [LinkedIn Groups](https://www.linkedin.com/groups) | Commercial | C8 | Messaging API is restricted to approved partners and acts for LinkedIn members, so every member needs a LinkedIn account. | [source](https://learn.microsoft.com/en-us/linkedin/shared/integrations/communications/messages) | 2026-12-21 |
 | [X Communities](https://x.com) | Commercial | C8 | Chat API acts for authenticated X users, so every member needs an X account. | [source](https://docs.x.com/x-api/chat/send-chat-message) | 2026-12-21 |
 | [MeWe](https://mewe.com) | Commercial | C8 | Developer-preview API works with signed-in MeWe accounts, so every member would need a MeWe account. | [source](https://dev.mewe.com/quickstart) | 2026-12-21 |
+| [BFF](https://bumble.com/bff) | Commercial | C7 | Consumer friend-finding app; no messaging API found (site, help and search checked); help center read as archived 2026-12-19. | [source](https://bumble.com/bff-us/) | 2026-12-21 |
 | [Campfire](https://once.com/campfire) | Open source | C9 | The bot API covers messages and reactions in existing rooms; creating rooms and changing members works only through its own web app. | [source](https://github.com/basecamp/once-campfire/blob/HEAD/config/routes.rb) | 2026-12-21 |
 | [Twake Chat](https://twake.app) | Open source | C7 | Client only: a Flutter app for the Matrix protocol, with no chat server of its own. | [source](https://github.com/linagora/twake-on-matrix) | 2026-12-21 |
+| [Tailchat](https://tailchat.msgbyte.com) | Open source | C10 | The message service can send, recall and delete messages but has no action to edit one, so F3's server cannot update a posted message. | [source](https://github.com/msgbyte/tailchat/blob/HEAD/server/services/core/chat/message.service.ts) | 2026-12-21 |
 | [Colanode](https://colanode.com) | Open source | C7 | Slack and Notion alternative with its own web and desktop apps: no messaging API found (site, help and search checked). | [source](https://colanode.com/docs/overview/architecture) | 2026-12-21 |
 | [Mezon](https://mezon.ai) | Open source | C8 | Every member needs a Mezon account on the vendor's hosted service; the light SDK signs in with a Mezon identity token. | [source](https://github.com/mezonai/docs/blob/HEAD/docs/developer/channel-apps-and-widgets/light-sdk.md) | 2026-12-21 |
 | [Hazel](https://hazel.sh) | Open source | C9 | The bot API covers messages, threads and reactions, but has no call to create channels or to add or remove members. | [source](https://github.com/MapleTechLabs/hazel/blob/HEAD/apps/docs/content/docs/bot-sdk/reference/hazel-bot-client.mdx) | 2026-12-21 |
 | [Tuff](https://github.com/usetuff/tuff) | Open source | C9 | The API documentation says channel (project) members cannot be added with an API token. | [source](https://github.com/usetuff/tuff/blob/HEAD/docs/api.md) | 2026-12-21 |
 | [OneCamp](https://github.com/OneMana-Soft/OneCamp-fe) | Open source | C9 | The public API posts messages and manages tasks, tables and docs, but has no call to create channels or change their members. | [source](https://github.com/OneMana-Soft/OneCamp/blob/HEAD/controllers/V1/routes.go) | 2026-12-21 |
+| [Wire](https://wire.com) | Open source | C12 | Its conversation permissions have no action for deleting another member's message, and Wire's help says only the sender can delete for everyone, so F3 could not remove a member's message. | [source](https://github.com/wireapp/wire-server/blob/HEAD/libs/wire-api/src/Wire/API/Conversation/Role.hs) | 2026-12-21 |
 | [eXo Platform](https://www.exoplatform.com) | Open source | C7 | The published chat API covers only online status, settings, tokens and notifications, not channels or messages. | [source](https://github.com/exoplatform/exo-documentation/blob/HEAD/docs/_static/swagger/addons_chat_swagger.json) | 2026-12-21 |
 | [Meeds](https://meeds.io) | Open source | C7 | Chat is handed to a separate Matrix server; the documented chat API only links a space to a Matrix room. | [source](https://github.com/Meeds-io/matrix) | 2026-12-21 |
 | [ONLYOFFICE Workspace](https://github.com/ONLYOFFICE/CommunityServer) | Open source | C7 | Office suite whose API covers projects, documents and other modules, not its Talk chat: no messaging API found (site, help and search checked). | [source](https://github.com/ONLYOFFICE/CommunityServer) | 2026-12-21 |
 | [Tchap](https://github.com/tchapgouv/tchap-web-v4) | Open source | C7 | Client only: a web app for the Matrix protocol built for the French public sector, with no server of its own. | [source](https://github.com/tchapgouv/tchap-web-v4) | 2026-12-21 |
+| [TangSengDaoDao](https://github.com/TangSengDaoDao/TangSengDaoDaoServer) | Open source | C5 | The project website, documentation repository and server README are in Chinese only; no English developer documentation was found. | [source](https://tsdaodao.com) | 2026-12-21 |
+| [Wildfire Chat](https://github.com/wildfirechat/im-server) | Open source | C5 | The server API documentation and README are in Chinese only; no English files were found in the documentation repository. | [source](https://github.com/wildfirechat/docs/blob/HEAD/md/server/admin_api/README.md) | 2026-12-21 |
 | [LumenIM](https://github.com/gzydong/LumenIM) | Open source | C1 | The last commit was on 2025-10-18 for the web app and 2025-12-19 for its server, both more than 12 months ago. | [source](https://github.com/gzydong/go-chat) | 2026-12-21 |
 | [Keybase client](https://github.com/keybase/client) | Open source | C7 | The chat API works only through a Keybase app installed and running on the same machine; the web API covers keys, sign-up and login. | [source](https://github.com/keybase/keybase-bot) | 2026-12-21 |
 | [Anytype](https://anytype.io) | Open source | C9 | The API can only list and read the members of a space; it has no call to add or remove them. | [source](https://developers.anytype.io/docs/reference/2025-11-08/list-members) | 2026-12-21 |
 | [Pager](https://github.com/HeroTools/pager-frontend) | Open source | C1 | The last human commit in the project repository was on 2025-08-28. | [source](https://github.com/HeroTools/pager-frontend) | 2026-12-21 |
 | [Linen](https://github.com/Linen-dev/linen.dev) | Open source | C1 | The last commit in the project repository was on 2024-12-09. | [source](https://github.com/Linen-dev/linen.dev) | 2026-12-21 |
 | [Twake Workplace](https://github.com/linagora/twake-workplace) | Open source | C1 | The last commit in the project repository was on 2024-06-11; its current chat app is listed separately as Twake Chat. | [source](https://github.com/linagora/twake-workplace) | 2026-12-21 |
-| [Kandan](https://github.com/DamageLabs/kandan) | Open source | C9 | The documented API creates channels and posts messages but has no call to add or remove members. | [source](https://github.com/DamageLabs/kandan) | 2026-12-21 |
 | [Campsite](https://github.com/campsite/campsite) | Open source | C1 | The last human commit in the project repository was on 2025-02-04. | [source](https://github.com/campsite/campsite) | 2026-12-21 |
 | [Gitter webapp](https://gitlab.com/gitterHQ/webapp) | Open source | C1 | The last commit in the web app repository was on 2023-02-15. | [source](https://gitlab.com/gitterHQ/webapp) | 2026-12-21 |
 | [Let's Chat](https://github.com/sdelements/lets-chat) | Open source | C1 | The project repository is archived, with no code changes since 2019. | [source](https://github.com/sdelements/lets-chat) | 2026-12-21 |
 | [Spectrum](https://github.com/withspectrum/spectrum) | Open source | C1 | The project repository is archived, with no code changes since 2021. | [source](https://github.com/withspectrum/spectrum) | 2026-12-21 |
 | [The Desk](https://github.com/deskhq/the-desk) | Open source | C1 | The project repository is now archived, although its last release (v1.19.1) was on 2026-10-22. | [source](https://github.com/deskhq/the-desk) | 2026-12-21 |
 | [Fermi](https://github.com/MathMan05/Fermi) | Open source | C7 | Client only: a web app for Spacebar-compatible servers, with no server of its own. | [source](https://github.com/MathMan05/Fermi) | 2026-12-21 |
+| [Polyphony / polyproto](https://codeberg.org/polyphony) | Open source | C7 | No usable chat server exists yet: the project says its own server is not ready to be used, and its second server is in early development. | [source](https://codeberg.org/polyphony/sonata) | 2026-12-21 |
 | [Valour](https://valour.gg) | Open source | C7 | Messages must be end-to-end encrypted through its .NET SDK; plain HTTP clients cannot send chat messages, so React Native has no supported route. | [source](https://github.com/Valour-Software/Valour/blob/HEAD/Valour/Docs/API_ROUTES.md) | 2026-12-21 |
 | [Atrium](https://github.com/atriumchat/atrium) | Open source | C7 | Self-hosted community chat with its own apps: no messaging API found (site, help and search checked). | [source](https://github.com/atriumchat/atrium) | 2026-12-21 |
+| [Nodyx](https://github.com/Pokled/nodyx) | Open source | C9 | Channels have no privacy or member setting, and every signed-in community member can read them all, so F3 cannot create private channels or choose who reads each one. | [source](https://github.com/Pokled/nodyx/blob/HEAD/nodyx-core/src/models/channel.ts) | 2026-12-21 |
 | [Concord](https://github.com/concord-protocol/concord) | Open source | C7 | A protocol specification for encrypted communities over general Nostr relays, with no server or service of its own. | [source](https://github.com/concord-protocol/concord) | 2026-12-21 |
 | [Flotilla](https://github.com/coracle-social/flotilla) | Open source | C7 | Client only: a Discord-like app for Nostr relays, with no server of its own. | [source](https://github.com/coracle-social/flotilla) | 2026-12-21 |
 | [Mumble](https://www.mumble.info) | Open source | C3 | Voice chat server whose text messages go only to connected users; its server API has no stored history, threads or reactions. | [source](https://github.com/mumble-voip/mumble/blob/HEAD/src/murmur/MumbleServer.ice) | 2026-12-21 |
@@ -486,23 +599,26 @@ None yet.
 | [Halloy](https://github.com/squidowl/halloy) | Open source | C7 | Client only: a desktop IRC app, with no chat server of its own. | [source](https://github.com/squidowl/halloy) | 2026-12-21 |
 | [Misago](https://misago-project.org) | Open source | C7 | Forum web app; its internal API is not published for outside use: no messaging API found (site, help and search checked). | [source](https://misago.gitbook.io/docs) | 2026-12-21 |
 | [Talkyard](https://www.talkyard.io) | Open source | C9 | Server API actions are limited to types, pages, comments, votes and notification levels; none adds or removes channel members. | [source](https://raw.githubusercontent.com/debiki/talkyard/HEAD/appsv/server/talkyard/server/api/package.scala) | 2026-12-21 |
+| [phpBB](https://www.phpbb.com) | Open source | C7 | Forum used through its own web pages: its source routes contain no posting or messaging API, and a web search found only third-party add-ons (its site blocked automated reading). | [source](https://github.com/phpbb/phpbb/tree/master/phpBB/config/default/routing) | 2026-12-21 |
 | [MyBB](https://mybb.com) | Open source | C7 | Forum software used through its own web pages: no messaging API found (site, help and search checked). | [source](https://docs.mybb.com/) | 2026-12-21 |
+| [Simple Machines Forum](https://www.simplemachines.org) | Open source | C7 | Forum used through its own web pages: the action list in its source has no messaging API, and a web search found only a third-party add-on (its site blocked automated reading). | [source](https://github.com/SimpleMachines/SMF/blob/release-3.0/Sources/Forum.php) | 2026-12-21 |
 | [bbPress](https://bbpress.org) | Open source | C7 | WordPress forum plugin: no messaging API found (site, help and search checked). | [source](https://codex.bbpress.org/) | 2026-12-21 |
 | [BuddyPress](https://buddypress.org) | Open source | C3 | REST API has groups, activity and private messages, but the community plugin has no real-time channels and no emoji reaction endpoints. | [source](https://developer.buddypress.org/bp-rest-api/reference/) | 2026-12-21 |
 | [PeepSo](https://peepso.com) | Open source | C7 | WordPress social network plugin: no messaging API found (site, help and search checked). | [source](https://peepso.com/documentation/) | 2026-12-21 |
 | [Apache Answer](https://answer.apache.org) | Open source | C9 | Q&A platform whose API has tags and questions but no private channels and no way to add or remove channel members. | [source](https://raw.githubusercontent.com/apache/answer/main/docs/swagger.yaml) | 2026-12-21 |
+| [Codidact](https://codidact.com) | Open source | C3 | Question-and-answer software: its routes offer posts and comment threads, with no chat channels or direct messages. | [source](https://github.com/codidact/qpixel/blob/develop/config/routes.rb) | 2026-12-21 |
 | [Scoold](https://scoold.com) | Open source | C3 | Q&A platform whose REST API has posts, comments and spaces, but no direct messages or group direct messages. | [source](https://raw.githubusercontent.com/Erudika/scoold/master/src/main/resources/templates/api.yaml) | 2026-12-21 |
 | [Forem](https://forem.com) | Open source | C7 | Publishing community platform; its API covers articles, comments, users and organizations, not chat or messaging. | [source](https://developers.forem.com/api/v1) | 2026-12-21 |
 | [Open Social](https://github.com/goalgorilla/open_social) | Open source | C7 | Community platform whose GraphQL mutations cover only events, topics and uploads, not messaging. | [source](https://developer.getopensocial.com/graphql/reference/mutations) | 2026-12-21 |
 | [Elgg](https://elgg.org) | Open source | C7 | Social network framework; its bundled web services expose only token and method-list calls, no messaging methods. | [source](https://learn.elgg.org/en/stable/guides/web-services.html) | 2026-12-21 |
 | [OSSN](https://www.opensource-socialnetwork.org) | Open source | C3 | Private messages are one sender to one recipient; there are no group direct messages. | [source](https://raw.githubusercontent.com/opensource-socialnetwork/opensource-socialnetwork/HEAD/components/OssnMessages/classes/OssnMessages.php) | 2026-12-21 |
 | [Mobilizon](https://mobilizon.org) | Open source | C3 | Events and groups platform; its GraphQL schema has groups and conversations but no emoji reactions. | [source](https://framagit.org/kaihuri/mobilizon/-/raw/main/schema.graphql) | 2026-12-21 |
-| [Karrot](https://karrot.world) | Open source | C9 | API creates groups, but members only join or leave themselves; no endpoint adds or removes another member. | [source](https://karrot.world/docs/schema/) | 2026-12-21 |
+| [Karrot](https://karrot.world) | Open source | C10 | API can create and edit messages but has no call to delete one, and edits are allowed only by the author within a set number of days. | [source](https://codeberg.org/karrot/karrot-backend/src/branch/main/karrot/conversations/api.py) | 2026-12-21 |
 | [Loomio](https://www.loomio.com) | Open source | C9 | Server API manages accounts and memberships of existing groups, but neither documented API creates or archives a group. | [source](https://raw.githubusercontent.com/loomio/loomio/HEAD/docs/help/en/user_manual/integrations/api/server-api.md) | 2026-12-21 |
 | [Decidim](https://decidim.org) | Open source | C7 | Participation platform; its GraphQL API covers participation content such as proposals, debates, meetings and budgets, not messaging. | [source](https://docs.decidim.org/en/develop/develop/api/index.html) | 2026-12-21 |
 | [CONSUL Democracy](https://consuldemocracy.org) | Open source | C7 | Civic participation platform; its GraphQL API is read-only, so it is not a messaging API. | [source](https://raw.githubusercontent.com/consuldemocracy/consuldemocracy/master/docs/en/features/graphql.md) | 2026-12-21 |
 | [Citizen OS](https://citizenos.com) | Open source | C3 | Participation platform; API has groups, topics and comments but no direct messages. | [source](https://github.com/citizenos/citizenos-api/tree/master/routes/api) | 2026-12-21 |
-| [Zusam](https://github.com/zusam/zusam) | Open source | C9 | API can create groups, but members join by invite key and can only remove themselves. | [source](https://raw.githubusercontent.com/zusam/zusam/HEAD/api/src/Controller/Group/AddInvitedUser.php) | 2026-12-21 |
+| [Zusam](https://github.com/zusam/zusam) | Open source | C3 | Private forum software: its API has groups, posts, comments and reactions, but no direct messages and no live channel updates. | [source](https://github.com/zusam/zusam/tree/HEAD/api/src/Controller) | 2026-12-21 |
 | [Habitat](https://gethabitat.org) | Open source | C7 | Local community posting site: no messaging API found (site, help and search checked). | [source](https://gethabitat.org/what-is-habitat.html) | 2026-12-21 |
 | [WorkAdventure](https://workadventu.re) | Open source | C7 | Virtual office web app; members use chat inside its own client, and its APIs serve maps, rooms and access control. | [source](https://raw.githubusercontent.com/workadventure/workadventure/HEAD/docs/others/self-hosting/adminAPI.md) | 2026-12-21 |
 | [Lemmy](https://join-lemmy.org) | Open source | C3 | Link and discussion aggregator; private messages take a single recipient, so there are no group direct messages. | [source](https://raw.githubusercontent.com/LemmyNet/lemmy/main/crates/db_views/private_message/src/api.rs) | 2026-12-21 |
@@ -520,10 +636,8 @@ None yet.
 | [Socialhome](https://socialhome.network) | Open source | C9 | Federated profile and posting server; its REST API has no channels or channel membership. | [source](https://raw.githubusercontent.com/jaywink/socialhome/HEAD/docs/api.rst) | 2026-12-21 |
 | [Oxwall](https://github.com/oxwall/oxwall) | Open source | C1 | Last release (1.9.1) and last commit are from October 2023, more than 12 months ago. | [source](https://github.com/oxwall/oxwall/releases) | 2026-12-21 |
 | Vanilla Forums (open source edition) | Open source | C1 | Open source edition is abandoned: main repository is gone and the addons repository is archived, last commit May 2025. | [source](https://github.com/vanilla/addons) | 2026-12-21 |
-| [Signal](https://signal.org) | Open source | C7 | Consumer messenger used through its own apps; terms bar unauthorized access: no messaging API found (site, help and search checked) | [source](https://signal.org/legal/) | 2026-12-21 |
+| [Signal](https://signal.org) | Open source | C9 | Group membership is encrypted so the server cannot read it, and only a member's own client can add people, so F3's server could not manage channels. | [source](https://signal.org/blog/signal-private-group-system/) | 2026-12-21 |
 | [Molly](https://github.com/mollyim/mollyim-android) | Open source | C7 | Client only: a fork of the Signal Android app, with no chat server of its own. | [source](https://github.com/mollyim/mollyim-android) | 2026-12-21 |
-| [Session](https://getsession.org) | Open source | C8 | Accounts are key pairs the member manages in Session; F3 sign-in cannot issue them, even though F3 could host a community server with a rooms API. | [source](https://docs.getsession.org/session-network/session-protocol/account-ids-and-self-managed-keys) | 2026-12-21 |
-| [SimpleX Chat](https://simplex.chat) | Open source | C9 | Groups and contacts run on members' devices and relays hold no user records, so no F3 server controls membership (only a bot joined as a participant). | [source](https://github.com/simplex-chat/simplexmq/blob/stable/protocol/overview-tjr.md) | 2026-12-21 |
 | [Briar](https://briarproject.org) | Open source | C7 | Client only: a peer-to-peer messaging app, with no chat server of its own. | [source](https://briarproject.org) | 2026-12-21 |
 | [Delta Chat](https://delta.chat) | Open source | C9 | All group members have the same rights and anyone can add or remove members; a relay server does not control membership. | [source](https://delta.chat/en/help) | 2026-12-21 |
 | [Threema clients](https://github.com/threema-ch/threema-android) | Open source | C7 | Client only: source of the Threema apps, with no chat server of its own. | [source](https://github.com/threema-ch/threema-android) | 2026-12-21 |
@@ -556,7 +670,7 @@ None yet.
 | [MiroTalk](https://sfu.mirotalk.com) | Open source | C7 | Video conferencing; its REST API lists, creates and ends meetings and issues join links and tokens, not messages. | [source](https://docs.mirotalk.com/mirotalk-sfu/api/) | 2026-12-21 |
 | [plugNmeet](https://www.plugnmeet.org) | Open source | C7 | Web conferencing used through its own client; the server API manages rooms, tokens and recordings, not messages. | [source](https://www.plugnmeet.org/docs/api/intro) | 2026-12-21 |
 | [Vonage Conversation API](https://developer.vonage.com/en/conversation/overview) | Build ourselves | C1 | Vonage discontinued In-App Messaging for all customers on 2026-04-30. | [source](https://developer.vonage.com/en/legacy-client-sdk/in-app-messaging/overview) | 2026-12-21 |
-| [Easemob](https://www.easemob.com) | Build ourselves | C5 | Developer docs are in Chinese only; the English /en address serves the same Chinese page. | [source](https://doc.easemob.com/) | 2026-12-21 |
+| [Easemob](https://www.easemob.com) | Build ourselves | C5 | Current developer docs are in Chinese only; the English address serves the same Chinese pages. | [source](https://doc.easemob.com/en/) | 2026-12-21 |
 | [Photon Chat](https://www.photonengine.com/chat) | Build ourselves | C9 | Channels are created when clients subscribe; docs show outgoing webhooks but no server API to create channels or manage members. | [source](https://doc.photonengine.com/chat/current/reference/webhooks) | 2026-12-21 |
 | [MinChat](https://www.minchat.io) | Build ourselves | C1 | The domain now shows a registrar parking page and the docs are offline; last SDK release was 2025-09-12. | [source](https://www.minchat.io/) | 2026-12-21 |
 | [Velt](https://velt.dev) | Build ourselves | C7 | Commenting and review SDK for documents on the web; its full docs describe no React Native or mobile client. | [source](https://velt.dev/docs/get-started/overview) | 2026-12-21 |
@@ -566,7 +680,8 @@ None yet.
 | [Soketi](https://soketi.app) | Build ourselves | C1 | Last release (1.6.1) and last commit were in March 2024. | [source](https://github.com/soketi/soketi/releases) | 2026-12-21 |
 | [chatscope](https://chatscope.io) | Build ourselves | C1 | Last release of the UI kit (2.1.1) and last commit were on 2025-05-15. | [source](https://github.com/chatscope/chat-ui-kit-react/releases) | 2026-12-21 |
 | [Azure Communication Services](https://azure.microsoft.com/en-us/products/communication-services) | Build ourselves | C1 | Chat is being retired: closed to new customers since 2026-10-23, with shutdown on 2028-09-30. | [source](https://learn.microsoft.com/en-us/azure/communication-services/concepts/chat/concepts) | 2026-12-21 |
-| [Triplit](https://github.com/aspen-cloud/triplit) | Build ourselves | C1 | Last commit on the main branch was 2025-09-11 and last npm release 2025-07-31; later branch commits were not merged. | [source](https://github.com/aspen-cloud/triplit/commits/main) | 2026-12-21 |
+| [Triplit](https://github.com/aspen-cloud/triplit) | Build ourselves | C1 | Main branch last changed 2025-09-11 and last npm release was 2025-07-31; only unmerged AI-authored branch commits are newer, and triplit.dev returns 410 Gone. | [source](https://github.com/aspen-cloud/triplit/commits/main) | 2026-12-21 |
+| [Engagespot](https://engagespot.co) | Build ourselves | C1 | Main website returns 'Site not found', the newest blog post is January 2025 and the newest SDK release May 2025; a directory lists it as discontinued around October 2026. | [source](https://registry.npmjs.org/@engagespot%2Fcore) | 2026-12-21 |
 | [Perspective API](https://perspectiveapi.com) | Build ourselves | C1 | Sunsetting: no new requests accepted after February 2026 and the service ends after 2026. | [source](https://perspectiveapi.com/) | 2026-12-21 |
 | [Flutter](https://flutter.dev) | Build ourselves | C16 | Flutter is a Dart app framework used instead of Expo. | [source](https://flutter.dev) | 2026-12-21 |
 | [Kotlin Multiplatform](https://kotlinlang.org/multiplatform/) | Build ourselves | C16 | Kotlin Multiplatform is a Kotlin code-sharing stack used instead of Expo. | [source](https://kotlinlang.org/multiplatform/) | 2026-12-21 |
@@ -575,7 +690,7 @@ None yet.
 | [Uno Platform](https://platform.uno) | Build ourselves | C16 | Uno Platform is a .NET app platform used instead of Expo. | [source](https://platform.uno) | 2026-12-21 |
 | [Avalonia](https://avaloniaui.net) | Build ourselves | C16 | Avalonia is a .NET UI framework used instead of Expo. | [source](https://avaloniaui.net) | 2026-12-21 |
 | [Ionic](https://ionicframework.com) | Build ourselves | C16 | Ionic is a web-based mobile UI framework used instead of Expo. | [source](https://ionicframework.com) | 2026-12-21 |
-| [Capacitor](https://capacitorjs.com) | Build ourselves | C16 | Capacitor is a native runtime for web apps, an alternative to Expo for mobile. | [source](https://capacitorjs.com) | 2026-12-21 |
+| [Capacitor](https://capacitorjs.com) | Build ourselves | C16 | A native runtime that wraps web apps for iOS and Android, so an alternative to Expo; no documentation for using it with an Expo app was found. | [source](https://capacitorjs.com) | 2026-12-21 |
 | [Apache Cordova](https://cordova.apache.org) | Build ourselves | C16 | Apache Cordova is a web-view app runtime used instead of Expo. | [source](https://cordova.apache.org) | 2026-12-21 |
 | [NativeScript](https://nativescript.org) | Build ourselves | C16 | NativeScript is a separate native app framework used instead of Expo. | [source](https://nativescript.org) | 2026-12-21 |
 | [Lynx](https://lynxjs.org) | Build ourselves | C16 | Lynx is a separate cross-platform UI framework used instead of Expo. | [source](https://lynxjs.org) | 2026-12-21 |
@@ -594,379 +709,358 @@ None yet.
 | [HoFa1997 chat-app](https://github.com/HoFa1997/chat-app) | Build ourselves | C1 | Last commit was on 2024-05-02 and there are no releases. | [source](https://github.com/HoFa1997/chat-app/commits) | 2026-12-21 |
 | [Stream Slack clone for React Native](https://github.com/GetStream/slack-clone-react-native) | Build ourselves | C1 | Repository is archived; last commit was in May 2021. | [source](https://github.com/GetStream/slack-clone-react-native) | 2026-12-21 |
 | [Campfire source](https://github.com/basecamp/once-campfire) | Build ourselves | C9 | The API lets bots post, edit, delete and react to messages in rooms; it has no calls to create rooms or manage members. | [source](https://github.com/basecamp/once-campfire/blob/main/config/routes.rb) | 2026-12-21 |
-| [Stoat source](https://github.com/stoatchat) | Build ourselves | C9 | API can remove but not add server members (they must accept an invite); group chats only accept friends of the caller. | [source](https://github.com/stoatchat/stoatchat/blob/main/crates/delta/src/routes/channels/group_add_member.rs) | 2026-12-21 |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Build ourselves | C9 | Customer support desk; its APIs manage contact-to-agent conversations, not channels with member lists. | [source](https://developers.chatwoot.com/api-reference/introduction.md) | 2026-12-21 |
 
-### Options kept (366)
+### Options kept (346)
 
 | Option | Decision | Track | Category | Reason | Evidence |
 |---|---|---|---|---|---|
-| [Google Chat](https://workspace.google.com/products/chat/) | keep | Commercial | Team chat (Slack-style) | could not verify: whether terms allow a custom member client with sign-in through F3's own login; the API covers spaces, members, messages and reactions. | [source](https://developers.google.com/workspace/chat/limits) |
-| [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | keep | Commercial | Team chat (Slack-style) | could not verify: sign-in through F3's own login, custom data, and whether API terms allow a member client; the API covers channels, members and messages. | [source](https://developers.zoom.us/docs/api/chat/) |
-| [Webex](https://www.webex.com) | keep | Commercial | Team chat (Slack-style) | could not verify: reactions in the public API and sign-in through F3's own login; the API covers rooms, memberships, messages and cards. | [source](https://developer.webex.com/admin/docs/sa-guest-management) |
-| [Zoho Cliq](https://www.zoho.com/cliq/) | keep | Commercial | Team chat (Slack-style) | could not verify: custom data and sign-in through F3's own login; the API covers users, channels, members, threads, and editing and deleting messages. | [source](https://www.zoho.com/cliq/help/restapi/v3/introduction/) |
-| [Troop Messenger](https://www.troopmessenger.com) | keep | Commercial | Team chat (Slack-style) | Sells an in-app chat API and SDKs (JavaScript, Android, iOS) with realtime messaging and a server API for users and groups, cloud or self-hosted. | [source](https://www.troopmessenger.com/chat-api) |
-| [Fleep](https://fleep.io) | keep | Commercial | Team chat (Slack-style) | could not verify: whether F3 could get the Platform API, which creates accounts and tokens from a server but is limited to approved customers. | [source](https://fleep.io/fleepapi/platform-tutorial.html) |
-| [Convo](https://www.convo.com) | keep | Commercial | Team chat (Slack-style) | could not verify: what its API covers; API keys exist for a Make integration, but its help site could not be read. | [source](https://apps.make.com/convo) |
-| [Nifty](https://niftypm.com) | keep | Commercial | Team chat (Slack-style) | could not verify: custom data on messages and sign-in through F3's own login; the API covers chats, messages, projects and members. | [source](https://developers.niftypm.com/docs/api/v3/message) |
-| [Bitrix24](https://www.bitrix24.com) | keep | Commercial | Team chat (Slack-style) | could not verify: sign-in through F3's own login; the API covers chats, members, bots, and sending, editing and deleting messages. | [source](https://apidocs.bitrix24.com/api-reference/chats/index.html) |
-| [RingCentral Team Messaging](https://www.ringcentral.com) | keep | Commercial | Team chat (Slack-style) | could not verify: reactions and sign-in through F3's own login; the API covers teams, posts, threads, files and cards. | [source](https://developers.ringcentral.com/guide/team-messaging) |
-| [Cisco Jabber](https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html) | keep | Commercial | Team chat (Slack-style) | could not verify: use from a mobile app, a server API for rooms, and current support; its web SDK offers messaging and presence for browser apps. | [source](https://developer.cisco.com/jabber-web/) |
-| [Kumospace](https://www.kumospace.com) | keep | Commercial | Team chat (Slack-style) | could not verify: whether its API is open to customers; a third-party catalog lists chat channel, member and message endpoints. | [source](https://apis.io/apis/kumospace/kumospace-chat-api/) |
-| [Carbon Voice](https://getcarbon.app) | keep | Commercial | Team chat (Slack-style) | could not verify: accounts created by F3's server, custom data, and sign-in through F3's own login; the API covers channels, members and messages. | [source](https://api.carbonvoice.app/docs/) |
-| [Thirdlane Connect](https://www.thirdlane.com) | keep | Commercial | Team chat (Slack-style) | could not verify: whether members' chat can be read, edited or deleted by API; public pages describe only posting into channels and direct messages. | [source](https://www.thirdlane.com/platform/api/) |
-| [Symphony](https://symphony.com) | keep | Commercial | Secure and enterprise messengers | could not verify: reactions, terms and member sign-in for a custom client; the API covers rooms, members and messages with structured data. | [source](https://docs.developers.symphony.com/) |
-| [ArmorText](https://armortext.com) | keep | Commercial | Secure and enterprise messengers | could not verify: whether its integration gateway includes a messaging API; no public help or developer documentation could be found. | [source](https://armortext.com/secure-gateway/) |
-| [BlackBerry Messenger Enterprise](https://www.blackberry.com) | keep | Commercial | Secure and enterprise messengers | could not verify: whether its developer SDK is still offered; the old SDK page is gone, though the product is still listed. | [source](https://docs.blackberry.com/en/compatibility-and-software-lifecycle) |
-| [Citadel Team](https://www.citadel.team) | keep | Commercial | Secure and enterprise messengers | could not verify: whether F3 could use its API; it is built on Matrix, but no public developer documentation was found. | [source](https://www.thalesgroup.com/fr/catalogue-de-solutions/defense/cyber/citadel-team) |
-| [Rainbow](https://www.openrainbow.com) | keep | Commercial | Secure and enterprise messengers | Offers server APIs and web and mobile SDKs that cover creating users, group chats, membership, messages and custom data; reactions not confirmed. | [source](https://www.al-enterprise.com/en/developers) |
-| [Infomaniak kChat](https://www.infomaniak.com/en/ksuite/kchat) | keep | Commercial | Secure and enterprise messengers | could not verify: how much of its API a custom client may use; organizations can create accounts and sign in through their own identity provider. | [source](https://www.infomaniak.com/en/ksuite/kchat) |
-| [Beekeeper](https://www.beekeeper.io) | keep | Commercial | Frontline and employee communication apps | could not verify: a chat API with user and chat scopes exists, but its reference is script-rendered; member sign-in with F3 accounts is unconfirmed. | [source](https://api.lumapps.com/docs/beekeeper-api/82240c3358509-new-conversation) |
-| [LumApps](https://www.lumapps.com) | keep | Commercial | Frontline and employee communication apps | could not verify: the API reference portal and help center could not be read; chat in the LumApps group is the Beekeeper product. | [source](https://developer.lumapps.com/documentation.html) |
-| [HubEngage](https://www.hubengage.com) | keep | Commercial | Frontline and employee communication apps | could not verify: help center articles could not be read; no messaging API seen on the site or in search. | [source](https://help.hubengage.com/) |
+| [Google Chat](https://workspace.google.com/products/chat/) | keep | Commercial | Team chat (Slack-style) | Chat API acts as the signed-in member for spaces, messages, threads, reactions, edits and events, and policy allows apps that read and send; could not verify: account creation and SSO pages not opened. | [source](https://developers.google.com/workspace/workspace-api-user-data-developer-policy) |
+| [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | keep | Commercial | Team chat (Slack-style) | SCIM creates SSO users and the account-level API reads, sends, edits and deletes chat as any member, with webhooks; could not verify: whether API terms on storing copied data limit exports. | [source](https://developers.zoom.us/docs/api/chat/) |
+| [Webex](https://www.webex.com) | keep | Commercial | Team chat (Slack-style) | Member accounts through the People API with SSO, OAuth tokens read and send as the member, with threads and webhooks; could not verify: emoji reactions through the API. | [source](https://developer.webex.com/terms-of-service) |
+| [Zoho Cliq](https://www.zoho.com/cliq/) | keep | Commercial | Team chat (Slack-style) | REST API v3 acts for each member through OAuth for channels, chats and messages; could not verify: member accounts created by server and sign-in through an outside login. | [source](https://www.zoho.com/cliq/help/restapi/v3/introduction/) |
+| [Troop Messenger](https://www.troopmessenger.com) | keep | Commercial | Team chat (Slack-style) | Chat API and SDK create users and groups from the back end, with real-time events, edit, recall, push, SAML and self-hosting; could not verify: emoji reactions and message threads. | [source](https://www.troopmessenger.com/chat-api) |
+| [Fleep](https://fleep.io) | keep | Commercial | Team chat (Slack-style) | could not verify: access, as the API that creates accounts and issues member tickets is open to approved customers only, and no thread endpoint was seen; messages, edits, members and polling are covered. | [source](https://fleep.io/fleepapi/ref-paas.html) |
+| [Convo](https://www.convo.com) | keep | Commercial | Team chat (Slack-style) | could not verify: API coverage; the product has chat and issues API keys, and a third-party connector allows general API calls, but no public API reference was found. | [source](https://apps.make.com/convo) |
+| [ClickUp Chat](https://clickup.com/features/chat) | keep | Commercial | Team chat (Slack-style) | Chat API covers channels, DMs, replies, reactions, edit and delete with OAuth member tokens; SCIM and SAML on Enterprise; could not verify: real-time message events and developer terms. | [source](https://developer.clickup.com/docs/chat.md) |
+| [Nifty](https://niftypm.com) | keep | Commercial | Team chat (Slack-style) | could not verify: channel membership, since chat members are fixed at creation and only project members can change; API v3 covers messages, threads and DMs per member, and emoji reactions were not found. | [source](https://developers.niftypm.com/docs/api/v3/chat) |
+| [Cisco Jabber](https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html) | keep | Commercial | Team chat (Slack-style) | could not verify: current support, group rooms, threads and reactions; the Jabber Web SDK for building chat into other apps is still published. | [source](https://developer.cisco.com/jabber-web/) |
+| [Carbon Voice](https://getcarbon.app) | keep | Commercial | Team chat (Slack-style) | API covers channels, members, messages, reactions and threads with OAuth and webhooks, and workspaces support SSO; could not verify: server-side account creation and API terms. | [source](https://api.carbonvoice.app/docs/) |
+| [Ando](https://ando.so) | keep | Commercial | Team chat (Slack-style) | could not verify: whether F3's server can issue keys for members or stop one member contacting another; its API and tools let a member post, edit, delete and manage channel members. | [source](https://docs.ando.so/docs/ando-mcp/tools.md) |
+| [Symphony](https://symphony.com) | keep | Commercial | Secure and enterprise messengers | User creation API, rooms and members by API, and apps can send and edit on behalf of a user, with a real-time feed; could not verify: emoji reactions, reading DMs as a member, and API terms. | [source](https://rest-api.symphony.com/main/apps-on-behalf-of-obo/obo-enabled-endpoints.md) |
+| [ArmorText](https://armortext.com) | keep | Commercial | Secure and enterprise messengers | could not verify: API coverage; the vendor advertises two-way integrations through its Secure Gateway but publishes no API reference. |  |
+| [Olvid](https://olvid.io) | keep | Commercial | Secure and enterprise messengers | could not verify: whether its self-hosted daemon, documented for bots, may host every member's profile at F3's size; its API manages groups and sends, edits and deletes messages as a hosted profile. | [source](https://doc.bot.olvid.io/en/stable/glossary.html) |
+| [Citadel Team](https://www.citadel.team) | keep | Commercial | Secure and enterprise messengers | could not verify: API coverage; the vendor describes a Matrix-based service with secure APIs for business tools, but no public API reference was found. |  |
+| [Rainbow](https://www.openrainbow.com) | keep | Commercial | Secure and enterprise messengers | Current SDKs cover user creation, SSO settings, group bubbles, members and messages; could not verify: emoji reactions and threads. | [source](https://unpkg.com/rainbow-node-sdk@2.42.0-lts.12/lib/services/AdminService.d.ts) |
+| [Infomaniak kChat](https://www.infomaniak.com/en/ksuite/kchat) | keep | Commercial | Secure and enterprise messengers | The vendor's own connector reads history, posts, replies in threads, reacts and sends DMs with a member token; could not verify: tokens issued by F3's server, edit and delete, and API terms. | [source](https://github.com/Infomaniak/mcp-server-kchat) |
+| [Beekeeper](https://www.beekeeper.io) | keep | Commercial | Frontline and employee communication apps | Chat API creates group chats, manages members, posts/edits/moderates; server creates users and login tokens; could not verify: reading message history, reactions, threads, member API tokens, contract terms | [source](https://api.lumapps.com/docs/beekeeper-api/e6ae5556d518b-create-a-new-group-chat) |
+| [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | keep | Commercial | Frontline and employee communication apps | could not verify: live group channels and sign-in through F3's own login; Microsoft's API creates communities and adds and removes their members. | [source](https://learn.microsoft.com/en-us/graph/api/resources/engagement-api-overview?view=graph-rest-1.0) |
+| [MangoApps](https://www.mangoapps.com) | keep | Commercial | Frontline and employee communication apps | API covers rooms, members, DMs, threads, reactions, edit, delete and live updates, with SSO token exchange; could not verify: account creation by API and whether the competing-product term affects F3. | [source](https://www.mangoapps.com/api-docs/openapi.yaml) |
+| [Jostle](https://jostle.me) | keep | Commercial | Frontline and employee communication apps | could not verify: changing who is in an existing discussion; its API creates discussions and posts messages, and manages users and groups. | [source](https://api.jostle.me/llms.txt) |
 | [Unily](https://www.unily.com) | keep | Commercial | Frontline and employee communication apps | could not verify: developer documentation and help center could not be read; no messaging API seen on the site or in search. | [source](https://www.unily.com/features/integrations) |
-| [Appspace](https://www.appspace.com) | keep | Commercial | Frontline and employee communication apps | could not verify: the API library is only served from customer instances and could not be read. | [source](https://community.appspace.com/knowledge-base) |
-| [Haiilo](https://haiilo.com) | keep | Commercial | Frontline and employee communication apps | could not verify: site and support pages block automated reads; the public developer hub covers plug-ins only, not the REST API. | [source](https://dev.plugins.haiilo.com/llms.txt) |
-| [Humand](https://humand.co) | keep | Commercial | Frontline and employee communication apps | could not verify: a full chat API (create channels, post with metadata) is documented; whether member tokens can be issued to F3's own app is unconfirmed. | [source](https://api-prod.humand.co/marty/docs/api) |
-| [WorkJam](https://www.workjam.com) | keep | Commercial | Frontline and employee communication apps | could not verify: site and docs returned 403 or 401; search found no public API documentation. | [source](https://docs.workjam.com/) |
-| [iTacit](https://www.itacit.com) | keep | Commercial | Frontline and employee communication apps | could not verify: help center returned 403; no messaging API seen on the site or in search. | [source](https://itacit.com/integrations/) |
-| [Voxer](https://www.voxer.com) | keep | Commercial | Frontline and employee communication apps | could not verify: a beta client SDK was announced in 2021, its sign-up pages now return 404, and no server API documentation was found. | [source](https://www.voxer.com/blog/voxer-sdk/) |
-| [Keephub](https://www.keephub.io) | keep | Commercial | Frontline and employee communication apps | could not verify: help center could not be read; the site states full API access and webhooks but documents no messaging endpoints. | [source](https://www.keephub.io/oplossingen/integraties) |
-| [WeCom](https://work.weixin.qq.com) | keep | Commercial | Regional team chat | could not verify: official developer documentation could not be reached; third-party guides indicate members must be WeCom users. |  |
-| [Wimi](https://www.wimi-teamwork.com) | keep | Commercial | Regional team chat | could not verify: developer site is behind a login and the help center could not be reached. | [source](https://developers.wimi.pro/login/) |
-| [Whaller](https://whaller.com) | keep | Commercial | Regional team chat | could not verify: an API endpoint exists at whaller.com/api but no public reference was found. | [source](https://whaller.com/api/) |
-| [Jamespot](https://www.jamespot.com) | keep | Commercial | Regional team chat | could not verify: the site lists API documentation but does not publish a link to it. | [source](https://jamespot.com/documents-techniques/) |
-| [Arattai](https://www.arattai.in) | keep | Commercial | Regional team chat | could not verify: help center is script-rendered and could not be read; search found no public messaging API. | [source](https://help.arattai.in/portal/en/kb) |
-| [Compass](https://getcompass.ru) | keep | Commercial | Regional team chat | could not verify: the vendor site could not be reached; only a bot library was found. | [source](https://github.com/getCompass/php_lib_userbot) |
-| [VK Teams](https://biz.mail.ru/teams/) | keep | Commercial | Regional team chat | could not verify: official Bot API documentation could not be reached; only bot libraries were found. |  |
-| [eXpress](https://express.ms) | keep | Commercial | Regional team chat | could not verify: the vendor site and documentation could not be reached. |  |
-| [Hivebrite](https://hivebrite.io) | keep | Commercial | Community platforms | could not verify: site blocked automated reading behind a security check. |  |
-| [Higher Logic Vanilla](https://www.higherlogic.com/vanilla/) | keep | Commercial | Community platforms | could not verify: main site blocked and API reference needs permission; no real-time chat seen. | [source](https://success.vanillaforums.com/kb/articles/41-api) |
-| [Khoros Communities](https://khoros.ai) | keep | Commercial | Community platforms | could not verify: API reference is behind sign-in; boards and private messages seen in search, no chat channels. | [source](https://khoros.ai/developer/) |
-| [Salesforce Experience Cloud](https://www.salesforce.com/products/experience-cloud/) | keep | Commercial | Community platforms | could not verify: developer docs blocked automated reading; search shows Chatter groups and messages, real-time channels unconfirmed. |  |
-| [Forumbee](https://forumbee.com) | keep | Commercial | Community platforms | could not verify: API documentation requires login; site describes forums and Q&A, not chat. | [source](https://forumbee.com/login?forward=%2Fdeveloper) |
-| [Invision Community](https://invisioncommunity.com) | keep | Commercial | Community platforms | could not verify: site and docs blocked automated reading; search shows a REST API with private messages. |  |
-| [vBulletin](https://www.vbulletin.com) | keep | Commercial | Community platforms | could not verify: site blocked automated reading. |  |
-| [ProBoards](https://www.proboards.com) | keep | Commercial | Community platforms | could not verify: site returned no readable page; no API seen in search. |  |
-| [Tapatalk Groups](https://www.tapatalk.com) | keep | Commercial | Community platforms | could not verify: site blocked automated reading; no API seen in search. |  |
-| [Clubhouse](https://www.clubhouse.com) | keep | Commercial | Community platforms | could not verify: help center blocked automated reading; no API seen on site or in search. | [source](https://www.clubhouse.com/) |
-| [Honeycommb](https://www.honeycommb.com) | keep | Commercial | Branded (white-label) community app builders | could not verify: site and docs blocked; Zapier lists a create-chat-message action, edit/delete and SDK unknown. | [source](https://zapier.com/apps/honeycommb/integrations.md) |
-| [BuddyBoss](https://buddyboss.com) | keep | Commercial | Branded (white-label) community app builders | could not verify: self-hosted WordPress REST API has groups and messages, but single-message delete, real-time and threaded replies unconfirmed. | [source](https://buddyboss.com/resources/api/) |
-| [social.plus](https://www.social.plus) | keep | Commercial | Branded (white-label) community app builders | Server REST APIs create channels, manage members and create/edit/delete messages with custom data; server-issued user tokens; React Native and TypeScript SDKs. | [source](https://learn.social.plus/analytics-and-moderation/social+-apis-and-services/README) |
+| [Appspace](https://www.appspace.com) | keep | Commercial | Frontline and employee communication apps | could not verify: the API reference is served only from customer instances; no chat API seen in search. | [source](https://community.appspace.com/knowledge-base) |
+| [Haiilo](https://haiilo.com) | keep | Commercial | Frontline and employee communication apps | could not verify: its API documentation could not be read; the public developer hub covers plug-ins and notifications only. | [source](https://dev.plugins.haiilo.com/llms.txt) |
+| [WorkJam](https://www.workjam.com) | keep | Commercial | Frontline and employee communication apps | could not verify: documentation and support need a login; search found no public API documentation. | [source](https://docs.workjam.com/) |
+| [iTacit](https://www.itacit.com) | keep | Commercial | Frontline and employee communication apps | could not verify: advertises an open API and has messaging, but no public reference or help center could be read. | [source](https://itacit.com/integrations/) |
+| [Keephub](https://www.keephub.io) | keep | Commercial | Frontline and employee communication apps | could not verify: advertises full API access and webhooks and has chat, but publishes no reference. | [source](https://www.keephub.io/oplossingen/integraties) |
+| [Lark](https://www.larksuite.com) | keep | Commercial | Regional team chat | Server API creates members, and OAuth tokens let an app read, send and react as the member; could not verify: real-time delivery of chats without the bot, and API terms. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) |
+| [Feishu](https://www.feishu.cn) | keep | Commercial | Regional team chat | Shares its API with Lark: members created by server, and OAuth tokens to read, send and react as the member; could not verify: real-time member chats, API terms and availability to a US nonprofit. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) |
+| [WeCom](https://work.weixin.qq.com) | keep | Commercial | Regional team chat | could not verify: official developer documentation could not be read, so sending as a member from another app is unconfirmed. |  |
+| [Swit](https://swit.io) | keep | Commercial | Regional team chat | SCIM creates accounts, and OAuth user tokens carry message permissions; could not verify: edit and delete, real-time events, API terms, and current upkeep (mobile app last updated May 2025). | [source](https://help.swit.io/docs/administration/provisioning?lang=en) |
+| [Wimi](https://www.wimi-teamwork.com) | keep | Commercial | Regional team chat | Public API creates channels, manages members and users, posts/edits/deletes, loads history, reactions and mentions; could not verify: threaded replies, deleting others' messages, contract terms | [source](https://pegasus.wimi.pro/wapi-doc-api) |
+| [Whaller](https://whaller.com) | keep | Commercial | Regional team chat | could not verify: an unpublished API and an AI-assistant connector can write messages as a user, but no public API reference was found. | [source](https://whaller.com/api/) |
+| [Pachca](https://pachca.com) | keep | Commercial | Regional team chat | API creates members and covers chats, members, threads and events, and OAuth tokens act as the member; could not verify: SSO setup, API terms, and use by a US nonprofit (guides mostly in Russian). | [source](https://raw.githubusercontent.com/pachca/openapi/HEAD/packages/spec/typespec.tsp) |
+| [Circle](https://circle.so) | keep | Commercial | Community platforms | Server creates members and issues their tokens, and the headless API covers chat rooms, DMs, threads, reactions, edit, delete and websockets; could not verify: deleting any message and blocking. | [source](https://api.circle.so/apis/headless/quick-start.md) |
+| [Khoros Communities](https://khoros.ai) | keep | Commercial | Community platforms | could not verify: the API reference refuses automated reading; boards and private messages seen in search, no chat channels. | [source](https://khoros.ai/developer/) |
+| [Invision Community](https://invisioncommunity.com) | keep | Commercial | Community platforms | could not verify: site and docs refuse automated reading; search shows a REST API with private messages and clubs, no real-time chat. |  |
+| [vBulletin](https://www.vbulletin.com) | keep | Commercial | Community platforms | could not verify: product page (archived 2025-12-31) lists a built-in messenger; no current API documentation could be read. | [source](http://web.archive.org/web/20251231001414/https://www.vbulletin.com/en/features) |
+| [Whop](https://whop.com) | keep | Commercial | Community platforms | Server creates users and issues short-lived chat tokens, and the API sends, edits, deletes and reacts with webhooks; could not verify: member tokens on the message API, full threads, and terms. | [source](https://docs.whop.com/developer/guides/chat/authentication) |
+| [Circle Plus](https://circle.so/plus/branded-app) | keep | Commercial | Branded (white-label) community app builders | Same headless API as Circle: server-issued member tokens, chat rooms, DMs, threads, reactions, edit, delete and websockets; could not verify: deleting any message and blocking. | [source](https://api.circle.so/apis/headless/quick-start.md) |
+| [social.plus](https://www.social.plus) | keep | Commercial | Branded (white-label) community app builders | Server REST APIs create channels, manage members and create/edit/delete messages with custom data; server-issued user tokens; React Native and TypeScript SDKs; could not verify: data export and ownership terms | [source](https://learn.social.plus/analytics-and-moderation/social+-apis-and-services/README) |
 | [Appy Pie](https://www.appypie.com) | keep | Commercial | Branded (white-label) community app builders | could not verify: help center requires sign-in; no messaging API docs seen on site or in search. | [source](https://help.appypie.com/) |
-| [GrowthZone](https://www.growthzone.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the API reference refuses automated readers, so its messaging coverage is unknown | [source](https://helpdesk.growthzone.com/hc/en-us/articles/45934769787803-GrowthZone-APIs) |
-| [Rhythm](https://www.rhythmsoftware.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the API reference site could not be read, so its messaging coverage is unknown | [source](https://support.rhythmsoftware.com/hc/en-us/articles/42054599838221) |
-| [StarChapter](https://starchapter.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the site and API article returned gateway timeouts |  |
-| [memberplanet](https://www.memberplanet.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the product website refuses automated readers, although its help center shows no messaging API | [source](https://support.memberplanet.com/hc/en-us) |
-| [DACdb](https://www.dacdb.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the site redirects to memberminderpro.com, which refuses automated readers | [source](https://www.dacdb.com) |
-| [PeopleGrove](https://www.peoplegrove.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the help center refuses automated readers | [source](https://support.peoplegrove.com/hc/en-us) |
-| [TeamPlus](https://player.plus) | keep | Commercial | Fitness, sports team and club apps | could not verify: the vendor's sites (player.plus, teamplus.sport, spielerplus.de) block automated readers; search found no developer API. | [source](https://player.plus/) |
-| [Clubee](https://get.clubee.com) | keep | Commercial | Fitness, sports team and club apps | could not verify: advertises an open API with 630 endpoints, but no public reference was found to show whether it sends and reads chat messages. | [source](https://get.clubee.com/federation) |
-| [OpenSports](https://opensports.net) | keep | Commercial | Fitness, sports team and club apps | could not verify: admins can create API keys (changelog, 2026-08-28), but no public reference shows whether the API covers chat messages. | [source](https://opensports.net/changelog) |
-| TinyClub | keep | Commercial | Fitness, sports team and club apps | could not verify: no official site found, and the App Store listing that search returned now gives not found. | [source](https://apps.apple.com/us/app/tinyclub-communities-events/id6742506237) |
-| [Realm](https://www.acstechnologies.com) | keep | Commercial | Faith, scouting and school group apps | could not verify: the Realm help center could not be read, so its API coverage is unknown | [source](https://help.acst.com/) |
-| [Faithlife](https://faithlife.com) | keep | Commercial | Faith, scouting and school group apps | could not verify: developer.faithlife.com could not be reached, so its API coverage is unknown |  |
-| [Konstella](https://www.konstella.com) | keep | Commercial | Faith, scouting and school group apps | could not verify: the site needs JavaScript and no help center could be read | [source](https://www.konstella.com) |
-| [BFF](https://bumble.com/bff) | keep | Commercial | Consumer group messengers and social group products | could not verify: help center returned 403; search found no public API. | [source](https://bumble.com/bff-us/) |
-| [Mattermost](https://mattermost.com) | keep | Open source | Team chat (Slack-style) | The server API covers users, channels, members, posts with custom properties, reactions and webhooks. | [source](https://developers.mattermost.com/api-documentation/) |
-| [Mostlymatter](https://framagit.org/framasoft/framateam/mostlymatter) | keep | Open source | Team chat (Slack-style) | A Mattermost fork without its user limits; keeps the Mattermost server API for channels, members and posts. | [source](https://framagit.org/framasoft/framateam/mostlymatter) |
+| [MemberClicks Community](https://memberclicks.com/add-ons/community/) | keep | Commercial | Association, membership and alumni software with community features | could not verify: advertises 'Open API Access' and has direct messaging, but the documented API covers only profiles and groups. | [source](https://memberclicks.com/add-ons/community/) |
+| [GrowthZone](https://www.growthzone.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the full API reference refuses automated reading; the vendor's page of common calls covers contacts and memberships, not messaging. | [source](https://integration.growthzone.com/common-growthzone-api-calls/) |
+| [StarChapter](https://starchapter.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the API page could be read only as a 2021 copy, which covers member records and not messaging. | [source](http://web.archive.org/web/20210125214148/https://kb.starchapter.com/APIs) |
+| [memberplanet](https://www.memberplanet.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: the product website refuses automated reading; its help center and search show no messaging API. | [source](https://support.memberplanet.com/hc/en-us) |
+| [DACdb](https://www.dacdb.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: help articles require sign-in; no messaging API seen on the vendor site or in search. | [source](https://www.dacdbsupport.com/) |
+| [PeopleGrove](https://www.peoplegrove.com) | keep | Commercial | Association, membership and alumni software with community features | could not verify: third-party listings mention an API, but no vendor reference was found and only the help index could be read. | [source](https://www.peoplegrove.com) |
+| [Klubraum](https://klubraum.com) | keep | Commercial | Fitness, sports team and club apps | could not verify: how F3's server would get member tokens, since posts are authored by the token's owner; its API covers private areas, members and messages. | [source](https://api.klubraum.com/v1/openapi.json) |
+| [TeamPlus](https://player.plus) | keep | Commercial | Fitness, sports team and club apps | could not verify: the help center refuses automated reading; no API seen on the site or in search. | [source](https://spielerplus.de/llms.txt) |
+| [Clubee](https://get.clubee.com) | keep | Commercial | Fitness, sports team and club apps | could not verify: advertises an open API with 630 endpoints, but no public reference shows whether it covers chat. | [source](https://get.clubee.com/federation) |
+| [OpenSports](https://opensports.net) | keep | Commercial | Fitness, sports team and club apps | could not verify: admins can create API keys and the app has chat, but the help center does not say what the API covers. | [source](https://opensports.net/changelog) |
+| [Mattermost](https://mattermost.com) | keep | Open source | Team chat (Slack-style) | Server API covers users, channels, members, posting, editing and deleting messages, threads, reactions and webhooks. | [source](https://github.com/mattermost/mattermost/blob/HEAD/api/v4/source/posts.yaml) |
+| [Mostlymatter](https://framagit.org/framasoft/framateam/mostlymatter) | keep | Open source | Team chat (Slack-style) | Actively tagged Mattermost server build with higher user limits and the same server API; its README says single sign-on does not work, so F3's server would create accounts and issue tokens. | [source](https://framagit.org/framasoft/framateam/mostlymatter) |
 | [Rocket.Chat](https://www.rocket.chat) | keep | Open source | Team chat (Slack-style) | Documented server API for users, channels, members and messages; active releases. | [source](https://developer.rocket.chat/apidocs) |
-| [Zulip](https://zulip.com) | keep | Open source | Team chat (Slack-style) | Server API covers users, channels, subscriptions, messages and reactions; custom data must be carried in the message text. | [source](https://zulip.com/api/) |
-| [Chatto](https://github.com/chattocorp/chatto) | keep | Open source | Team chat (Slack-style) | Server API covers rooms, members, messages, threads and reactions, with OIDC sign-in; custom data must be carried in the message text. | [source](https://github.com/chattocorp/chatto) |
-| [Nextcloud Talk](https://nextcloud.com/talk) | keep | Open source | Team chat (Slack-style) | Server API covers conversations, participants, messages, reactions, shared data objects and bots with webhooks. | [source](https://nextcloud.com/talk) |
-| [Raven](https://github.com/frappe/raven) | keep | Open source | Team chat (Slack-style) | Server API covers channels, members and messages with a JSON field, plus bots and mobile push. | [source](https://github.com/frappe/raven) |
-| [Huly](https://huly.io) | keep | Open source | Team chat (Slack-style) | API client works with all platform data, including channels, members and messages, using tokens. | [source](https://github.com/hcengineering/platform) |
-| [Intabia Fusion](https://github.com/intabia-fusion/platform) | keep | Open source | Team chat (Slack-style) | A Huly fork with a published API client for channels, members and messages. | [source](https://github.com/intabia-fusion/platform) |
-| [Tailchat](https://tailchat.msgbyte.com) | keep | Open source | Team chat (Slack-style) | Open API covers groups, members and messages with a metadata field, and the server can issue user tokens. | [source](https://github.com/msgbyte/tailchat) |
-| [Macro](https://macro.com) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can create member accounts; the SDK creates channels, adds and removes participants and sends messages. | [source](https://github.com/macro-inc/macro/blob/HEAD/packages/sdk/src/entities/channels/channel.ts) |
-| [Buzz](https://buzz.xyz) | keep | Open source | Team chat (Slack-style) | Server follows an open group protocol (Nostr NIP-29): F3's server can issue member keys, create channels, manage members and post. | [source](https://github.com/block/buzz) |
-| [Leafen](https://github.com/leafen-org/leafen) | keep | Open source | Team chat (Slack-style) | could not verify: how much of Slack's Web API its messenger supports; documentation says it answers that API, including posting messages. | [source](https://github.com/leafen-org/leafen/blob/HEAD/docs/guide/messenger.md) |
-| [SAMA](https://samacloud.io) | keep | Open source | Team chat (Slack-style) | Server API covers users, conversations, participants, messages with custom fields, reactions and push. | [source](https://docs.samacloud.io/llms-full.txt) |
-| [Databag](https://github.com/balzack/databag) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can control channel members centrally; the API can create accounts and posts with free-form data. | [source](https://github.com/balzack/databag/blob/HEAD/doc/api.oa3) |
+| [Zulip](https://zulip.com) | keep | Open source | Team chat (Slack-style) | Server API covers users, channels, subscriptions, messages and reactions; custom data would travel as a link or id in the message text. | [source](https://zulip.com/api/) |
+| [Chatto](https://github.com/chattocorp/chatto) | keep | Open source | Team chat (Slack-style) | Server API covers private rooms, members, direct messages, message edits and deletes, threads and reactions, with OIDC sign-in; member blocking is not built, so F3 would restrict direct messages itself. | [source](https://github.com/chattocorp/chatto/blob/HEAD/apps/docs-website/src/content/docs/reference/connectrpc-api/rooms.mdx) |
+| [Nextcloud Talk](https://nextcloud.com/talk) | keep | Open source | Team chat (Slack-style) | Server API covers conversations, participants, per-member permissions, messages, reactions and bots with webhooks. | [source](https://github.com/nextcloud/spreed/blob/HEAD/docs/participant.md) |
+| [Raven](https://github.com/frappe/raven) | keep | Open source | Team chat (Slack-style) | Server API covers channels, members, messages, threads, reactions, webhooks and mobile push; no block feature was found, so F3 would control direct messages itself. | [source](https://github.com/frappe/raven) |
+| [Huly](https://huly.io) | keep | Open source | Team chat (Slack-style) | Self-hosted server has an API client for all platform data; the README says the repository is frozen and hosted Huly has shut down, but the last commit was 2026-11-09. | [source](https://github.com/hcengineering/platform) |
+| [Intabia Fusion](https://github.com/intabia-fusion/platform) | keep | Open source | Team chat (Slack-style) | Actively maintained Huly fork with REST and WebSocket APIs, webhooks, channels, direct messages and threads. | [source](https://github.com/intabia-fusion/platform) |
+| [Macro](https://macro.com) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can create and sign in member accounts on a self-hosted copy; the SDK creates channels, manages participants and sends messages. | [source](https://macro.com/pricing) |
+| [Buzz](https://buzz.xyz) | keep | Open source | Team chat (Slack-style) | F3's server can issue member keys, create channels, add and remove members, and post, edit and delete messages; its README lists mobile push as still in progress. | [source](https://github.com/block/buzz/blob/HEAD/NOSTR.md) |
+| [Leafen](https://github.com/leafen-org/leafen) | keep | Open source | Team chat (Slack-style) | Its messenger answers Slack-style API calls, including admin calls to create channels and add or remove members, with SSO and SCIM; could not verify: message edits and deletes in detail. | [source](https://github.com/leafen-org/leafen/blob/HEAD/docs/guide/messenger.md) |
+| [SAMA](https://samacloud.io) | keep | Open source | Team chat (Slack-style) | Server API sends, edits and deletes messages as any member with custom fields, and manages users, conversations, blocking and push; the default limit of 50 people per conversation is a setting. | [source](https://docs.samacloud.io/llms-full.txt) |
+| [Databag](https://github.com/balzack/databag) | keep | Open source | Team chat (Slack-style) | Admin API creates accounts and login tokens, and a host account adds and removes channel members; could not verify: whether one host account can manage tens of thousands of members. | [source](https://github.com/balzack/databag/blob/HEAD/doc/api.oa3) |
 | [Tinode](https://tinode.co) | keep | Open source | Team chat (Slack-style) | Documented API covers accounts, group topics, members and structured messages, with custom sign-in and push. | [source](https://github.com/tinode/chat/blob/HEAD/docs/API.md) |
-| [Wire](https://wire.com) | keep | Open source | Team chat (Slack-style) | could not verify: whether React Native can use its encrypted protocol, and whether the default 10,000-person team limit can be raised. | [source](https://github.com/wireapp/wire-server/blob/HEAD/charts/wire-server/values.yaml) |
-| [Carbonio CE](https://github.com/zextras/carbonio-ws-collaboration-ce) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can sign members in and post custom data; the API covers rooms and members, with messages sent over XMPP. | [source](https://github.com/zextras/carbonio-ws-collaboration-ce) |
-| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | keep | Open source | Team chat (Slack-style) | A Mattermost fork that keeps its server API for channels, members, posts and users. | [source](https://github.com/grommunio/grommunio-chat) |
-| [OpenIM](https://github.com/openimsdk/open-im-server) | keep | Open source | Team chat (Slack-style) | Server API covers user registration and tokens, groups, members and messages; has a React Native SDK and webhooks. | [source](https://github.com/openimsdk/open-im-server/blob/HEAD/internal/api/router.go) |
-| [TangSengDaoDao](https://github.com/TangSengDaoDao/TangSengDaoDaoServer) | keep | Open source | Team chat (Slack-style) | could not verify: whether English documentation exists (only Chinese was found); the server API covers users, groups, members and messages. | [source](https://github.com/TangSengDaoDao/TangSengDaoDaoServer) |
-| [WuKongIM](https://github.com/WuKongIM/WuKongIM) | keep | Open source | Team chat (Slack-style) | Messaging server with an English API for tokens, channels, subscribers, messages and webhooks; F3 supplies accounts and push. | [source](https://docs.githubim.com/en/api/product-http/) |
-| [Wildfire Chat](https://github.com/wildfirechat/im-server) | keep | Open source | Team chat (Slack-style) | could not verify: whether English documentation exists (documentation site unreachable, source files in Chinese); has a server API for users, groups and messages. | [source](https://github.com/wildfirechat/docs/blob/HEAD/md/server/admin_api/README.md) |
-| [Teamgram](https://github.com/teamgram/teamgram-server) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can control channels and sign-in; channels, reactions, bots and push are only in the enterprise edition. | [source](https://github.com/teamgram/teamgram-server/blob/HEAD/specs/roadmap.md) |
-| [Stoat](https://stoat.chat) | keep | Open source | Discord-style community chat | Server API covers accounts, channels, permissions, groups, messages and webhooks; members join a server by invite. | [source](https://developers.stoat.chat) |
-| [Fluxer](https://fluxer.com) | keep | Open source | Discord-style community chat | Admin API can create users and add server members; the main API covers channels, threads, messages, webhooks and reports. | [source](https://github.com/fluxerapp/fluxer/blob/HEAD/fluxer_admin/openapi-admin.json) |
-| [Spacebar](https://spacebar.chat) | keep | Open source | Discord-style community chat | Discord-compatible server API covers registration, members, channels, threads, messages and webhooks. | [source](https://github.com/spacebarchat/server) |
-| [Polyphony / polyproto](https://codeberg.org/polyphony) | keep | Open source | Discord-style community chat | could not verify: whether any server is usable yet; the project describes its own server as not ready, and its second server is partial. | [source](https://codeberg.org/polyphony) |
-| [Nerimity](https://nerimity.com) | keep | Open source | Discord-style community chat | could not verify: whether F3's server can create accounts and manage members; the server has routes for channels, permissions, messages and bots. | [source](https://github.com/Nerimity/nerimity-server) |
-| [Sharkord](https://github.com/Sharkord/sharkord) | keep | Open source | Discord-style community chat | could not verify: whether F3's app can sign in and chat without its own client; server plugins can manage channels, permissions and messages. | [source](https://sharkord.com/docs/plugins/api-reference) |
-| [Haven](https://github.com/ancsemi/Haven) | keep | Open source | Discord-style community chat | could not verify: whether F3's server can create channels and manage members; bot accounts and webhooks can post with embeds and buttons. | [source](https://github.com/ancsemi/Haven/blob/HEAD/GUIDE.md) |
-| [DCTS](https://github.com/hackthedev/dcts-shipping) | keep | Open source | Discord-style community chat | could not verify: whether F3's server can create channels and manage members; the documentation covers only reading messages and channels. | [source](https://github.com/hackthedev/dcts-shipping) |
-| [Strafe](https://github.com/StrafeChat/web.strafe.chat) | keep | Open source | Discord-style community chat | REST API covers spaces, rooms, roles, members and messages with embeds, plus single sign-on and push. | [source](https://github.com/StrafeChat/web.strafe.chat) |
-| [Daccord](https://github.com/DaccordProject/daccord) | keep | Open source | Discord-style community chat | Its server's REST API covers registration, channels, permissions, members, messages, threads and webhooks. | [source](https://github.com/DaccordProject/accordserver) |
-| [Backspace](https://github.com/TheZwiss/backspace) | keep | Open source | Discord-style community chat | REST API covers registration with tokens, channels, permission overrides and messages; members join by invite. | [source](https://github.com/TheZwiss/backspace/blob/HEAD/docs/systems/api.md) |
-| [Gryt](https://github.com/Gryt-chat/gryt) | keep | Open source | Discord-style community chat | could not verify: whether F3's server can issue member identities and control membership; the server API covers channels and messages. | [source](https://docs.gryt.chat/docs/build/server-api) |
-| [Nodyx](https://github.com/Pokled/nodyx) | keep | Open source | Discord-style community chat | could not verify: whether its REST API for chat and direct messages is documented for outside use; only outgoing webhooks documentation was found. | [source](https://github.com/Pokled/nodyx/blob/HEAD/docs/en/ARCHITECTURE.md) |
-| [Outpost Chat](https://github.com/blindrun/outpost-chat) | keep | Open source | Discord-style community chat | could not verify: whether the API can manage channel members; bot tokens use the same REST API as the app, with OIDC sign-in and webhooks. | [source](https://github.com/blindrun/outpost-chat) |
-| [Roomy](https://roomy.space) | keep | Open source | Discord-style community chat | could not verify: whether F3's server can create member identities; sign-in uses AT Protocol accounts, which can be self-hosted. | [source](https://github.com/muni-town/roomy/blob/HEAD/packages/appserver/docs/authentication.md) |
-| VoltChat | keep | Open source | Discord-style community chat | could not verify: official website, repository or API; none was found by search. |  |
-| Trycord | keep | Open source | Discord-style community chat | could not verify: official website, repository or API; none was found by search. |  |
-| [Matrix](https://matrix.org) | keep | Open source | Matrix ecosystem | Protocol with homeservers F3 can run: app service and client APIs let F3 create users and rooms and post or redact custom events; SDKs cover web and React Native. | [source](https://spec.matrix.org/latest/application-service-api/) |
-| [Element](https://element.io) | keep | Open source | Matrix ecosystem | Vendor of Element Server Suite, a Matrix server stack F3 could host behind its own screens using Matrix APIs. | [source](https://element.io) |
-| [Element Server Suite Community](https://github.com/element-hq/ess-helm) | keep | Open source | Matrix ecosystem | Self-hosted Matrix stack (Synapse with admin and app service APIs); README describes it as for non-commercial use. | [source](https://github.com/element-hq/ess-helm) |
-| [Synapse](https://github.com/element-hq/synapse) | keep | Open source | Matrix ecosystem | Matrix homeserver with admin and app service APIs: F3 can create users and rooms, join members, and post under member identities. | [source](https://element-hq.github.io/synapse/latest/admin_api/room_membership.html) |
-| [Dendrite](https://github.com/element-hq/dendrite) | keep | Open source | Matrix ecosystem | Matrix homeserver with app service support; in maintenance mode (security fixes only). Could not verify: completeness of threads and behaviour at F3 scale. | [source](https://github.com/element-hq/dendrite) |
-| [Conduit](https://conduit.rs) | keep | Open source | Matrix ecosystem | Matrix homeserver with app service support; project calls itself beta. Could not verify: behaviour at F3 scale. | [source](https://docs.conduit.rs/) |
-| [Tuwunel](https://tuwunel.chat) | keep | Open source | Matrix ecosystem | Matrix homeserver with documented app service registration, so F3 can create users, rooms and messages. Could not verify: behaviour at F3 scale. | [source](https://matrix-construct.github.io/tuwunel/appservices.html) |
-| [Continuwuity](https://continuwuity.org) | keep | Open source | Matrix ecosystem | Matrix homeserver with documented app service support and OIDC sign-in. Could not verify: behaviour at F3 scale. | [source](https://continuwuity.org/appservices.html) |
-| [Zendrite](https://codefloe.com/pat-s/zendrite) | keep | Open source | Matrix ecosystem | Matrix homeserver forked from Dendrite in 2026. Could not verify: app service completeness and behaviour at F3 scale. | [source](https://codefloe.com/pat-s/zendrite/raw/branch/main/README.md) |
-| [Venator](https://codeberg.org/matrix-venator/venator) | keep | Open source | Matrix ecosystem | Matrix homeserver with admin API and app service routes; README says alpha quality. Could not verify: spec coverage needed for C3 and C11, and scale. | [source](https://matrix-venator.codeberg.page/venator/print.html) |
-| [XMPP](https://xmpp.org) | keep | Open source | XMPP ecosystem | Open protocol with servers F3 can run: rooms, membership and messages are controllable from a server, with client libraries for web and mobile. | [source](https://xmpp.org) |
-| [ejabberd](https://www.ejabberd.im) | keep | Open source | XMPP ecosystem | XMPP server whose HTTP API creates accounts and rooms, sets affiliations and sends stanzas; external sign-in methods are supported. | [source](https://docs.ejabberd.im/developer/ejabberd-api/admin-api/) |
-| [Prosody](https://prosody.im) | keep | Open source | XMPP ecosystem | XMPP server with documented module API and members-only rooms; F3 can drive it over XMPP or a module. Could not verify: ready-made admin API for rooms. | [source](https://prosody.im/doc/developers) |
-| [Openfire](https://www.igniterealtime.org/projects/openfire/) | keep | Open source | XMPP ecosystem | XMPP server; REST API plugin creates users and chat rooms and manages room roles, and F3 can post over XMPP. | [source](https://raw.githubusercontent.com/igniterealtime/openfire-restAPI-plugin/main/readme.html) |
-| [MongooseIM](https://github.com/esl/MongooseIM) | keep | Open source | XMPP ecosystem | XMPP server with admin GraphQL API plus REST and XMPP client interfaces. | [source](https://esl.github.io/MongooseDocs/latest/) |
-| [Tigase](https://tigase.net/xmpp-server) | keep | Open source | XMPP ecosystem | XMPP server with plugin and component interfaces and a separate HTTP API project. Could not verify: HTTP API coverage of room membership. | [source](https://github.com/tigase/tigase-http-api) |
-| [Snikket](https://snikket.org) | keep | Open source | XMPP ecosystem | Could not verify: F3 sign-in and channel control. Server ships Prosody admin and OAuth modules but uses internal passwords; project says it is not aimed at team chat. | [source](https://github.com/snikket-im/snikket-server/blob/master/ansible/files/prosody.cfg.lua) |
-| [Prose](https://prose.org) | keep | Open source | XMPP ecosystem | Could not verify: F3 sign-in (SSO listed as planned, password login only) and channel control from a server; Prose runs an XMPP server with a Pod API. | [source](https://prose.org/pricing/) |
-| [Discourse](https://www.discourse.org) | keep | Open source | Community and forum platforms | Chat plugin API covers channels, members, messages, threads, DMs and reactions; custom data is not an API field on ordinary messages (only bot blocks), so it would go in message text or a plugin. | [source](https://raw.githubusercontent.com/discourse/discourse/main/plugins/chat/config/routes.rb) |
-| [Flarum](https://flarum.org) | keep | Open source | Community and forum platforms | could not verify: a forum, so group channels would be tags and discussions rather than chat; custom data and emoji reactions need extensions. Has DMs and a realtime extension. | [source](https://raw.githubusercontent.com/flarum/framework/2.x/extensions/messages/extend.php) |
-| [NodeBB](https://nodebb.org) | keep | Open source | Community and forum platforms | could not verify: chat rooms and messages have a write API, but chat replies quote rather than thread and custom data needs a plugin. | [source](https://raw.githubusercontent.com/NodeBB/NodeBB/master/public/openapi/write/chats/roomId.yaml) |
-| [phpBB](https://www.phpbb.com) | keep | Open source | Community and forum platforms | could not verify: phpbb.com blocked automated access, so its site and docs could not be checked for a messaging API. |  |
-| [Simple Machines Forum](https://www.simplemachines.org) | keep | Open source | Community and forum platforms | could not verify: simplemachines.org and its wiki blocked automated access, so they could not be checked for a messaging API. |  |
-| [Codidact](https://codidact.com) | keep | Open source | Community and forum platforms | could not verify: codidact.com blocked automated access; the QPixel repository showed no messaging API. |  |
-| [HumHub](https://www.humhub.org) | keep | Open source | Community and forum platforms | could not verify: REST API covers spaces, members, posts and messenger conversations, but emoji reactions in direct messages (core has likes only) and custom data were not confirmed. | [source](https://raw.githubusercontent.com/humhub/mail/HEAD/docs/swagger/mail.yaml) |
-| [Hylo](https://www.hylo.com) | keep | Open source | Community and forum platforms | could not verify: GraphQL API has groups, members, posts and threads, but no mutation to edit or delete direct messages, and creating F3 accounts from a server was not confirmed. | [source](https://raw.githubusercontent.com/Hylozoic/hylo/HEAD/apps/backend/api/graphql/schema.graphql) |
-| [Bonfire](https://bonfirenetworks.org) | keep | Open source | Community and forum platforms | could not verify: a Groups API creates groups and adds or removes members, but chat-style channels, message editing, custom data and emoji reactions were not confirmed. | [source](https://raw.githubusercontent.com/bonfire-networks/bonfire_classify/HEAD/lib/api/masto_groups_adapter.ex) |
-| [Stream Chat](https://getstream.io/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native and Expo SDKs; server API covers tokens, channels, members, messages with custom data, threads and webhooks; no channel member limit. | [source](https://getstream.io/chat/docs/node/channel-members.md) |
-| [Sendbird Chat](https://sendbird.com/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Platform API covers users, group channels, members, sending, editing and deleting messages, blocking and webhooks. | [source](https://sendbird.com/docs/chat/platform-api/v3/overview) |
-| [CometChat](https://www.cometchat.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API covers groups, members, threads, reactions, blocking and posting for a user; groups to 100,000 (300 with receipts). | [source](https://www.cometchat.com/docs/articles/properties-and-constraints.md) |
-| [PubNub Chat](https://www.pubnub.com/products/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | Chat SDK has threads, reactions and mentions. could not verify: every server-side membership and moderation detail. | [source](https://www.pubnub.com/docs/chat/overview.md) |
-| [TalkJS](https://talkjs.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Data API works in React Native; REST API posts as a member with custom data, edits and deletes; 300 per conversation on Growth, 10,000+ on Enterprise. | [source](https://talkjs.com/docs/rest-api/messages.md) |
-| [Twilio Conversations](https://www.twilio.com/en-us/messaging/apis/conversations-api) | keep | Build ourselves | Commercial chat SDKs and APIs | Messages carry an author and JSON attributes, so threads and reactions can be built; now called classic; 1,000 people per conversation. | [source](https://www.twilio.com/docs/conversations-classic/conversations-limits) |
-| [Agora Chat](https://www.agora.io/en/products/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API sends as a named user with custom fields; Pro covers 50,000+ monthly users; groups 1,000 on Pro, 5,000 on Enterprise. | [source](https://docs.agora.io/en/realtime-media/im/reference/pricing-plan-details.md) |
-| [social.plus](https://www.social.plus) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API creates channels, manages members, posts, edits and deletes messages, blocks users and sends webhooks. | [source](https://learn.social.plus/analytics-and-moderation/social+-apis-and-services/README.md) |
-| [Weavy](https://www.weavy.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Web API covers members, messages with metadata, reactions, reports and webhooks. could not verify: a documented realtime client for React Native. | [source](https://docs.weavy.com/reference/api/apps) |
-| [MirrorFly](https://www.mirrorfly.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server APIs manage groups, send and delete messages. could not verify: server editing of messages and posting with custom data. | [source](https://www.mirrorfly.com/docs/platformapi/userapis/chat/send-message/) |
-| [QuickBlox](https://quickblox.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API acts for a user, manages dialogs, edits and deletes messages with custom fields; threads buildable from those fields. | [source](https://docs.quickblox.com/reference/authentication.md) |
-| [ConnectyCube](https://connectycube.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API manages dialogs, members and messages with custom fields; threads must be built; groups 250+ on Enterprise only. | [source](https://developers.connectycube.com/server/chat/) |
-| [Rocket.Chat embedded](https://www.rocket.chat) | keep | Build ourselves | Commercial chat SDKs and APIs | API creates member tokens, posts under a chosen name with custom fields and blocks users in DMs; free plans stop at 50 users or 100 connected, paid is custom. | [source](https://docs.rocket.chat/apidocs/post-message.md) |
-| [ZEGOCLOUD In-app Chat](https://www.zegocloud.com/product/in-app-chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API manages groups, sends, edits and recalls messages, blocks users and sends callbacks. could not verify: group size limits. | [source](https://www.zegocloud.com/docs/zim-server/overview.md) |
-| [Tencent Cloud Chat](https://trtc.io/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API manages groups, posts for a user with custom data, edits and recalls; groups 500 to 6,000 members by plan. | [source](https://trtc.io/document/34381.md) |
-| [Nexconn](https://www.nexconn.ai) | keep | Build ourselves | Commercial chat SDKs and APIs | Server API covers channels, members, messages and webhooks; groups to 3,000 on Pro. could not verify: use from React Native (docs list Android, iOS, Flutter, web). | [source](https://docs.nexconn.ai/chatsdk-web/group-channel/overview.md) |
-| [Mesibo](https://mesibo.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Server API manages groups and members and sends messages; can be self-hosted. could not verify: React Native support and server editing of messages. | [source](https://docs.mesibo.com/api/backend-api/group-management/) |
-| [OpenIM](https://github.com/openimsdk) | keep | Build ourselves | Commercial chat SDKs and APIs | Self-hosted; React Native SDK; server API covers tokens, groups, messages, blocklist and webhooks; editing messages needs the Enterprise edition. | [source](https://github.com/openimsdk/docs/blob/main/content/docs/chat/platform-api/message/overview.mdx) |
-| [Sceyt](https://sceyt.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Features page lists threads, reactions, mentions, blocking and webhooks. could not verify: server API and React Native (documentation site not reachable). | [source](https://sceyt.com/features) |
-| [Ably Chat](https://ably.com/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK and REST API with edits, reactions and metadata. Access is set by tokens, not member lists (C9 reading); history lasts up to 1 year. | [source](https://ably.com/docs/chat/rooms/history.md) |
-| [Ethora](https://ethora.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API creates rooms, manages members and posts as a user; message webhooks. could not verify: server editing, deleting and custom data. | [source](https://ethora.com/chat-sdk/docs/rest-api/) |
-| [ChatKitty](https://www.chatkitty.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Site lists group and direct chat, reactions, blocking and webhooks; sold as a licensed container. could not verify: current API docs (offline). | [source](https://chatkitty.com/) |
-| [Liveblocks](https://liveblocks.io) | keep | Build ourselves | Commercial chat SDKs and APIs | Server API posts, edits and deletes messages with custom data; usable in React Native. Limit of 100 people connected per room on every plan (C4 reading). | [source](https://liveblocks.io/docs/pricing/plans) |
-| [NetEase Yunxin IM](https://www.netease.im) | keep | Build ourselves | Commercial chat SDKs and APIs | SDKs were updated in 2026, including one for React Native. could not verify: any API feature (site and docs unreachable). | [source](https://aws.amazon.com/marketplace/pp/prodview-ux3yazvlr6jdq) |
-| [Apphitect](https://www.apphitect.ae) | keep | Build ourselves | Commercial chat SDKs and APIs | Self-hosted chat API and SDK sold with source code. could not verify: API features (no public documentation found). | [source](https://www.apphitect.ae/instant-messaging-solution.php) |
-| [matrix-js-sdk](https://github.com/matrix-org/matrix-js-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [matrix-nio](https://github.com/poljar/matrix-nio) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Trixnity](https://trixnity.gitlab.io/trixnity/) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [xmpp.js](https://github.com/xmppjs/xmpp.js) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Smack](https://github.com/igniterealtime/Smack) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Tinode](https://github.com/tinode/chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted; a root user can post on behalf of members; messages carry custom data and mentions. could not verify: reactions, threads and React Native use. | [source](https://github.com/tinode/chat/blob/master/docs/API.md) |
-| [Cord](https://github.com/getcord/cord) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted since the hosted service closed in 2024; REST API covers groups, threads and messages with an author. could not verify: React Native use. | [source](https://github.com/getcord/cord) |
-| [Centrifugo](https://centrifugal.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Socket.IO](https://socket.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [SocketCluster](https://socketcluster.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Phoenix Channels / LiveView](https://www.phoenixframework.org) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Mercure](https://mercure.rocks) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [ASP.NET Core SignalR](https://dotnet.microsoft.com/en-us/apps/aspnet/signalr) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [AnyCable](https://anycable.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Hotwire](https://hotwired.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Laravel Reverb](https://laravel.com/docs/reverb) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Django Channels](https://channels.readthedocs.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Feathers](https://feathersjs.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Colyseus](https://colyseus.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Nakama](https://heroiclabs.com/nakama/) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted; server code manages groups and sends, edits and removes JSON messages under a member's name; reactions and threads must be built. | [source](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/function-reference/) |
-| [NATS](https://nats.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [EMQX](https://emqx.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [OpenMLS](https://openmls.tech) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [libsignal](https://github.com/signalapp/libsignal) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Chatmail core](https://github.com/chatmail/core) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Fedify](https://fedify.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Yjs](https://docs.yjs.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Automerge](https://automerge.org) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Zulip API](https://zulip.com/api/) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted; F3's server can fetch member API keys by JWT and manage private channel members; topics act as threads. could not verify: documented custom data on messages. | [source](https://zulip.com/api/jwt-fetch-api-key) |
-| [Mattermost developer platform](https://developers.mattermost.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | API covers member tokens, channels, posts with custom props and shown names; free edition is for small teams. could not verify: user limit on paid plans, member blocking. | [source](https://docs.mattermost.com/developers/integrate/webhooks/incoming) |
-| [Rocket.Chat developer platform](https://developers.rocket.chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | API creates member tokens, posts under a chosen name with custom fields and blocks users in DMs; free plans stop at 50 users or 100 connected, paid is custom. | [source](https://docs.rocket.chat/apidocs/post-message.md) |
-| [Rocket.Chat EmbeddedChat](https://github.com/RocketChat/EmbeddedChat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [react-native-gifted-chat](https://github.com/FaridSafi/react-native-gifted-chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Flyer Chat](https://flyer.chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Stream Chat React](https://github.com/GetStream/stream-chat-react) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Stream Chat React Native](https://github.com/GetStream/stream-chat-react-native) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Stream Chat Flutter](https://github.com/GetStream/stream-chat-flutter) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Sendbird UIKit for React](https://github.com/sendbird/sendbird-uikit-react) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [CometChat UI Kit for React](https://github.com/cometchat/cometchat-uikit-react) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Chat SDK](https://chatsdk.co) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
-| [Matrix](https://matrix.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [XMPP](https://xmpp.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [IRCv3](https://ircv3.net) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [MLS (RFC 9420)](https://datatracker.ietf.org/doc/rfc9420/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [MIMI](https://datatracker.ietf.org/wg/mimi/about/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [Nostr](https://nostr.com) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [ActivityPub](https://www.w3.org/TR/activitypub/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [AT Protocol](https://atproto.com) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [XMTP](https://xmtp.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [Waku](https://waku.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [SimpleX Messaging Protocol](https://simplex.chat) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [JMAP](https://jmap.io) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [WebRTC](https://webrtc.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [MQTT](https://mqtt.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [WebSocket (RFC 6455)](https://www.rfc-editor.org/rfc/rfc6455) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [WebTransport](https://www.w3.org/TR/webtransport/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [Web Push](https://www.w3.org/TR/push-api/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [UnifiedPush](https://unifiedpush.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [RCS](https://www.gsma.com/solutions-and-impact/technologies/networks/rcs/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach |  |
-| [Firebase](https://firebase.google.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Supabase](https://supabase.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Convex](https://www.convex.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Appwrite](https://appwrite.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [AWS Amplify](https://docs.amplify.aws) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [AWS AppSync](https://aws.amazon.com/appsync/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Azure Web PubSub](https://azure.microsoft.com/en-us/products/web-pubsub) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Azure SignalR Service](https://azure.microsoft.com/en-us/products/signalr-service) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Ably](https://ably.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Pusher Channels](https://pusher.com/channels/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [PubNub](https://www.pubnub.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [PartyKit / PartyServer](https://github.com/cloudflare/partykit) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Nhost](https://nhost.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [PocketBase](https://pocketbase.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [TrailBase](https://trailbase.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Parse Platform](https://parseplatform.org) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Back4App](https://www.back4app.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Backendless](https://backendless.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Xano](https://www.xano.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Directus](https://directus.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Hasura](https://hasura.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [InstantDB](https://www.instantdb.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Zero](https://zero.rocicorp.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [ElectricSQL](https://electric-sql.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [PowerSync](https://www.powersync.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Jazz](https://jazz.tools) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [LiveStore](https://livestore.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [RxDB](https://rxdb.info) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Momento](https://www.gomomento.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Couchbase Mobile](https://www.couchbase.com/products/mobile/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Ditto](https://www.ditto.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [SpacetimeDB](https://spacetimedb.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Rivet](https://rivet.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Encore](https://encore.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Scaledrone](https://www.scaledrone.com) | keep | Build ourselves | Real-time and backend platforms | could not verify: service site is live, but no dated blog post or SDK release since 2025 was found. | [source](https://www.scaledrone.com/blog) |
-| [PieSocket](https://www.piesocket.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [HiveMQ](https://www.hivemq.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach |  |
-| [Firebase Cloud Messaging](https://firebase.google.com/products/cloud-messaging) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Apple Push Notification service](https://developer.apple.com/documentation/usernotifications) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [OneSignal](https://onesignal.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Expo Push Notifications](https://docs.expo.dev/push-notifications/overview/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Knock](https://knock.app) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Novu](https://novu.co) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Courier](https://www.courier.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Pusher Beams](https://pusher.com/beams/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [MagicBell](https://www.magicbell.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [SuprSend](https://www.suprsend.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Airship](https://www.airship.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Azure Notification Hubs](https://learn.microsoft.com/en-us/azure/notification-hubs/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Amazon SNS](https://aws.amazon.com/sns/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [ntfy](https://ntfy.sh) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach |  |
-| [Engagespot](https://engagespot.co) | keep | Build ourselves | Supporting services: Push and notifications | could not verify: main website returns "Site not found" and latest SDK release is May 2025, but the status page shows the service running. | [source](https://status.engagespot.co/) |
-| [Clerk](https://clerk.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Auth0](https://auth0.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [WorkOS](https://workos.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Better Auth](https://www.better-auth.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Supabase Auth](https://supabase.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Firebase Authentication](https://firebase.google.com/products/auth) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Stytch](https://stytch.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Keycloak](https://www.keycloak.org) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [SuperTokens](https://supertokens.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Ory](https://www.ory.sh) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [ZITADEL](https://zitadel.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [authentik](https://goauthentik.io) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Logto](https://logto.io) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Amazon Cognito](https://aws.amazon.com/cognito/) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Descope](https://www.descope.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Kinde](https://kinde.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [Stack Auth](https://stackauth.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [FusionAuth](https://fusionauth.io) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach |  |
-| [LiveKit](https://livekit.io) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Daily](https://www.daily.co) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Agora](https://www.agora.io) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Twilio Video](https://www.twilio.com/en-us/video) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [100ms](https://www.100ms.live) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Jitsi](https://jitsi.org) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Cloudflare RealtimeKit](https://developers.cloudflare.com/realtime/realtimekit/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Stream Video](https://getstream.io/video/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [VideoSDK](https://www.videosdk.live) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Whereby Embedded](https://whereby.com/information/embedded) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Vonage Video API](https://www.vonage.com/communications-apis/video/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Amazon Chime SDK](https://aws.amazon.com/chime/chime-sdk/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [EnableX](https://www.enablex.io) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [mediasoup](https://mediasoup.org) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [BigBlueButton](https://bigbluebutton.org) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach |  |
-| [Cloudinary](https://cloudinary.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Mux](https://www.mux.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [ImageKit](https://imagekit.io) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [UploadThing](https://uploadthing.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Uploadcare](https://uploadcare.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Hive Moderation](https://thehive.ai) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [OpenAI Moderation API](https://platform.openai.com/docs/guides/moderation) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Sightengine](https://www.sightengine.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Stream Moderation](https://getstream.io/moderation/) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Checkstep](https://www.checkstep.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach |  |
-| [Algolia](https://www.algolia.com) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach |  |
-| [Meilisearch](https://www.meilisearch.com) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach |  |
-| [Typesense](https://typesense.org) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach |  |
-| [Elasticsearch](https://www.elastic.co) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach |  |
-| [OpenSearch](https://opensearch.org) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach |  |
-| [Orama](https://orama.com) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach |  |
-| [React Native](https://reactnative.dev) | keep | Build ourselves | App frameworks | Expo is built on React Native. | [source](https://reactnative.dev) |
-| [Expo](https://expo.dev) | keep | Build ourselves | App frameworks | Convergence's chosen framework. | [source](https://expo.dev) |
-| [Tauri](https://tauri.app) | keep | Build ourselves | App frameworks | Usable as Convergence's later desktop wrapper around the Expo web build. | [source](https://tauri.app) |
+| [Carbonio CE](https://github.com/zextras/carbonio-ws-collaboration-ce) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3's server can edit or delete messages and sign members in; the REST API covers rooms and members, with messages sent over XMPP. | [source](https://github.com/zextras/carbonio-ws-collaboration-ce) |
+| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | keep | Open source | Team chat (Slack-style) | Mattermost-based server that keeps its API for channels, members, posts and users, with a raised user limit. | [source](https://github.com/grommunio/grommunio-chat) |
+| [OpenIM](https://github.com/openimsdk/open-im-server) | keep | Open source | Team chat (Slack-style) | Server API covers user tokens, groups, members, blocking, sending and deleting messages; could not verify: message editing in the open-source edition, which the documentation lists as an enterprise feature. | [source](https://github.com/openimsdk/open-im-server/blob/HEAD/internal/api/router.go) |
+| [WuKongIM](https://github.com/WuKongIM/WuKongIM) | keep | Open source | Team chat (Slack-style) | English API covers tokens, channels, members, sending bans, messages, message replacement and webhooks; could not verify: a delete call, though a message's content can be replaced. | [source](https://docs.githubim.com/en/api/product-http/messages/updateMessage) |
+| [Teamgram](https://github.com/teamgram/teamgram-server) | keep | Open source | Team chat (Slack-style) | could not verify: whether F3 can get the enterprise edition and control it by server; channels, reactions, bots and push are not in the free edition. | [source](https://github.com/teamgram/teamgram-server/blob/HEAD/specs/roadmap.md) |
+| [Kandan](https://github.com/DamageLabs/kandan) | keep | Open source | Team chat (Slack-style) | could not verify: control of private channel membership; its API creates channels and posts messages, and members can join a channel over its live connection. | [source](https://github.com/DamageLabs/kandan) |
+| [Stoat](https://stoat.chat) | keep | Open source | Discord-style community chat | Server API covers accounts, channels, permissions, groups, message edits and deletes, webhooks, blocking and push; its channel and group limits are settings. | [source](https://github.com/stoatchat/stoatchat) |
+| [Fluxer](https://fluxer.com) | keep | Open source | Discord-style community chat | Admin API creates users and sign-in links, adds server members and deletes messages; the main API covers channels, threads, messages and push. | [source](https://github.com/fluxerapp/fluxer/blob/HEAD/fluxer_admin/openapi-admin.json) |
+| [Spacebar](https://spacebar.chat) | keep | Open source | Discord-style community chat | Discord-compatible server API covers registration, members, roles, channels, threads, messages, webhooks and blocking. | [source](https://github.com/spacebarchat/server) |
+| [Nerimity](https://nerimity.com) | keep | Open source | Discord-style community chat | Server routes cover registration, sign-in, channels, role permissions, member removal, message edits and deletes, webhooks, blocking and push; F3's server could hold member tokens. | [source](https://docs.nerimity.com) |
+| [Sharkord](https://github.com/Sharkord/sharkord) | keep | Open source | Discord-style community chat | Server covers OIDC sign-in, per-member channel permissions, messages, threads, reactions and direct messages; could not verify: whether its client protocol is supported for outside apps. | [source](https://github.com/Sharkord/sharkord) |
+| [Haven](https://github.com/ancsemi/Haven) | keep | Open source | Discord-style community chat | Bot accounts can use all of the app's events, including channels and members, with threads, group messages, push and OIDC; direct messages are end-to-end encrypted, so F3 could not read them. | [source](https://github.com/ancsemi/Haven/blob/HEAD/GUIDE.md) |
+| [DCTS](https://github.com/hackthedev/dcts-shipping) | keep | Open source | Discord-style community chat | could not verify: member blocking, push and outside use of the API; server code handles channels, roles, permissions, message edits and deletes, but documentation covers only reading. | [source](https://github.com/hackthedev/dcts-shipping) |
+| [Strafe](https://github.com/StrafeChat/web.strafe.chat) | keep | Open source | Discord-style community chat | REST API covers spaces, rooms, members, messages, threads, reactions, webhooks, blocking and push; private messages are encrypted by default. | [source](https://github.com/StrafeChat/web.strafe.chat/blob/HEAD/docs/pages/06-rest.md) |
+| [Daccord](https://github.com/DaccordProject/daccord) | keep | Open source | Discord-style community chat | Its server's REST API covers registration, channels, permissions, members, messages, threads, webhooks, reports and blocking. | [source](https://github.com/DaccordProject/accordserver) |
+| [Backspace](https://github.com/TheZwiss/backspace) | keep | Open source | Discord-style community chat | REST API covers registration with tokens, channel permission overrides, messages and group direct messages; replies stand in for threads, and no block feature or webhooks were found. | [source](https://github.com/TheZwiss/backspace/blob/HEAD/docs/systems/api.md) |
+| [Gryt](https://github.com/Gryt-chat/gryt) | keep | Open source | Discord-style community chat | Documented server API covers message edits and deletes, threads, group messages, roles, channel access, blocking, push and webhooks; F3's server can hold member identities. | [source](https://docs.gryt.chat/docs/build/server-api) |
+| [Outpost Chat](https://github.com/blindrun/outpost-chat) | keep | Open source | Discord-style community chat | API covers roles, role-based private channels, invites, message threads, webhooks, bots, OIDC sign-in, blocking and reports; group messages would use private channels, and no push was found. | [source](https://github.com/blindrun/outpost-chat/blob/HEAD/src/routes/instance.ts) |
+| [Roomy](https://roomy.space) | keep | Open source | Discord-style community chat | could not verify: direct messages, as none were found in the app; F3 can host member accounts, and the code covers spaces, roles, threads, reactions and push. | [source](https://roomy.space) |
+| VoltChat | keep | Open source | Discord-style community chat | The product exists (repository Enclicainteractive/Voltage, last commit 2026-05-02), with an API for channels, permissions, members, messages, replies, group messages, webhooks and blocking. | [source](https://github.com/Enclicainteractive/Voltage/blob/HEAD/docs/API.md) |
+| Trycord | keep | Open source | Discord-style community chat | The product exists, with an API for channels, permissions, message edits and deletes, threads, group messages, push, reports and blocking; could not verify: use of its internal member routes by outside apps. | [source](https://github.com/trycord/.trycord/blob/HEAD/docs/api/README.md) |
+| [Matrix](https://matrix.org) | keep | Open source | Matrix ecosystem | Open protocol: F3's server can create accounts, act as members, manage rooms, edit and redact messages; the spec covers reactions, threads, ignored users and push; SDKs exist for web and React Native. | [source](https://spec.matrix.org/latest/application-service-api/) |
+| [Element](https://element.io) | keep | Open source | Matrix ecosystem | Vendor of the Synapse-based Element Server Suite, which F3 can host behind its own screens using the Matrix server and client APIs. | [source](https://github.com/element-hq/ess-helm) |
+| [Element Server Suite Community](https://github.com/element-hq/ess-helm) | keep | Open source | Matrix ecosystem | Self-hosted Synapse stack with its own authentication service; Matrix APIs give F3 accounts, rooms, membership and messages. README describes it as for non-commercial use. | [source](https://github.com/element-hq/ess-helm) |
+| [Synapse](https://github.com/element-hq/synapse) | keep | Open source | Matrix ecosystem | Homeserver with JWT login and an admin API that can log in as a member, plus the Matrix APIs for rooms, membership, edits, redactions, reactions, threads and push. | [source](https://element-hq.github.io/synapse/latest/admin_api/user_admin_api.html) |
+| [Dendrite](https://github.com/element-hq/dendrite) | keep | Open source | Matrix ecosystem | Homeserver with application service login, so F3's server can hold member tokens; still gets security fixes (commit December 2026), though in maintenance mode; could not verify: thread support and behaviour at F3's size. | [source](https://github.com/element-hq/dendrite) |
+| [Conduit](https://conduit.rs) | keep | Open source | Matrix ecosystem | Homeserver with JWT login and application service support, released November 2026; project calls itself beta; could not verify: thread support and behaviour at F3's size. | [source](https://docs.conduit.rs/) |
+| [Tuwunel](https://tuwunel.chat) | keep | Open source | Matrix ecosystem | Homeserver with JWT login, identity providers and application services; its README says it implements all but niche parts of the Matrix spec; could not verify: behaviour at F3's size. | [source](https://matrix-construct.github.io/tuwunel/appservices.html) |
+| [Continuwuity](https://continuwuity.org) | keep | Open source | Matrix ecosystem | Homeserver with application service support and OIDC sign-in, so F3 can control accounts, rooms and messages; could not verify: behaviour at F3's size. | [source](https://continuwuity.org/appservices.html) |
+| [Zendrite](https://codefloe.com/pat-s/zendrite) | keep | Open source | Matrix ecosystem | Active Dendrite fork with OIDC sign-in, an admin API and application service support; could not verify: thread support and behaviour at F3's size. | [source](https://docs.zendrite.xyz/administration/oidc/) |
+| [Venator](https://codeberg.org/matrix-venator/venator) | keep | Open source | Matrix ecosystem | Homeserver whose admin API creates users and signs in devices for them, with application service routes; releases are still alpha; could not verify: threads, push completeness and behaviour at F3's size. | [source](https://matrix-venator.codeberg.page/venator/print.html) |
+| [XMPP](https://xmpp.org) | keep | Open source | XMPP ecosystem | Open protocol with servers F3 can run: rooms, membership and blocking are server features, while edits (XEP-0308), reactions (XEP-0444) and replies (XEP-0461) are client extensions; xmpp.js supports web and React Native. | [source](https://xmpp.org/extensions/xep-0444.html) |
+| [ejabberd](https://www.ejabberd.im) | keep | Open source | XMPP ecosystem | HTTP API creates accounts, rooms and affiliations and sends messages as members; JWT sign-in, blocking, push (XEP-0357), retraction and moderation (XEP-0424, 0425); edits, reactions and replies are client extensions. | [source](https://docs.ejabberd.im/developer/ejabberd-api/admin-api/) |
+| [Prosody](https://prosody.im) | keep | Open source | XMPP ecosystem | Modules give a REST API that sends messages and posts events to a webhook, token sign-in, moderation (XEP-0425), blocking and push; edits, reactions and replies are client extensions. | [source](https://modules.prosody.im/mod_rest.html) |
+| [Openfire](https://www.igniterealtime.org/projects/openfire/) | keep | Open source | XMPP ecosystem | REST API plugin creates users and rooms and sets members; blocking is built in and push is a plugin; edits, reactions and replies are client extensions; could not verify: removing a message from stored history. | [source](https://raw.githubusercontent.com/igniterealtime/openfire-restAPI-plugin/main/readme.html) |
+| [MongooseIM](https://github.com/esl/MongooseIM) | keep | Open source | XMPP ecosystem | Admin GraphQL API manages rooms, affiliations and blocking and sends messages as members; JWT sign-in, HTTP and push events, retraction (XEP-0424); edits, reactions and replies are client extensions. | [source](https://github.com/esl/MongooseIM/blob/master/priv/graphql/schemas/admin/muc.gql) |
+| [Tigase](https://tigase.net/xmpp-server) | keep | Open source | XMPP ecosystem | Server with group chat, push and archive, plus an HTTP API that runs admin commands on any component; could not verify: room membership commands, member blocking, and removing a message from stored history. | [source](https://docs.tigase.net/tigase-http-api/2.4/Tigase_HTTP-API_Guide/html/) |
+| [Snikket](https://snikket.org) | keep | Open source | XMPP ecosystem | Prosody-based server; its own web portal uses an admin API for invites, registration, groups, group members and group chats, and the REST module and moderation are enabled; could not verify: finer channel permissions. | [source](https://github.com/snikket-im/snikket-web-portal/blob/HEAD/snikket_web/prosodyclient.py) |
+| [Prose](https://prose.org) | keep | Open source | XMPP ecosystem | could not verify: whether F3's server can complete invitations and sign-in for members (SSO is not offered, and accounts are set up by accepting an invitation with a password); channels run on its Prosody-based server. | [source](https://github.com/prose-im/prose-pod-api/blob/HEAD/docs/openapi/features/invitations.yaml) |
+| [Discourse](https://www.discourse.org) | keep | Open source | Community and forum platforms | Chat API covers public and private channels, members, direct messages, threads, edits and deletes; F3's server can act as any member, chat webhooks report new messages, and ignored members cannot be messaged. | [source](https://github.com/discourse/discourse/blob/main/plugins/chat/config/routes.rb) |
+| [Flarum](https://flarum.org) | keep | Open source | Community and forum platforms | Messages extension has named group conversations with add and remove member calls, edits, deletes, reports and live updates; an API key can act as any member; the FoF extension adds reactions; could not verify: push or webhooks. | [source](https://github.com/flarum/framework/blob/2.x/extensions/messages/src/Api/Resource/DialogResource.php) |
+| [NodeBB](https://nodebb.org) | keep | Open source | Community and forum platforms | Write API covers public and private chat rooms, members, edits and deletes; a master token acts as any member; messages can reply to a message, blocking applies to chat, and plugins add chat reactions, webhooks and web push. | [source](https://github.com/NodeBB/NodeBB/blob/master/public/openapi/write/chats/roomId.yaml) |
+| [HumHub](https://www.humhub.org) | keep | Open source | Community and forum platforms | could not verify: emoji reactions on messages (the paid reactions module lists content and comments only) and live updates outside its own pages; its API does manage multi-person conversations, members, edits and acting as a member. | [source](https://github.com/humhub/mail/blob/HEAD/docs/swagger/mail.yaml) |
+| [Hylo](https://www.hylo.com) | keep | Open source | Community and forum platforms | could not verify: whether F3's server can create member accounts, since sign-up needs an emailed code; the API has groups, chat spaces, members, direct messages, reactions, blocking and live updates. | [source](https://github.com/Hylozoic/hylo/blob/HEAD/apps/backend/api/graphql/mutations/user.js) |
+| [Bonfire](https://bonfirenetworks.org) | keep | Open source | Community and forum platforms | could not verify: emoji reactions through the API, and deleting other members' messages (admin endpoints are not implemented); the API does cover groups, adding and removing members, posts, edits and streaming. | [source](https://github.com/bonfire-networks/bonfire-app/blob/HEAD/docs/api/routes.md) |
+| [Session](https://getsession.org) | keep | Open source | Peer-to-peer and privacy messengers | could not verify: threads, sign-in at F3's size and prompt delivery; F3 could run a community server with room, member and message APIs, but clients must poll it for new messages. | [source](https://github.com/session-foundation/session-pysogs/blob/HEAD/sogs/routes/messages.py) |
+| [SimpleX Chat](https://simplex.chat) | keep | Open source | Peer-to-peer and privacy messengers | could not verify: threaded replies (only quotes found) and running thousands of member profiles on F3's server; its command API does create profiles and groups, add and remove members, and edit, delete and react. | [source](https://github.com/simplex-chat/simplex-chat/blob/stable/bots/api/COMMANDS.md) |
+| [Stream Chat](https://getstream.io/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: if its AI moderation is used, the terms let Stream use customer data to improve its models. Otherwise passes: Expo SDK, server API, webhooks, user blocking, channel export; no limit on channel members. | [source](https://getstream.io/legal/) |
+| [Sendbird Chat](https://sendbird.com/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Server API covers members, messages, deletion, blocking and webhooks; ordinary groups hold 100 (300 on dedicated servers), Supergroups tens of thousands by plan. Terms allow lasting use of de-identified data. | [source](https://sendbird.com/docs/chat/platform-api/v3/channel/channel-overview) |
+| [CometChat](https://www.cometchat.com) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: listed plans keep messages 6 months, and the terms allow deletion after that unless agreed otherwise. Otherwise passes: React Native, delete, block and webhooks; groups to 100,000 (300 with receipts and unread counts). | [source](https://www.cometchat.com/legal-terms-of-service) |
+| [PubNub Chat](https://www.pubnub.com/products/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | Chat SDK runs in React Native; server-side access tokens, mute and ban per channel, message deletion, mobile push and webhooks for new messages; customer keeps ownership. Blocking one member is done by withholding channel access. | [source](https://www.pubnub.com/docs/chat/chat-sdk/build/features/users/moderation.md) |
+| [TalkJS](https://talkjs.com) | keep | Build ourselves | Commercial chat SDKs and APIs | REST API posts, edits and deletes as a member with custom data; webhooks; separate test and live modes; F3 enforces blocks through conversation access; 300 per conversation on Growth, 10,000+ on Enterprise. | [source](https://talkjs.com/docs/features/moderation.md) |
+| [Twilio Conversations](https://www.twilio.com/en-us/messaging/apis/conversations-api) | keep | Build ourselves | Commercial chat SDKs and APIs | Now named Conversations (classic); no closure to new customers found and the SDK was updated 2026-12-18. API sets author and custom data, deletes messages, sends webhooks; roles control who can start chats. Limits: 1,000 people per conversation, 1,000 conversations each. | [source](https://www.twilio.com/docs/conversations-classic/conversations-limits) |
+| [Agora Chat](https://www.agora.io/en/products/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API sends as a member, edits and recalls messages (recall within 7 days only); webhooks; groups 1,000 on Pro, 5,000 on Enterprise. Terms give Agora a broad licence to content, though users keep ownership. | [source](https://docs.agora.io/en/api-reference/api-ref/im/message-management.md) |
+| [social.plus](https://www.social.plus) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API for channels, members and messages; reporting, member blocking, webhooks and push settings; up to 50 separate applications; terms bar other uses of content without consent. could not verify: a channel member limit. | [source](https://learn.social.plus/analytics-and-moderation/social+-portal/application-management.md) |
+| [Weavy](https://www.weavy.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Published API covers members, tokens, messages with metadata, deletion, reports, blocks and webhooks, so F3's app can work through F3's server; block only silences the sender for the blocker. could not verify: realtime client for React Native, and data ownership terms (none found). | [source](https://docs.weavy.com/reference/api/blocks) |
+| [MirrorFly](https://www.mirrorfly.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API manages groups, sends, edits (by message id), deletes for everyone and blocks; own mobile push; self-hosting offered. could not verify: group size limit, webhooks and content ownership terms. | [source](https://www.mirrorfly.com/docs/platformapi/userapis/chat/delete-message/) |
+| [QuickBlox](https://quickblox.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK with member blocking; server key acts for any user, manages dialogs, edits and deletes messages for everyone; own mobile push; help center states no group size limit. could not verify: webhooks for new messages. | [source](https://docs.quickblox.com/reference/delete-message.md) |
+| [ConnectyCube](https://connectycube.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API manages dialogs, members, messages and reactions; admins delete for everyone; block lists; automatic push. Groups are small: 100 on Pro, 250+ on Enterprise. | [source](https://connectycube.com/pricing/) |
+| [Rocket.Chat embedded](https://www.rocket.chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Token API signs members in, posts carry a chosen name and custom fields, blocking in direct messages, moderation of reports, outgoing webhooks; needs the paid Commercial plan (free ones stop at 50 users or 100 connected). | [source](https://docs.rocket.chat/docs/our-plans.md) |
+| [ZEGOCLOUD In-app Chat](https://www.zegocloud.com/product/in-app-chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; server API manages groups, sends, edits, blocks users and sends callbacks. Limits: recall works only within 24 hours of sending; groups 200 on Pro and 2,000 on Enterprise, adjustable. could not verify: deleting older messages, data ownership terms. | [source](https://www.zegocloud.com/docs/zim-server/messaging/recall-a-group-message.md) |
+| [Tencent Cloud Chat](https://trtc.io/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK; REST API posts for a user with custom data, edits, recalls group messages of any stored age, blocks users and sends webhooks; groups 2,000 on Pro to 6,000 on Enterprise. could not verify: data ownership terms. | [source](https://trtc.io/document/34965.md) |
+| [Nexconn](https://www.nexconn.ai) | keep | Build ourselves | Commercial chat SDKs and APIs | Current docs and SDKs (November 2026); server API covers channels, members, messages, deletion, blocking and webhooks; React Native through a community package around its native SDKs; edits only within 24 hours; groups to 3,000 on Pro, plus community channels. | [source](https://docs.nexconn.ai/chatsdk-web/group-channel/overview.md) |
+| [Mesibo](https://mesibo.com) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: whether F3 can edit messages or delete another member's; the server API documents sending only, and edits and recalls are made by the sender's client within a set time. SDKs are native, Flutter and web, with no React Native package found. | [source](https://docs.mesibo.com/api/messaging/message-retraction/) |
+| [OpenIM](https://github.com/openimsdk) | keep | Build ourselves | Commercial chat SDKs and APIs | Self-hosted; React Native SDK; server API covers tokens, groups, messages, revoking, blocklist and webhooks for sent messages; editing messages needs the paid Enterprise edition. could not verify: group size limit. | [source](https://github.com/openimsdk/docs/blob/main/content/docs/chat/platform-api/message/overview.mdx) |
+| [Sceyt](https://sceyt.com) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: what its server API covers and use from React Native (documentation site returns errors). Still sold, SDKs updated in December 2026; site lists REST API, webhooks, member blocking, reports, separate applications and on-premises hosting. | [source](https://sceyt.com/pricing) |
+| [Ably Chat](https://ably.com/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK and REST API with edits, deletes, reactions and metadata; webhooks. F3 grants access by token, which also enforces blocks; deleted messages stay hidden in history, which lasts 365 days at most on listed plans. | [source](https://ably.com/docs/chat/moderation.md) |
+| [Ethora](https://ethora.com) | keep | Build ourselves | Commercial chat SDKs and APIs | React Native SDK works with Expo; API creates rooms, members and posts as a user; webhooks, reports, blocking and a moderation queue that deletes; open XMPP protocol. could not verify: a direct server call to edit or delete any message, and room size limit. | [source](https://ethora.com/chat-sdk/docs/rest-api/) |
+| [ChatKitty](https://www.chatkitty.com) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: current API documentation. Still sold in 2026, now as a container F3 can host; older API reference shows adding members, posting for a user and deleting messages but no server edit; site lists blocking, reporting and webhooks. | [source](https://hexdocs.pm/chatkitty_platform_sdk/ChatKitty.Api.Channels.html) |
+| [Liveblocks](https://liveblocks.io) | keep | Build ourselves | Commercial chat SDKs and APIs | C14 flag: terms allow perpetual use of content to promote or advertise the service. Otherwise passes: server API posts, edits and deletes feed messages, and F3 sets room access. Limit of 100 people connected per room on the top plan. | [source](https://liveblocks.io/terms) |
+| [NetEase Yunxin IM](https://www.netease.im) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: server posting, membership and US terms (site and docs refused connections). React Native SDK was updated 2026-11-25; search results show some English guides and a server recall call. | [source](https://registry.npmjs.org/@yxim/nim-rn-sdk-ng) |
+| [Apphitect](https://www.apphitect.ae) | keep | Build ourselves | Commercial chat SDKs and APIs | could not verify: what its API covers (no public documentation found). Still sold, with 2026 blog posts; site lists groups, member blocking, push and self-hosting, and its feature page refers to MirrorFly's server. | [source](https://www.apphitect.ae/chat-features.php) |
+| [matrix-js-sdk](https://github.com/matrix-org/matrix-js-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/matrix-org/matrix-js-sdk/releases/tag/v45.4.0) |
+| [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/matrix-org/matrix-rust-sdk/releases/tag/matrix-sdk-crypto-ffi-0.21.0) |
+| [matrix-nio](https://github.com/poljar/matrix-nio) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/matrix-nio/matrix-nio/commit/d790264b921e59fca7f240754eebe584b338774a) |
+| [Trixnity](https://trixnity.gitlab.io/trixnity/) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://gitlab.com/api/v4/projects/connect2x%2Ftrixnity%2Ftrixnity/releases?per_page=2) |
+| [xmpp.js](https://github.com/xmppjs/xmpp.js) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/xmppjs/xmpp.js/commit/9cce6c14a7f1c186c312f5c64f918ed88c69bca7) |
+| [Smack](https://github.com/igniterealtime/Smack) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/igniterealtime/Smack/commit/b6b02acba5c24ac80d258366c10abdeaf8de7777) |
+| [Tinode](https://github.com/tinode/chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted; documented protocol; root user posts for members; messages carry threads, mentions, replacements and custom data; hard delete, member blocking and message events to plugins. Groups default to 128 members (configurable). could not verify: reactions, not listed in the docs. | [source](https://github.com/tinode/chat/blob/master/docs/API.md) |
+| [Cord](https://github.com/getcord/cord) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted since the hosted service closed; last code change 2026-03-05. REST API covers groups, threads and messages with an author, edits, deletes and a new-message webhook, so F3's app can work through F3's server. could not verify: React Native client, member blocking. | [source](https://github.com/getcord/cord) |
+| [Centrifugo](https://centrifugal.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/centrifugal/centrifugo/releases/tag/v6.10.6) |
+| [Socket.IO](https://socket.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/socketio/socket.io/releases/tag/socket.io-parser%404.2.8) |
+| [SocketCluster](https://socketcluster.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/SocketCluster/socketcluster/commit/9413106c16dd63a6bac3f5266e8012656c11e1a2) |
+| [Phoenix Channels / LiveView](https://www.phoenixframework.org) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/phoenixframework/phoenix/releases/tag/v1.8.19) |
+| [Mercure](https://mercure.rocks) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/dunglas/mercure/releases/tag/v1.1.9) |
+| [ASP.NET Core SignalR](https://dotnet.microsoft.com/en-us/apps/aspnet/signalr) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/dotnet/aspnetcore/releases/tag/v10.0.16) |
+| [AnyCable](https://anycable.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/anycable/anycable/releases/tag/v1.6.23) |
+| [Hotwire](https://hotwired.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://registry.npmjs.org/@hotwired%2Fturbo) |
+| [Laravel Reverb](https://laravel.com/docs/reverb) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/laravel/reverb/releases/tag/v1.15.0) |
+| [Django Channels](https://channels.readthedocs.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/django/channels/commit/531894e5b2a825168e16fd82f1766f748f71faf4) |
+| [Feathers](https://feathersjs.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/feathersjs/feathers/releases/tag/v5.0.57) |
+| [Colyseus](https://colyseus.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/colyseus/colyseus/releases/tag/%40colyseus/tunnel%400.18.1) |
+| [Nakama](https://heroiclabs.com/nakama/) | keep | Build ourselves | Open source backends, SDKs and UI kits | Self-hosted; client works in React Native; server code manages groups and sends, edits and removes JSON messages under a member's name; members can block others. Groups default to 100 members, adjustable; reactions and threads must be built. | [source](https://heroiclabs.com/docs/nakama/concepts/groups/best-practices/) |
+| [NATS](https://nats.io) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/nats-io/nats-server/releases/tag/v2.15.4) |
+| [EMQX](https://emqx.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/emqx/emqx/releases/tag/6.2.4) |
+| [OpenMLS](https://openmls.tech) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/openmls/openmls/releases/tag/openmls-v0.9.0) |
+| [libsignal](https://github.com/signalapp/libsignal) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/signalapp/libsignal/releases/tag/v0.110.0) |
+| [Chatmail core](https://github.com/chatmail/core) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/chatmail/core/releases/tag/v2.73.0) |
+| [Fedify](https://fedify.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/fedify-dev/fedify/releases/tag/2.4.7) |
+| [Yjs](https://docs.yjs.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/yjs/yjs/releases/tag/v14.0.0-rc.31) |
+| [Automerge](https://automerge.org) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/automerge/automerge/releases/tag/js/automerge-3.6.0) |
+| [Zulip API](https://zulip.com/api/) | keep | Build ourselves | Open source backends, SDKs and UI kits | F3's server gets each member's API key by JWT, so it can post, edit and read as members; topics act as threads; event queue for new messages; report and mute features. could not verify: a full block between two members (mute hides messages; direct messages can be restricted by group). | [source](https://zulip.com/api/jwt-fetch-api-key) |
+| [Mattermost developer platform](https://developers.mattermost.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | API covers member tokens, channels and posts with a shown name and custom data; no enforced members-per-team limit; needs a paid plan (free edition is for under 250 users). could not verify: blocking one member from messaging another (no built-in feature found; a server plugin can reject posts). | [source](https://docs.mattermost.com/administration-guide/manage/product-limits) |
+| [Rocket.Chat developer platform](https://developers.rocket.chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | Token API signs members in, posts carry a chosen name and custom fields, blocking in direct messages, moderation of reports, outgoing webhooks; needs the paid Commercial plan (free ones stop at 50 users or 100 connected). | [source](https://docs.rocket.chat/docs/our-plans.md) |
+| [Rocket.Chat EmbeddedChat](https://github.com/RocketChat/EmbeddedChat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/RocketChat/EmbeddedChat/commit/cc6f6299d55cfca5622a7b2a06b78d901eeeb57c) |
+| [react-native-gifted-chat](https://github.com/FaridSafi/react-native-gifted-chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/FaridSafi/react-native-gifted-chat/releases/tag/3.6.0) |
+| [Flyer Chat](https://flyer.chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/flyerhq/flutter_chat_ui/commit/ba7b2ebc886fb6b3ec6345ab7e0c6dd470035e65) |
+| [Stream Chat React](https://github.com/GetStream/stream-chat-react) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/GetStream/stream-chat-react/releases/tag/v15.2.0) |
+| [Stream Chat React Native](https://github.com/GetStream/stream-chat-react-native) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/GetStream/stream-chat-react-native/releases/tag/v10.6.0) |
+| [Stream Chat Flutter](https://github.com/GetStream/stream-chat-flutter) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/GetStream/stream-chat-flutter/releases/tag/v10.9.0) |
+| [Sendbird UIKit for React](https://github.com/sendbird/sendbird-uikit-react) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/sendbird/sendbird-uikit-react/releases/tag/v3.20.1) |
+| [CometChat UI Kit for React](https://github.com/cometchat/cometchat-uikit-react) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/cometchat/cometchat-uikit-react/releases/tag/v7.5.0) |
+| [Chat SDK](https://chatsdk.co) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach | [source](https://github.com/vercel/chatbot/commit/a8989b522fa3672a2ae52f053105e40993b36ca1) |
+| [Matrix](https://matrix.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/matrix-org/matrix-spec/releases/tag/v1.20) |
+| [XMPP](https://xmpp.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/xsf/xeps/commit/38dd01cc3e455ebe6571c1521833d7a51df92405) |
+| [IRCv3](https://ircv3.net) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/ircv3/ircv3-specifications/commit/9ff58d1342af67aff88753388f568542820c4bfe) |
+| [MLS (RFC 9420)](https://datatracker.ietf.org/doc/rfc9420/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://datatracker.ietf.org/doc/rfc9420/) |
+| [MIMI](https://datatracker.ietf.org/wg/mimi/about/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://datatracker.ietf.org/doc/draft-ietf-mimi-protocol/) |
+| [Nostr](https://nostr.com) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/nostr-protocol/nips/commit/6de9d2415411fbaf8f6fa808eb0332d643392479) |
+| [ActivityPub](https://www.w3.org/TR/activitypub/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/w3c/activitypub/commit/e6a2a74dd14b73ee17a973423bde9447c8b8f09e) |
+| [AT Protocol](https://atproto.com) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/bluesky-social/atproto/releases/tag/%40atproto/dev-env%400.10.2) |
+| [XMTP](https://xmtp.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/xmtp/libxmtp/releases/tag/react-native-sdk-8.0.0) |
+| [Waku](https://waku.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/logos-messaging/logos-delivery-js/releases/tag/utils-v0.0.28) |
+| [SimpleX Messaging Protocol](https://simplex.chat) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/simplex-chat/simplexmq/releases/tag/v7.1.0) |
+| [JMAP](https://jmap.io) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/jmapio/jmap/commit/9bef30e3ccfca0edfbe99779832cea499fb2211b) |
+| [WebRTC](https://webrtc.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/w3c/webrtc-pc/commit/b129d62b2e1b24e7167d743e2a6eaaf0664a90e3) |
+| [MQTT](https://mqtt.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/mqttjs/MQTT.js/releases/tag/v5.18.0) |
+| [WebSocket (RFC 6455)](https://www.rfc-editor.org/rfc/rfc6455) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://www.rfc-editor.org/rfc/rfc6455) |
+| [WebTransport](https://www.w3.org/TR/webtransport/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/w3c/webtransport/commit/52f63bba7b9e01d793a36c84864c43f342ba4871) |
+| [Web Push](https://www.w3.org/TR/push-api/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://github.com/w3c/push-api/commit/040d5385a55f3cf4e1cebf4e9e548ce655c833e0) |
+| [UnifiedPush](https://unifiedpush.org) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://codeberg.org/UnifiedPush/android-connector/releases/tag/3.3.6) |
+| [RCS](https://www.gsma.com/solutions-and-impact/technologies/networks/rcs/) | keep | Build ourselves | Open protocols | building block; judged as part of a build approach | [source](https://www.gsma.com/newsroom/article/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/) |
+| [Firebase](https://firebase.google.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/firebase/firebase-js-sdk/releases/tag/firebase%4013.5.1) |
+| [Supabase](https://supabase.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/supabase/supabase/releases/tag/v1.26.08) |
+| [Convex](https://www.convex.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/convex/convex-backend/releases/tag/precompiled-2026-12-21-26984c6) |
+| [Appwrite](https://appwrite.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/appwrite/appwrite/releases/tag/2.8.1) |
+| [AWS Amplify](https://docs.amplify.aws) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/aws-amplify/amplify-js/releases/tag/aws-amplify%406.22.3) |
+| [AWS AppSync](https://aws.amazon.com/appsync/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://docs.aws.amazon.com/appsync/latest/devguide/doc-history.html) |
+| [Azure Web PubSub](https://azure.microsoft.com/en-us/products/web-pubsub) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/Azure/azure-webpubsub/releases/tag/release/emulator/v1.0.0-beta.1) |
+| [Azure SignalR Service](https://azure.microsoft.com/en-us/products/signalr-service) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/Azure/azure-signalr/releases/tag/v1.34.1) |
+| [Ably](https://ably.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/ably/ably-pubsub-js/releases/tag/3.4.1) |
+| [Pusher Channels](https://pusher.com/channels/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/pusher/pusher-js/releases/tag/v8.6.0) |
+| [PubNub](https://www.pubnub.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/pubnub/javascript/releases/tag/v15.0.0) |
+| [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/cloudflare/workerd/releases/tag/v1.20261217.1) |
+| [PartyKit / PartyServer](https://github.com/cloudflare/partykit) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/cloudflare/partykit/releases/tag/partyserver%400.5.10) |
+| [Nhost](https://nhost.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/nhost/nhost/releases/tag/%40nhost/nhost-js%404.11.0) |
+| [PocketBase](https://pocketbase.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://pocketbase.io/docs/) |
+| [TrailBase](https://trailbase.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/trailbaseio/trailbase/releases/tag/v0.38.0) |
+| [Parse Platform](https://parseplatform.org) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/parse-community/parse-server/releases/tag/9.13.0-alpha.2) |
+| [Back4App](https://www.back4app.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://blog.back4app.com/) |
+| [Backendless](https://backendless.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://registry.npmjs.org/backendless) |
+| [Xano](https://www.xano.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://registry.npmjs.org/@xano%2Fjs-sdk) |
+| [Directus](https://directus.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/directus/directus/releases/tag/v12.8.0) |
+| [Hasura](https://hasura.io) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/hasura/graphql-engine/releases/tag/v2.45.14) |
+| [InstantDB](https://www.instantdb.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://instantdb.com/essays/instant_team_joins_openai) |
+| [Zero](https://zero.rocicorp.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/rocicorp/mono/commit/a3ad03d029899d340a396c6c6b9772cf3bf61daf) |
+| [ElectricSQL](https://electric-sql.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://electric.ax/blog/2026/08/11/electric-joining-databricks) |
+| [PowerSync](https://www.powersync.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/powersync-ja/powersync-js/releases/tag/tauri-plugin-powersync%400.3.1) |
+| [Jazz](https://jazz.tools) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/garden-co/jazz/releases/tag/v2.0.0-beta.10) |
+| [LiveStore](https://livestore.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/livestorejs/livestore/releases/tag/v0.5.1) |
+| [RxDB](https://rxdb.info) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/pubkey/rxdb/releases/tag/17.7.2) |
+| [Momento](https://www.gomomento.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/momentohq/client-sdk-javascript/releases/tag/v1.119.0) |
+| [Couchbase Mobile](https://www.couchbase.com/products/mobile/) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://registry.npmjs.org/@couchbase%2Fcouchbase-lite-react-native) |
+| [Ditto](https://www.ditto.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/getditto/quickstart/commit/846d298a96ce95f79b8d7819520fa237ed6d593c) |
+| [SpacetimeDB](https://spacetimedb.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/clockworklabs/SpacetimeDB/releases/tag/v2.19.0) |
+| [Rivet](https://rivet.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/rivet-dev/rivet/releases/tag/v2.3.37) |
+| [Encore](https://encore.dev) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/encoredev/encore/releases/tag/v2.1.0-nightly.20261219) |
+| [Scaledrone](https://www.scaledrone.com) | keep | Build ourselves | Real-time and backend platforms | could not verify: site and signup are live with no closure notice, but the newest dated blog post is 2023 and the newest public code change is 2025-09-03. | [source](https://www.scaledrone.com/blog/) |
+| [PieSocket](https://www.piesocket.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/piesocket/piesocket-js/commit/b13de8f7a1b54a4762193bcdf013ef6fe1676117) |
+| [HiveMQ](https://www.hivemq.com) | keep | Build ourselves | Real-time and backend platforms | building block; judged as part of a build approach | [source](https://github.com/hivemq/hivemq-community-edition/releases/tag/2026.6) |
+| [Firebase Cloud Messaging](https://firebase.google.com/products/cloud-messaging) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/firebase/firebase-admin-node/releases/tag/v14.7.0) |
+| [Apple Push Notification service](https://developer.apple.com/documentation/usernotifications) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://developer.apple.com/news/releases/) |
+| [OneSignal](https://onesignal.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/OneSignal/react-native-onesignal/releases/tag/5.7.1) |
+| [Expo Push Notifications](https://docs.expo.dev/push-notifications/overview/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/expo/expo/releases/tag/patch-project%4059.0.3) |
+| [Knock](https://knock.app) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/knocklabs/javascript/releases/tag/%40knocklabs/typescript-config%400.0.3) |
+| [Novu](https://novu.co) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/novuhq/novu/releases/tag/%40novu/react%40v3.22.0) |
+| [Courier](https://www.courier.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/trycourier/courier-node/releases/tag/v10.6.3) |
+| [Pusher Beams](https://pusher.com/beams/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://api.github.com/repos/pusher/push-notifications-swift/commits?per_page=3) |
+| [MagicBell](https://www.magicbell.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/magicbell/magicbell-js/releases/tag/magicbell-js%402.0.1) |
+| [SuprSend](https://www.suprsend.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/suprsend/suprsend-node-sdk/releases/tag/v1.15.1) |
+| [Airship](https://www.airship.com) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/urbanairship/react-native-airship/releases/tag/27.1.0) |
+| [Azure Notification Hubs](https://learn.microsoft.com/en-us/azure/notification-hubs/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://registry.npmjs.org/@azure%2Fnotification-hubs) |
+| [Amazon SNS](https://aws.amazon.com/sns/) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://docs.aws.amazon.com/sns/latest/dg/sns-release-notes.html) |
+| [ntfy](https://ntfy.sh) | keep | Build ourselves | Supporting services: Push and notifications | building block; judged as part of a build approach | [source](https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4) |
+| [Clerk](https://clerk.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/clerk/javascript/releases/tag/%40clerk/testing%402.3.22) |
+| [Auth0](https://auth0.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/auth0/auth0.js/releases/tag/v10.3.0) |
+| [WorkOS](https://workos.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/workos/workos-node/releases/tag/v12.6.0) |
+| [Better Auth](https://www.better-auth.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/better-auth/better-auth/releases/tag/v1.7.31) |
+| [Supabase Auth](https://supabase.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/supabase/auth/commit/18b398b544fc7f898ddfb0a00d5a2854b05355cb) |
+| [Firebase Authentication](https://firebase.google.com/products/auth) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/firebase/firebase-js-sdk/releases/tag/firebase%4013.5.1) |
+| [Stytch](https://stytch.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/stytchauth/stytch-node/releases/tag/v14.3.1) |
+| [Keycloak](https://www.keycloak.org) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/keycloak/keycloak/releases/tag/26.8.4) |
+| [SuperTokens](https://supertokens.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/supertokens/supertokens-core/releases/tag/v12.6.0) |
+| [Ory](https://www.ory.sh) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/ory/kratos/releases/tag/v26.2.0) |
+| [ZITADEL](https://zitadel.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/zitadel/zitadel/releases/tag/v4.22.1) |
+| [authentik](https://goauthentik.io) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/goauthentik/authentik/releases/tag/version/2026.11.1) |
+| [Logto](https://logto.io) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/logto-io/logto/releases/tag/v1.47.0) |
+| [Amazon Cognito](https://aws.amazon.com/cognito/) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-document-history.html) |
+| [Descope](https://www.descope.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/descope/descope-js/commit/41d5f6c3cdec621d6409d9a47538d2036960ab21) |
+| [Kinde](https://kinde.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/kinde-oss/kinde-typescript-sdk/releases/tag/v2.17.0) |
+| [Stack Auth](https://stackauth.com) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/hexclave/hexclave/releases/tag/dashboard-v1.0.141) |
+| [FusionAuth](https://fusionauth.io) | keep | Build ourselves | Supporting services: Sign-in and identity | building block; judged as part of a build approach | [source](https://github.com/FusionAuth/fusionauth-typescript-client/commit/07ec1d3ed97b091da99f188828bc9c1b5257cf83) |
+| [LiveKit](https://livekit.io) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/livekit/livekit/releases/tag/v1.14.1) |
+| [Daily](https://www.daily.co) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/daily-co/daily-js/releases/tag/release-daily-js-0.96.0) |
+| [Agora](https://www.agora.io) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://registry.npmjs.org/agora-rtc-sdk-ng) |
+| [Twilio Video](https://www.twilio.com/en-us/video) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/twilio/twilio-video.js/releases/tag/2.37.0) |
+| [100ms](https://www.100ms.live) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/100mslive/web-sdks/releases/tag/19Nov2026-0.15.4) |
+| [Jitsi](https://jitsi.org) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/jitsi/jitsi-meet/releases/tag/stable/jitsi-meet_11653) |
+| [Cloudflare RealtimeKit](https://developers.cloudflare.com/realtime/realtimekit/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://registry.npmjs.org/@cloudflare%2Frealtimekit) |
+| [Stream Video](https://getstream.io/video/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/GetStream/stream-video-js/releases/tag/%40stream-io/video-react-sdk-1.48.1) |
+| [VideoSDK](https://www.videosdk.live) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/videosdk-live/videosdk-rtc-react-sdk-example/commit/7196ba586203707bdebcf33c795202ea1625036d) |
+| [Whereby Embedded](https://whereby.com/information/embedded) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/whereby/sdk/releases/tag/%40whereby.com/browser-sdk%403.45.1) |
+| [Vonage Video API](https://www.vonage.com/communications-apis/video/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/Vonage/vonage-node-sdk/releases/tag/v3.32.0) |
+| [Amazon Chime SDK](https://aws.amazon.com/chime/chime-sdk/) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/aws/amazon-chime-sdk-js/releases/tag/v3.33.0) |
+| [EnableX](https://www.enablex.io) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/EnableX/Enx_UIKit_iOS/commit/a326fd32bd2a583d43b1968e88fc96257db39c79) |
+| [mediasoup](https://mediasoup.org) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/versatica/mediasoup/releases/tag/3.34.1) |
+| [BigBlueButton](https://bigbluebutton.org) | keep | Build ourselves | Supporting services: Voice and video | building block; judged as part of a build approach | [source](https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.8) |
+| [Cloudinary](https://cloudinary.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/cloudinary/cloudinary_npm/releases/tag/2.12.0) |
+| [Mux](https://www.mux.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/muxinc/mux-ts/releases/tag/v16.8.0) |
+| [ImageKit](https://imagekit.io) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/imagekit-developer/imagekit-nodejs/releases/tag/v7.15.0) |
+| [UploadThing](https://uploadthing.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/pingdotgg/uploadthing/commit/2656a9a5cc69619e57de76d8b5d2aced40c1fa89) |
+| [Uploadcare](https://uploadcare.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/uploadcare/uploadcare-js-api-clients/releases/tag/v6.25.1) |
+| [Hive Moderation](https://thehive.ai) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://thehive.ai/blog/) |
+| [OpenAI Moderation API](https://platform.openai.com/docs/guides/moderation) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/openai/openai-node/releases/tag/v7.80.0) |
+| [Sightengine](https://www.sightengine.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://sightengine.com/docs/changelog) |
+| [Stream Moderation](https://getstream.io/moderation/) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://github.com/GetStream/stream-node/releases/tag/v0.9.11) |
+| [Checkstep](https://www.checkstep.com) | keep | Build ourselves | Supporting services: Media and moderation | building block; judged as part of a build approach | [source](https://www.checkstep.com/resources) |
+| [Algolia](https://www.algolia.com) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach | [source](https://github.com/algolia/algoliasearch-client-javascript/releases/tag/5.68.0) |
+| [Meilisearch](https://www.meilisearch.com) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach | [source](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2) |
+| [Typesense](https://typesense.org) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach | [source](https://github.com/typesense/typesense/releases/tag/v30.2) |
+| [Elasticsearch](https://www.elastic.co) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach | [source](https://github.com/elastic/elasticsearch/releases/tag/v9.5.8) |
+| [OpenSearch](https://opensearch.org) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach | [source](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9) |
+| [Orama](https://orama.com) | keep | Build ourselves | Supporting services: Search | building block; judged as part of a build approach | [source](https://github.com/oramasearch/orama/commit/b030e1bd1d330327bad1483f2d9c88a9ea0d493c) |
+| [React Native](https://reactnative.dev) | keep | Build ourselves | App frameworks | Expo is built on React Native. | [source](https://github.com/react/react-native/releases/tag/v0.89.1) |
+| [Expo](https://expo.dev) | keep | Build ourselves | App frameworks | Convergence's chosen framework. | [source](https://github.com/expo/expo/releases/tag/patch-project%4059.0.3) |
+| [Tauri](https://tauri.app) | keep | Build ourselves | App frameworks | Usable as Convergence's later desktop wrapper around the Expo web build. | [source](https://github.com/tauri-apps/tauri/releases/tag/tauri-v3.0.0-alpha.7) |
 | [Next.js](https://nextjs.org) | keep | Build ourselves | App frameworks | Expo documents using Next.js for the web build of an Expo app. | [source](https://docs.expo.dev/guides/using-nextjs/) |
-| [Electron](https://www.electronjs.org) | keep | Build ourselves | App frameworks | Usable as Convergence's later desktop wrapper around the Expo web build. | [source](https://www.electronjs.org) |
+| [Electron](https://www.electronjs.org) | keep | Build ourselves | App frameworks | Usable as Convergence's later desktop wrapper around the Expo web build. | [source](https://github.com/electron/electron/releases/tag/v45.8.2) |
 | [Tamagui](https://tamagui.dev) | keep | Build ourselves | App frameworks | UI library with a documented Expo setup guide. | [source](https://tamagui.dev/docs/guides/expo) |
 | [Solito](https://solito.dev) | keep | Build ourselves | App frameworks | Navigation library for sharing code between Expo and Next.js, with an Expo Router starter. | [source](https://solito.dev) |
 | Progressive Web App | keep | Build ourselves | App frameworks | Expo documents adding PWA support to an Expo web app. | [source](https://docs.expo.dev/guides/progressive-web-apps/) |
-| [FlutterFlow](https://flutterflow.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Dreamflow](https://dreamflow.app) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Bubble](https://bubble.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Adalo](https://www.adalo.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Glide](https://www.glideapps.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Draftbit](https://draftbit.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Bravo Studio](https://www.bravostudio.app) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Thunkable](https://thunkable.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Softr](https://www.softr.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [WeWeb](https://www.weweb.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [AppSheet](https://about.appsheet.com/home/) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Kodular](https://www.kodular.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Lovable](https://lovable.dev) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Bolt](https://bolt.new) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [v0](https://v0.app) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Replit](https://replit.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Rork](https://rork.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [a0.dev](https://a0.dev) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Base44](https://base44.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Emergent](https://emergent.sh) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Claude Code](https://claude.com/product/claude-code) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Cursor](https://cursor.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach |  |
-| [Supabase Slack clone example](https://github.com/supabase/supabase/tree/master/examples/slack-clone) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Supabase Realtime Chat component](https://supabase.com/ui/docs/nextjs/realtime-chat) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Convex templates](https://www.convex.dev/templates) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Convex demos](https://github.com/get-convex/convex-demos) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Stream Slack clone tutorial](https://getstream.io/blog/slack-clone-with-stream-chat-part-1/) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Zulip server](https://github.com/zulip/zulip) | keep | Build ourselves | Starter kits and reference apps to fork | Self-hosted; F3's server can fetch member API keys by JWT and manage private channel members; topics act as threads. could not verify: documented custom data on messages. | [source](https://zulip.com/api/jwt-fetch-api-key) |
-| [Zulip Flutter mobile app](https://github.com/zulip/zulip-flutter) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Mattermost server](https://github.com/mattermost/mattermost) | keep | Build ourselves | Starter kits and reference apps to fork | API covers member tokens, channels, posts with custom props and shown names; free edition is for small teams. could not verify: user limit on paid plans, member blocking. | [source](https://docs.mattermost.com/developers/integrate/webhooks/incoming) |
-| [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Rocket.Chat server](https://github.com/RocketChat/Rocket.Chat) | keep | Build ourselves | Starter kits and reference apps to fork | API creates member tokens, posts under a chosen name with custom fields and blocks users in DMs; free plans stop at 50 users or 100 connected, paid is custom. | [source](https://docs.rocket.chat/apidocs/post-message.md) |
-| [Rocket.Chat React Native](https://github.com/RocketChat/Rocket.Chat.ReactNative) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Element Web](https://github.com/element-hq/element-web) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
-| [Spacebar source](https://github.com/spacebarchat) | keep | Build ourselves | Starter kits and reference apps to fork | Self-hosted, Discord-style API; admin API can force a member to join. could not verify: custom data, server-issued sign-in, mobile push; FAQ lists threads as partial. | [source](https://docs.spacebar.chat/faq/) |
-| [Huly Platform source](https://github.com/hcengineering/platform) | keep | Build ourselves | Starter kits and reference apps to fork | Self-hosted; API client can create, edit and delete any record, chat included. could not verify: posting as a member, message alerts to F3, React Native use. | [source](https://github.com/hcengineering/huly.core/tree/main/packages/api-client) |
+| [FlutterFlow](https://flutterflow.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.flutterflow.io/updates) |
+| [Dreamflow](https://dreamflow.app) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.dreamflow.com/changelog) |
+| [Bubble](https://bubble.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://bubble.io/blog/) |
+| [Adalo](https://www.adalo.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://www.adalo.com/blog/) |
+| [Glide](https://www.glideapps.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://www.glideapps.com/changelog) |
+| [Draftbit](https://draftbit.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://draftbit.com/whats-new/) |
+| [Bravo Studio](https://www.bravostudio.app) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.bravostudio.app/) |
+| [Thunkable](https://thunkable.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://thunkable.com/blog) |
+| [Softr](https://www.softr.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.softr.io/whats-new) |
+| [WeWeb](https://www.weweb.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://www.weweb.io/changelog) |
+| [AppSheet](https://about.appsheet.com/home/) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://discuss.google.dev/t/appsheet-2026-product-strategy-update/363121) |
+| [Kodular](https://www.kodular.io) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.kodular.io/) |
+| [Lovable](https://lovable.dev) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.lovable.dev/changelog) |
+| [Bolt](https://bolt.new) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://support.bolt.new/release-notes) |
+| [v0](https://v0.app) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://v0.app/changelog) |
+| [Replit](https://replit.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.replit.com/updates) |
+| [Rork](https://rork.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://rork.com/) |
+| [a0.dev](https://a0.dev) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://docs.a0.dev/sitemap.xml) |
+| [Base44](https://base44.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://github.com/base44/javascript-sdk/releases/tag/v0.8.69) |
+| [Emergent](https://emergent.sh) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://emergent.sh/blog) |
+| [Claude Code](https://claude.com/product/claude-code) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) |
+| [Cursor](https://cursor.com) | keep | Build ourselves | Low-code and AI app builders | building block; judged as part of a build approach | [source](https://cursor.com/changelog) |
+| [Supabase Slack clone example](https://github.com/supabase/supabase/tree/master/examples/slack-clone) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/supabase/supabase/commit/4a57a9575524cb2d8e333841c98f1f2581b041c3) |
+| [Supabase Realtime Chat component](https://supabase.com/ui/docs/nextjs/realtime-chat) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/supabase/supabase/commit/1cd1ebfc7f2e77d316043b3a51e626b15959c70d) |
+| [Convex templates](https://www.convex.dev/templates) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/convex/templates/commit/fefbe88ebc93fc8446510dfbc47e98ac6e3e47b5) |
+| [Convex demos](https://github.com/get-convex/convex-demos) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/convex/convex-demos/commit/c6a715f0bf1944cee03efe2275ec7e5e30cb2ab6) |
+| [Stream Slack clone tutorial](https://getstream.io/blog/slack-clone-with-stream-chat-part-1/) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://getstream.io/blog/slack-clone-with-stream-chat-part-1/) |
+| [Zulip server](https://github.com/zulip/zulip) | keep | Build ourselves | Starter kits and reference apps to fork | F3's server gets each member's API key by JWT, so it can post, edit and read as members; topics act as threads; event queue for new messages; report and mute features. could not verify: a full block between two members (mute hides messages; direct messages can be restricted by group). | [source](https://zulip.com/api/jwt-fetch-api-key) |
+| [Zulip Flutter mobile app](https://github.com/zulip/zulip-flutter) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/zulip/zulip-flutter/releases/tag/v30.0.275) |
+| [Mattermost server](https://github.com/mattermost/mattermost) | keep | Build ourselves | Starter kits and reference apps to fork | API covers member tokens, channels and posts with a shown name and custom data; no enforced members-per-team limit; needs a paid plan (free edition is for under 250 users). could not verify: blocking one member from messaging another (no built-in feature found; a server plugin can reject posts). | [source](https://docs.mattermost.com/administration-guide/manage/product-limits) |
+| [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/mattermost/mattermost-mobile/releases/tag/v2.47.1) |
+| [Rocket.Chat server](https://github.com/RocketChat/Rocket.Chat) | keep | Build ourselves | Starter kits and reference apps to fork | Token API signs members in, posts carry a chosen name and custom fields, blocking in direct messages, moderation of reports, outgoing webhooks; needs the paid Commercial plan (free ones stop at 50 users or 100 connected). | [source](https://docs.rocket.chat/docs/our-plans.md) |
+| [Rocket.Chat React Native](https://github.com/RocketChat/Rocket.Chat.ReactNative) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/RocketChat/Rocket.Chat.ReactNative/releases/tag/4.79.0) |
+| [Element Web](https://github.com/element-hq/element-web) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach | [source](https://github.com/element-hq/element-web/releases/tag/v1.12.38) |
+| [Stoat source](https://github.com/stoatchat) | keep | Build ourselves | Starter kits and reference apps to fork | Self-hosted; with member tokens held by F3's server, members can join by invite; API has shown names, moderator deletion, reports and blocking; push for iOS, Android and web. Defaults of 200 channels per server and 100 per group are settings. could not verify: server-issued sign-in. | [source](https://github.com/stoatchat/stoatchat/blob/main/crates/delta/src/routes/invites/invite_join.rs) |
+| [Spacebar source](https://github.com/spacebarchat) | keep | Build ourselves | Starter kits and reference apps to fork | Self-hosted, Discord-style API; member blocking is in the code and F3's server can hold member tokens. could not verify: server-issued sign-in and mobile push; FAQ lists message threads as not complete, so replies would stand in. | [source](https://docs.spacebar.chat/faq/) |
+| [Huly Platform source](https://github.com/hcengineering/platform) | keep | Build ourselves | Starter kits and reference apps to fork | Self-hosted; API client can create, update and remove records over REST or WebSocket with a member's token; sign-in through OpenID Connect. could not verify: chat details in the API, member blocking, new-message alerts to F3, React Native use. | [source](https://github.com/hcengineering/huly.core/tree/main/packages/api-client) |
 
 ### All options in this round (838)
 
@@ -996,15 +1090,15 @@ None yet.
 | [Pronto](https://pronto.io) | cut |
 | [Chatstead](https://chatstead.com) | cut |
 | [Teamwork Chat](https://www.teamwork.com/chat/) | cut |
-| [ClickUp Chat](https://clickup.com/features/chat) | cut |
+| [ClickUp Chat](https://clickup.com/features/chat) | keep |
 | [Basecamp](https://basecamp.com) | cut |
 | [Hive](https://hive.com) | cut |
 | [Nifty](https://niftypm.com) | keep |
 | [ProofHub](https://www.proofhub.com) | cut |
-| [Bitrix24](https://www.bitrix24.com) | keep |
+| [Bitrix24](https://www.bitrix24.com) | cut |
 | [Missive](https://missiveapp.com) | cut |
 | [Spike](https://www.spikenow.com) | cut |
-| [RingCentral Team Messaging](https://www.ringcentral.com) | keep |
+| [RingCentral Team Messaging](https://www.ringcentral.com) | cut |
 | [Dialpad](https://www.dialpad.com) | cut |
 | [Nextiva](https://www.nextiva.com) | cut |
 | [8x8 Work](https://www.8x8.com) | cut |
@@ -1012,14 +1106,14 @@ None yet.
 | [Cisco Jabber](https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html) | keep |
 | [Roam](https://ro.am) | cut |
 | [Gather](https://www.gather.town) | cut |
-| [Kumospace](https://www.kumospace.com) | keep |
+| [Kumospace](https://www.kumospace.com) | cut |
 | [Tandem](https://tandem.chat) | cut |
 | [Carbon Voice](https://getcarbon.app) | keep |
 | [Trillian for Business](https://trillian.im) | cut |
 | [Output Messenger](https://www.outputmessenger.com) | cut |
 | [BigAnt Office Messenger](https://www.bigantsoft.com) | cut |
-| [Thirdlane Connect](https://www.thirdlane.com) | keep |
-| [Ando](https://ando.so) | cut |
+| [Thirdlane Connect](https://www.thirdlane.com) | cut |
+| [Ando](https://ando.so) | keep |
 | [SuperApp](https://superapp.chat) | cut |
 | [PromptQL](https://promptql.io) | cut |
 | [Threema Work](https://threema.com/work) | cut |
@@ -1031,8 +1125,8 @@ None yet.
 | [ginlo Business](https://www.ginlo.net) | cut |
 | [Stackfield](https://www.stackfield.com) | cut |
 | [ArmorText](https://armortext.com) | keep |
-| [BlackBerry Messenger Enterprise](https://www.blackberry.com) | keep |
-| [Olvid](https://olvid.io) | cut |
+| [BlackBerry Messenger Enterprise](https://www.blackberry.com) | cut |
+| [Olvid](https://olvid.io) | keep |
 | [Tixeo](https://www.tixeo.com) | cut |
 | [Citadel Team](https://www.citadel.team) | keep |
 | [Rainbow](https://www.openrainbow.com) | keep |
@@ -1043,21 +1137,21 @@ None yet.
 | [Staffbase](https://staffbase.com) | cut |
 | [Blink](https://www.joinblink.com) | cut |
 | [Beekeeper](https://www.beekeeper.io) | keep |
-| [LumApps](https://www.lumapps.com) | keep |
+| [LumApps](https://www.lumapps.com) | cut |
 | [Flip](https://www.getflip.com) | cut |
 | [Speakap](https://www.speakap.com) | cut |
 | [Workvivo](https://www.workvivo.com) | cut |
-| [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | cut |
+| [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | keep |
 | [Firstup](https://firstup.io) | cut |
 | [Poppulo](https://www.poppulo.com) | cut |
-| [MangoApps](https://www.mangoapps.com) | cut |
-| [HubEngage](https://www.hubengage.com) | keep |
+| [MangoApps](https://www.mangoapps.com) | keep |
+| [HubEngage](https://www.hubengage.com) | cut |
 | [Simpplr](https://www.simpplr.com) | cut |
-| [Jostle](https://jostle.me) | cut |
+| [Jostle](https://jostle.me) | keep |
 | [Unily](https://www.unily.com) | keep |
 | [Appspace](https://www.appspace.com) | keep |
 | [Haiilo](https://haiilo.com) | keep |
-| [Humand](https://humand.co) | keep |
+| [Humand](https://humand.co) | cut |
 | [Oneteam](https://www.oneteam.io) | cut |
 | [WorkJam](https://www.workjam.com) | keep |
 | [YOOBIC](https://yoobic.com) | cut |
@@ -1065,10 +1159,10 @@ None yet.
 | [iTacit](https://www.itacit.com) | keep |
 | [weavix](https://weavix.com) | cut |
 | [Zello](https://zello.com) | cut |
-| [Voxer](https://www.voxer.com) | keep |
+| [Voxer](https://www.voxer.com) | cut |
 | [Keephub](https://www.keephub.io) | keep |
-| [Lark](https://www.larksuite.com) | cut |
-| [Feishu](https://www.feishu.cn) | cut |
+| [Lark](https://www.larksuite.com) | keep |
+| [Feishu](https://www.feishu.cn) | keep |
 | [DingTalk](https://www.dingtalk.com) | cut |
 | [WeCom](https://work.weixin.qq.com) | keep |
 | [Chatwork](https://go.chatwork.com) | cut |
@@ -1079,29 +1173,29 @@ None yet.
 | [NAVER WORKS](https://naver.worksmobile.com) | cut |
 | [Kakao Work](https://www.kakaowork.com) | cut |
 | [JANDI](https://www.jandi.com) | cut |
-| [Swit](https://swit.io) | cut |
+| [Swit](https://swit.io) | keep |
 | [Dooray!](https://dooray.com) | cut |
 | [Wimi](https://www.wimi-teamwork.com) | keep |
 | [Talkspirit](https://www.talkspirit.com) | cut |
 | [Whaller](https://whaller.com) | keep |
-| [Jamespot](https://www.jamespot.com) | keep |
-| [Arattai](https://www.arattai.in) | keep |
+| [Jamespot](https://www.jamespot.com) | cut |
+| [Arattai](https://www.arattai.in) | cut |
 | [JioChat](https://www.jiochat.com) | cut |
-| [Pachca](https://pachca.com) | cut |
-| [Compass](https://getcompass.ru) | keep |
-| [VK Teams](https://biz.mail.ru/teams/) | keep |
-| [eXpress](https://express.ms) | keep |
+| [Pachca](https://pachca.com) | keep |
+| [Compass](https://getcompass.ru) | cut |
+| [VK Teams](https://biz.mail.ru/teams/) | cut |
+| [eXpress](https://express.ms) | cut |
 | [Mighty Networks](https://www.mightynetworks.com) | cut |
-| [Circle](https://circle.so) | cut |
+| [Circle](https://circle.so) | keep |
 | [Skool](https://www.skool.com) | cut |
 | [Heartbeat](https://www.heartbeat.chat) | cut |
 | [Bettermode](https://bettermode.com) | cut |
-| [Hivebrite](https://hivebrite.io) | keep |
-| [Higher Logic Vanilla](https://www.higherlogic.com/vanilla/) | keep |
+| [Hivebrite](https://hivebrite.io) | cut |
+| [Higher Logic Vanilla](https://www.higherlogic.com/vanilla/) | cut |
 | [Khoros Communities](https://khoros.ai) | keep |
 | [Gainsight Customer Communities](https://www.gainsight.com/customer-communities/) | cut |
 | [Verint Community](https://www.verint.com/channel-automation/engagement-channels/verint-community/) | cut |
-| [Salesforce Experience Cloud](https://www.salesforce.com/products/experience-cloud/) | keep |
+| [Salesforce Experience Cloud](https://www.salesforce.com/products/experience-cloud/) | cut |
 | [Zoho CommunitySpaces](https://www.zoho.com/communityspaces/) | cut |
 | [Jive](https://ignitetech.ai/software-library/jive/) | cut |
 | [Zapnito](https://zapnito.com) | cut |
@@ -1115,13 +1209,13 @@ None yet.
 | [Talkbase](https://talkbase.io) | cut |
 | [Ning](https://www.ning.com) | cut |
 | [Crowdstack](https://www.crowdstack.com) | cut |
-| [Forumbee](https://forumbee.com) | keep |
+| [Forumbee](https://forumbee.com) | cut |
 | [Website Toolbox](https://www.websitetoolbox.com) | cut |
 | [Invision Community](https://invisioncommunity.com) | keep |
 | [XenForo](https://xenforo.com) | cut |
 | [vBulletin](https://www.vbulletin.com) | keep |
-| [ProBoards](https://www.proboards.com) | keep |
-| [Tapatalk Groups](https://www.tapatalk.com) | keep |
+| [ProBoards](https://www.proboards.com) | cut |
+| [Tapatalk Groups](https://www.tapatalk.com) | cut |
 | [Groups.io](https://groups.io) | cut |
 | [Gaggle Mail](https://gaggle.email) | cut |
 | [Answerbase](https://answerbase.com) | cut |
@@ -1130,7 +1224,7 @@ None yet.
 | [Thinkific Communities](https://www.thinkific.com) | cut |
 | [Podia](https://www.podia.com) | cut |
 | [Uscreen](https://www.uscreen.tv) | cut |
-| [Whop](https://whop.com) | cut |
+| [Whop](https://whop.com) | keep |
 | [Teachable](https://www.teachable.com) | cut |
 | [LearnWorlds](https://www.learnworlds.com) | cut |
 | [Graphy](https://graphy.com) | cut |
@@ -1148,13 +1242,13 @@ None yet.
 | [Locals](https://locals.com) | cut |
 | [Memberful](https://memberful.com) | cut |
 | [Wix Groups](https://www.wix.com) | cut |
-| [Clubhouse](https://www.clubhouse.com) | keep |
+| [Clubhouse](https://www.clubhouse.com) | cut |
 | [Disciple](https://www.disciple.community) | cut |
 | [Mighty Pro](https://www.mightynetworks.com/mighty-pro) | cut |
-| [Circle Plus](https://circle.so/plus/branded-app) | cut |
-| [Honeycommb](https://www.honeycommb.com) | keep |
+| [Circle Plus](https://circle.so/plus/branded-app) | keep |
+| [Honeycommb](https://www.honeycommb.com) | cut |
 | [Passion.io](https://passion.io) | cut |
-| [BuddyBoss](https://buddyboss.com) | keep |
+| [BuddyBoss](https://buddyboss.com) | cut |
 | [GroupApp](https://www.group.app) | cut |
 | [social.plus](https://www.social.plus) | keep |
 | [BuildFire](https://buildfire.com) | cut |
@@ -1171,7 +1265,7 @@ None yet.
 | [Apollos](https://apollos.com) | cut |
 | [Higher Logic Thrive](https://www.higherlogic.com/thrive/) | cut |
 | [Momentive Community](https://momentivesoftware.com/products/community/) | cut |
-| [MemberClicks Community](https://memberclicks.com/add-ons/community/) | cut |
+| [MemberClicks Community](https://memberclicks.com/add-ons/community/) | keep |
 | [Wild Apricot](https://www.wildapricot.com) | cut |
 | [Tradewing](https://www.tradewing.com) | cut |
 | [Forj](https://www.forj.ai) | cut |
@@ -1186,7 +1280,7 @@ None yet.
 | [Fonteva](https://fonteva.com) | cut |
 | [Nimble AMS](https://www.nimbleams.com) | cut |
 | [Novi AMS](https://www.noviams.com) | cut |
-| [Rhythm](https://www.rhythmsoftware.com) | keep |
+| [Rhythm](https://www.rhythmsoftware.com) | cut |
 | [Wicket](https://wicket.io) | cut |
 | [StarChapter](https://starchapter.com) | keep |
 | [SilkStart](https://www.silkstart.com) | cut |
@@ -1235,7 +1329,7 @@ None yet.
 | [Stack Team App](https://www.teamapp.com) | cut |
 | [Pitchero](https://www.pitchero.com) | cut |
 | [BenchApp](https://www.benchapp.com) | cut |
-| [Klubraum](https://klubraum.com) | cut |
+| [Klubraum](https://klubraum.com) | keep |
 | [TeamPlus](https://player.plus) | keep |
 | [SportEasy](https://www.sporteasy.net) | cut |
 | [SportMember](https://www.sportmember.com) | cut |
@@ -1254,7 +1348,7 @@ None yet.
 | [OpenSports](https://opensports.net) | keep |
 | [Clubspot](https://theclubspot.com) | cut |
 | ClubSpace | cut |
-| TinyClub | keep |
+| TinyClub | cut |
 | Pinch | cut |
 | Clubster | cut |
 | Society | cut |
@@ -1268,7 +1362,7 @@ None yet.
 | MemberDay | cut |
 | [Subsplash](https://www.subsplash.com) | cut |
 | [Planning Center](https://www.planningcenter.com) | cut |
-| [Realm](https://www.acstechnologies.com) | keep |
+| [Realm](https://www.acstechnologies.com) | cut |
 | [MinistryPlatform](https://www.acstechnologies.com/ministryplatform/) | cut |
 | [Pushpay / ChurchStaq](https://pushpay.com) | cut |
 | [Tithely](https://get.tithe.ly) | cut |
@@ -1276,7 +1370,7 @@ None yet.
 | [Elvanto](https://www.elvanto.com) | cut |
 | [Flocknote](https://flocknote.com) | cut |
 | [Gloo](https://gloo.com) | cut |
-| [Faithlife](https://faithlife.com) | keep |
+| [Faithlife](https://faithlife.com) | cut |
 | [Text In Church](https://textinchurch.com) | cut |
 | [Ekklesia](https://ekklesia.app) | cut |
 | [Church Social](https://churchsocial.com) | cut |
@@ -1295,7 +1389,7 @@ None yet.
 | [ParentSquare](https://www.parentsquare.com) | cut |
 | [ClassDojo](https://www.classdojo.com) | cut |
 | [Bloomz](https://bloomz.com) | cut |
-| [Konstella](https://www.konstella.com) | keep |
+| [Konstella](https://www.konstella.com) | cut |
 | [BAND](https://www.band.us) | cut |
 | [GroupMe](https://groupme.com) | cut |
 | [WhatsApp Communities](https://www.whatsapp.com/communities) | cut |
@@ -1315,7 +1409,7 @@ None yet.
 | [LinkedIn Groups](https://www.linkedin.com/groups) | cut |
 | [X Communities](https://x.com) | cut |
 | [MeWe](https://mewe.com) | cut |
-| [BFF](https://bumble.com/bff) | keep |
+| [BFF](https://bumble.com/bff) | cut |
 | [Mattermost](https://mattermost.com) | keep |
 | [Mostlymatter](https://framagit.org/framasoft/framateam/mostlymatter) | keep |
 | [Rocket.Chat](https://www.rocket.chat) | keep |
@@ -1327,7 +1421,7 @@ None yet.
 | [Raven](https://github.com/frappe/raven) | keep |
 | [Huly](https://huly.io) | keep |
 | [Intabia Fusion](https://github.com/intabia-fusion/platform) | keep |
-| [Tailchat](https://tailchat.msgbyte.com) | keep |
+| [Tailchat](https://tailchat.msgbyte.com) | cut |
 | [Colanode](https://colanode.com) | cut |
 | [Macro](https://macro.com) | keep |
 | [Buzz](https://buzz.xyz) | keep |
@@ -1339,7 +1433,7 @@ None yet.
 | [SAMA](https://samacloud.io) | keep |
 | [Databag](https://github.com/balzack/databag) | keep |
 | [Tinode](https://tinode.co) | keep |
-| [Wire](https://wire.com) | keep |
+| [Wire](https://wire.com) | cut |
 | [eXo Platform](https://www.exoplatform.com) | cut |
 | [Meeds](https://meeds.io) | cut |
 | [ONLYOFFICE Workspace](https://github.com/ONLYOFFICE/CommunityServer) | cut |
@@ -1347,9 +1441,9 @@ None yet.
 | [grommunio Chat](https://github.com/grommunio/grommunio-chat) | keep |
 | [Tchap](https://github.com/tchapgouv/tchap-web-v4) | cut |
 | [OpenIM](https://github.com/openimsdk/open-im-server) | keep |
-| [TangSengDaoDao](https://github.com/TangSengDaoDao/TangSengDaoDaoServer) | keep |
+| [TangSengDaoDao](https://github.com/TangSengDaoDao/TangSengDaoDaoServer) | cut |
 | [WuKongIM](https://github.com/WuKongIM/WuKongIM) | keep |
-| [Wildfire Chat](https://github.com/wildfirechat/im-server) | keep |
+| [Wildfire Chat](https://github.com/wildfirechat/im-server) | cut |
 | [LumenIM](https://github.com/gzydong/LumenIM) | cut |
 | [Teamgram](https://github.com/teamgram/teamgram-server) | keep |
 | [Keybase client](https://github.com/keybase/client) | cut |
@@ -1357,7 +1451,7 @@ None yet.
 | [Pager](https://github.com/HeroTools/pager-frontend) | cut |
 | [Linen](https://github.com/Linen-dev/linen.dev) | cut |
 | [Twake Workplace](https://github.com/linagora/twake-workplace) | cut |
-| [Kandan](https://github.com/DamageLabs/kandan) | cut |
+| [Kandan](https://github.com/DamageLabs/kandan) | keep |
 | [Campsite](https://github.com/campsite/campsite) | cut |
 | [Gitter webapp](https://gitlab.com/gitterHQ/webapp) | cut |
 | [Let's Chat](https://github.com/sdelements/lets-chat) | cut |
@@ -1367,7 +1461,7 @@ None yet.
 | [Fluxer](https://fluxer.com) | keep |
 | [Spacebar](https://spacebar.chat) | keep |
 | [Fermi](https://github.com/MathMan05/Fermi) | cut |
-| [Polyphony / polyproto](https://codeberg.org/polyphony) | keep |
+| [Polyphony / polyproto](https://codeberg.org/polyphony) | cut |
 | [Valour](https://valour.gg) | cut |
 | [Nerimity](https://nerimity.com) | keep |
 | [Sharkord](https://github.com/Sharkord/sharkord) | keep |
@@ -1378,7 +1472,7 @@ None yet.
 | [Backspace](https://github.com/TheZwiss/backspace) | keep |
 | [Gryt](https://github.com/Gryt-chat/gryt) | keep |
 | [Atrium](https://github.com/atriumchat/atrium) | cut |
-| [Nodyx](https://github.com/Pokled/nodyx) | keep |
+| [Nodyx](https://github.com/Pokled/nodyx) | cut |
 | [Outpost Chat](https://github.com/blindrun/outpost-chat) | keep |
 | [Roomy](https://roomy.space) | keep |
 | [Concord](https://github.com/concord-protocol/concord) | cut |
@@ -1463,14 +1557,14 @@ None yet.
 | [NodeBB](https://nodebb.org) | keep |
 | [Misago](https://misago-project.org) | cut |
 | [Talkyard](https://www.talkyard.io) | cut |
-| [phpBB](https://www.phpbb.com) | keep |
+| [phpBB](https://www.phpbb.com) | cut |
 | [MyBB](https://mybb.com) | cut |
-| [Simple Machines Forum](https://www.simplemachines.org) | keep |
+| [Simple Machines Forum](https://www.simplemachines.org) | cut |
 | [bbPress](https://bbpress.org) | cut |
 | [BuddyPress](https://buddypress.org) | cut |
 | [PeepSo](https://peepso.com) | cut |
 | [Apache Answer](https://answer.apache.org) | cut |
-| [Codidact](https://codidact.com) | keep |
+| [Codidact](https://codidact.com) | cut |
 | [Scoold](https://scoold.com) | cut |
 | [Forem](https://forem.com) | cut |
 | [HumHub](https://www.humhub.org) | keep |
@@ -1505,8 +1599,8 @@ None yet.
 | Vanilla Forums (open source edition) | cut |
 | [Signal](https://signal.org) | cut |
 | [Molly](https://github.com/mollyim/mollyim-android) | cut |
-| [Session](https://getsession.org) | cut |
-| [SimpleX Chat](https://simplex.chat) | cut |
+| [Session](https://getsession.org) | keep |
+| [SimpleX Chat](https://simplex.chat) | keep |
 | [Briar](https://briarproject.org) | cut |
 | [Delta Chat](https://delta.chat) | cut |
 | [Threema clients](https://github.com/threema-ch/threema-android) | cut |
@@ -1687,7 +1781,7 @@ None yet.
 | [Azure Notification Hubs](https://learn.microsoft.com/en-us/azure/notification-hubs/) | keep |
 | [Amazon SNS](https://aws.amazon.com/sns/) | keep |
 | [ntfy](https://ntfy.sh) | keep |
-| [Engagespot](https://engagespot.co) | keep |
+| [Engagespot](https://engagespot.co) | cut |
 | [Clerk](https://clerk.com) | keep |
 | [Auth0](https://auth0.com) | keep |
 | [WorkOS](https://workos.com) | keep |
@@ -1806,7 +1900,7 @@ None yet.
 | [Rocket.Chat server](https://github.com/RocketChat/Rocket.Chat) | keep |
 | [Rocket.Chat React Native](https://github.com/RocketChat/Rocket.Chat.ReactNative) | keep |
 | [Element Web](https://github.com/element-hq/element-web) | keep |
-| [Stoat source](https://github.com/stoatchat) | cut |
+| [Stoat source](https://github.com/stoatchat) | keep |
 | [Spacebar source](https://github.com/spacebarchat) | keep |
 | [Huly Platform source](https://github.com/hcengineering/platform) | keep |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | cut |

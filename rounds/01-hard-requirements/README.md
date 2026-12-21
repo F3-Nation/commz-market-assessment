@@ -91,9 +91,102 @@ wrong, the affected category is redone.
 
 ## Results summary
 
-Provisional: the first pass is done and the second-pass check is under way. Do not rely on these
-results yet.
+**492 of the 838 options are cut and 346 go forward.** These results await the user's approval.
+
+| Group | Entered | Cut | Kept | Of those kept, main question still open |
+|---|---|---|---|---|
+| Commercial products | 344 | 291 | 53 | 32 |
+| Open source products | 222 | 160 | 62 | 12 |
+| Chat engines in the build track | 49 | 12 | 37 | 5 |
+| App frameworks | 28 | 20 | 8 | 0 |
+| Other building blocks | 195 | 9 | 186 | 1 |
+
+So 152 products and chat engines remain in the running, some of them the same product listed twice.
+The other 194 are parts that only matter if F3 builds its own chat.
+
+### Why options were cut
+
+| Reason | Options |
+|---|---|
+| F3 could not build its own screens on it (C7) | 320 |
+| Shut down, closing or not updated in 12 months (C1) | 43 |
+| F3's server could not control channels or who is in them (C9) | 40 |
+| F3's server could not post, edit or delete messages as needed (C10) | 31 |
+| Missing a core chat feature (C3) | 22 |
+| App framework that does not fit Expo (C16) | 20 |
+| Members would need their own account with the vendor (C8) | 11 |
+| No English documentation (C5) | 3 |
+| All of F3 could not fit in one team (C15) | 1 |
+| F3 could not remove a member's message (C12) | 1 |
+
+An option is counted once, under the first reason found. It may fail others too.
+
+### Worth knowing
+
+- **Slack is cut.** Its API terms do not allow building a replacement for it.
+- **Microsoft Teams is cut.** One team holds at most 1,000 channels; F3 has more than 5,000 AOs.
+- **Band is cut.** Its API covers posts and albums, not chat.
+- **Kept does not mean good.** This round only asks whether an option could work. Several kept
+  options are young, small or awkward fits. Round 2 compares them.
+- **Huly** passes on dates, but its own page says the project is frozen. Intabia Fusion is a fork
+  that is still maintained.
+
+### Data ownership flags for the user (C14)
+
+Nothing was cut for these.
+
+| Option | Concern |
+|---|---|
+| Stream Chat | If its AI moderation is used, its terms let it use customer data to improve its models. |
+| CometChat | Listed plans keep messages for 6 months, and the terms allow deletion after that. |
+| Liveblocks | Its terms allow it to use content to promote its service, with no end date. |
+
+This check is incomplete. Terms were not read for every kept commercial product, so no flag does
+not mean a pass. Where a gap is known, the option's reason says so.
+
+### How the shared rules were read
+
+Reviewers first read some rules differently, so one reading was set for everyone. **These readings
+need the user's agreement with the round:**
+
+1. **Custom data (C10):** an engine passes if the message text can carry a link or id.
+2. **F3's accounts (C8):** an engine passes if F3's server can create the accounts and members sign
+   in through F3's own login.
+3. **Controlling membership (C9):** it counts if F3's server holds a member's access and joins or
+   leaves channels for them. Changing the product's source code does not count.
+4. **Blocking (C12):** an engine without its own blocking passes if F3's server can control who may
+   message whom.
+5. **Terms of use (C7):** terms that bar replacing the vendor's own app are a cut. General wording
+   about "competing products" is not, but is noted.
+6. **Unpublished APIs (C7):** a product with chat that advertises an open API without saying what it
+   covers is kept as "could not verify".
+
+### How reliable this is
+
+- A second pass re-checked every option kept in the first pass. 39 of them were then cut, and 19
+  first-pass cuts were brought back, mostly because of the shared readings above.
+- A separate reviewer assessed 48 randomly chosen cuts without seeing the first decision and agreed
+  on 46 (96%). That is inside the 1-in-20 limit, but not by much. Both differences were restored
+  as "could not verify".
+- Most cuts under C7 rest on finding no messaging API, which is weaker than a vendor saying there
+  is none. A few products had no public help center to check.
+- Some sites block automated reading. Where an archived copy was used, the reason says so.
+- phpBB and Simple Machines Forum were cut from their source code, because their sites could not be
+  read.
+
+The full per-option decisions are in `results.csv`.
 
 ## Notes for the next round
 
-None yet.
+- **Channel size is not covered by any requirement.** Several engines cap how many people one channel
+  can hold: Liveblocks 100 connected at once, ConnectyCube 100 to 250, Twilio 1,000, Agora 1,000 to
+  5,000, ZEGOCLOUD 200 to 2,000, Nexconn 3,000 and Tencent 2,000 to 6,000. Large regions and nationwide
+  channels could exceed these. Ask the user whether to add a requirement.
+- **Time limits:** Agora can recall a message for 7 days and ZEGOCLOUD for 24 hours, which weakens
+  moderation. Ably keeps history for at most 365 days.
+- **Separate test environments (C13)** were confirmed for only a few hosted vendors.
+- **Same product, two ids:** compare each product once, for example `mattermost` and
+  `mattermost-server`.
+- **Hosted services closing while the open source version continues:** InstantDB, ElectricSQL and
+  PartyKit, all kept as building blocks.
+- **50 options are kept only as "could not verify".** Most need a vendor conversation or a login.

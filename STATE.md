@@ -7,8 +7,9 @@ Last updated: 2026-12-21
 - **Round 0 (research) is complete.** 871 options were catalogued: 344 commercial, 222 open
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
   838 remain in consideration.
-- **Round 1 (hard requirements) is in progress** on branch `round-01-hard-requirements`, draft
-  pull request 4. The user agreed its criteria and method on 2026-12-21.
+- **Round 1 (hard requirements) is finished and awaits the user's approval** on branch
+  `round-01-hard-requirements`, draft pull request 4. 492 options cut, 346 kept. Nothing has been
+  applied to `data/options.csv` yet.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
@@ -21,9 +22,9 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Every option in `rounds/01-hard-requirements/results.csv` has a **provisional** decision from the
-first pass. Finish the second-pass check described in that round's `README.md`, correct the
-results, write the results summary, and ask the user to approve the round.
+Get the user's approval of round 1, including the six rule readings in its `README.md`, and an answer
+on whether to add a channel size requirement. Once approved, set `Status: approved` with name and
+date, run `python3 scripts/assess.py apply 01`, then `build`, and mark pull request 4 ready to merge.
 
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.
@@ -40,6 +41,7 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
+- Add a requirement for channel size? See "Notes for the next round" in round 1's `README.md`.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -75,3 +77,4 @@ None.
 - 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
 - 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
 - 2026-12-21: The user agreed C16. Created round 1 with its cutoff criteria and method; nothing assessed yet.
+- 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
