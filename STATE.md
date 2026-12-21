@@ -11,21 +11,18 @@ Last updated: 2026-12-21
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- `criteria.md` holds a first-pass draft of Facts and hard requirements (C1 to C15, C2
-  and C6 withdrawn), taken from the Convergence planning documents and the current Slackbot. Only C10
-  (F3's server can post under a member's name, with custom data) is agreed, as a knockout.
+- **The hard requirements are agreed (2026-12-21):** C1 to C15 in `criteria.md`, with C2 and C6
+  withdrawn. C14 (data ownership) is flagged for the user, never cut on.
+- The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
+  reviews each option's cost (W2) and effort to run (W3) instead.
+- `parity.md` (draft) lists 58 features with draft priorities and target releases, for weighted
+  criterion W1. The user is reviewing the priorities. Round 1 does not need them.
 
 ## Next step
 
-Review the first-pass draft in `criteria.md` with the user and agree or change each
-open hard requirement. The Facts are filled in. Budget and volunteer time will not get a fixed
-figure: the user reviews each option's cost (W2) and effort to run (W3) instead. Data ownership
-(C14) is flagged for the user, not cut. Do not start round 1 until the hard requirements
-are agreed.
-
-`parity.md` (new, draft) lists 58 features with draft priorities and target releases, for weighted
-criterion W1 in later rounds. Its priorities also need the user's agreement, ideally with input
-from regional leaders.
+Get the user's answer on how round 1 treats the `build` track (first open question below). Then
+start round 1 on a new branch from `main`, once the pull request that agreed the requirements is
+merged: `python3 scripts/assess.py new-round hard-requirements`.
 
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.
@@ -34,17 +31,21 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 1. **Round 1, hard requirements.** Cut anything that fails a must-have or is abandoned. Expect
    this to remove most of the list.
-2. **Round 2, fit.** Score the survivors against the weighted criteria; cut the weak ones.
+2. **Round 2, fit.** Score the survivors on parity (W1) and record cost (W2) and effort to run
+   (W3) for the user to review; cut the weak ones.
 3. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
    at F3's scale, and pick the short list for leadership.
 4. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
 
 ## Open questions for the user
 
-- How should the `build` track be handled? Its 272 entries are building blocks, not finished
-  options. The default in `CLAUDE.md` is to carry them through round 1 untouched and compare two
-  or three complete build approaches against the surviving products later. With the engine-only
-  scope, a build approach is path (A) in `criteria.md`. Confirm or change.
+- How should round 1 treat the `build` track? The default in `CLAUDE.md` keeps all 272 rows
+  untouched, but it was written before the engine-only scope. Some rows are now real candidates
+  for the engine, above all the 33 in "Commercial chat SDKs and APIs" (path C) and the complete
+  chat backends among the 43 in "Open source backends, SDKs and UI kits" (path B). Proposed:
+  assess those one by one in round 1 like any other option, and keep the remaining building
+  blocks for path (A). Also decide what to do with the 28 app frameworks, since Convergence has
+  already chosen Expo.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -77,3 +78,4 @@ None.
 - 2026-12-21: Removed the deadline question from Facts at the user's direction; timing will come from a later "1.0 release plan" for leadership.
 - 2026-12-21: Withdrew C6 (budget ceiling); added W2 (cost), W3 (effort to run) and C14 (data ownership, flag only), with cost and effort tables in `assessments/README.md`.
 - 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.
+- 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
