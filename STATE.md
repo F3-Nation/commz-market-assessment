@@ -7,11 +7,12 @@ Last updated: 2026-12-21
 - **Round 0 (research) is complete.** 871 options were catalogued: 344 commercial, 222 open
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
   838 remain in consideration.
-- No trimming round has started.
+- **Round 1 (hard requirements) is set up but no option has been assessed.** Branch
+  `round-01-hard-requirements`. Its `README.md` awaits the user's agreement.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- **The hard requirements are agreed (2026-12-21):** C1 to C15 in `criteria.md`, with C2 and C6
+- **The hard requirements are agreed (2026-12-21):** C1 to C16 in `criteria.md`, with C2 and C6
   withdrawn. C14 (data ownership) is flagged for the user, never cut on.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
@@ -20,10 +21,9 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Once the pull request that agreed the requirements is merged, start round 1 on a new branch from
-`main`: `python3 scripts/assess.py new-round hard-requirements`. Write its `README.md` first
-(cutoff criteria, method, and which `build` rows count as chat engines) and get the user's
-agreement, including a yes or no on C16, before assessing anything.
+Get the user's agreement on `rounds/01-hard-requirements/README.md`: the "cut when" column, the
+proposed rule for products with no sign of a developer API, and the list of chat engines in the
+`build` track. Then fill in `results.csv`, one category at a time, on the same branch.
 
 Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
 those products work only through their own apps.
@@ -40,8 +40,6 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
-- Agree C16, which would cut the app frameworks that do not work with Expo? The 28 app frameworks
-  are kept until it is agreed.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -76,3 +74,4 @@ None.
 - 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.
 - 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
 - 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
+- 2026-12-21: The user agreed C16. Created round 1 with its cutoff criteria and method; nothing assessed yet.

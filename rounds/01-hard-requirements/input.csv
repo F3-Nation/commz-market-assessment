@@ -1,0 +1,839 @@
+id,name,track,category,url
+slack,Slack,commercial,Team chat (Slack-style),https://slack.com
+microsoft-teams,Microsoft Teams,commercial,Team chat (Slack-style),https://www.microsoft.com/microsoft-teams
+google-chat,Google Chat,commercial,Team chat (Slack-style),https://workspace.google.com/products/chat/
+zoom-team-chat,Zoom Team Chat,commercial,Team chat (Slack-style),https://www.zoom.com/en/products/team-chat/
+webex,Webex,commercial,Team chat (Slack-style),https://www.webex.com
+discord,Discord,commercial,Team chat (Slack-style),https://discord.com
+root,Root,commercial,Team chat (Slack-style),https://rootapp.com
+pumble,Pumble,commercial,Team chat (Slack-style),https://pumble.com
+chanty,Chanty,commercial,Team chat (Slack-style),https://www.chanty.com
+flock,Flock,commercial,Team chat (Slack-style),https://www.flock.com
+ryver,Ryver,commercial,Team chat (Slack-style),https://ryver.com
+twist,Twist,commercial,Team chat (Slack-style),https://twist.com
+zoho-cliq,Zoho Cliq,commercial,Team chat (Slack-style),https://www.zoho.com/cliq/
+zoho-connect,Zoho Connect,commercial,Team chat (Slack-style),https://www.zoho.com/connect/
+troop-messenger,Troop Messenger,commercial,Team chat (Slack-style),https://www.troopmessenger.com
+brosix,Brosix,commercial,Team chat (Slack-style),https://www.brosix.com
+fleep,Fleep,commercial,Team chat (Slack-style),https://fleep.io
+convo,Convo,commercial,Team chat (Slack-style),https://www.convo.com
+rock,Rock,commercial,Team chat (Slack-style),https://rock.so
+clariti,Clariti,commercial,Team chat (Slack-style),https://clariti.app
+glue,Glue,commercial,Team chat (Slack-style),https://glue.ai
+pronto,Pronto,commercial,Team chat (Slack-style),https://pronto.io
+chatstead,Chatstead,commercial,Team chat (Slack-style),https://chatstead.com
+teamwork-chat,Teamwork Chat,commercial,Team chat (Slack-style),https://www.teamwork.com/chat/
+clickup-chat,ClickUp Chat,commercial,Team chat (Slack-style),https://clickup.com/features/chat
+basecamp,Basecamp,commercial,Team chat (Slack-style),https://basecamp.com
+hive,Hive,commercial,Team chat (Slack-style),https://hive.com
+nifty,Nifty,commercial,Team chat (Slack-style),https://niftypm.com
+proofhub,ProofHub,commercial,Team chat (Slack-style),https://www.proofhub.com
+bitrix24,Bitrix24,commercial,Team chat (Slack-style),https://www.bitrix24.com
+missive,Missive,commercial,Team chat (Slack-style),https://missiveapp.com
+spike,Spike,commercial,Team chat (Slack-style),https://www.spikenow.com
+ringcentral-team-messaging,RingCentral Team Messaging,commercial,Team chat (Slack-style),https://www.ringcentral.com
+dialpad,Dialpad,commercial,Team chat (Slack-style),https://www.dialpad.com
+nextiva,Nextiva,commercial,Team chat (Slack-style),https://www.nextiva.com
+8x8-work,8x8 Work,commercial,Team chat (Slack-style),https://www.8x8.com
+goto-connect,GoTo Connect,commercial,Team chat (Slack-style),https://www.goto.com/connect
+cisco-jabber,Cisco Jabber,commercial,Team chat (Slack-style),https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html
+roam,Roam,commercial,Team chat (Slack-style),https://ro.am
+gather,Gather,commercial,Team chat (Slack-style),https://www.gather.town
+kumospace,Kumospace,commercial,Team chat (Slack-style),https://www.kumospace.com
+tandem,Tandem,commercial,Team chat (Slack-style),https://tandem.chat
+carbon-voice,Carbon Voice,commercial,Team chat (Slack-style),https://getcarbon.app
+trillian-for-business,Trillian for Business,commercial,Team chat (Slack-style),https://trillian.im
+output-messenger,Output Messenger,commercial,Team chat (Slack-style),https://www.outputmessenger.com
+bigant-office-messenger,BigAnt Office Messenger,commercial,Team chat (Slack-style),https://www.bigantsoft.com
+thirdlane-connect,Thirdlane Connect,commercial,Team chat (Slack-style),https://www.thirdlane.com
+ando,Ando,commercial,Team chat (Slack-style),https://ando.so
+superapp,SuperApp,commercial,Team chat (Slack-style),https://superapp.chat
+promptql,PromptQL,commercial,Team chat (Slack-style),https://promptql.io
+threema-work,Threema Work,commercial,Secure and enterprise messengers,https://threema.com/work
+aws-wickr,AWS Wickr,commercial,Secure and enterprise messengers,https://aws.amazon.com/wickr/
+symphony,Symphony,commercial,Secure and enterprise messengers,https://symphony.com
+netsfere,NetSfere,commercial,Secure and enterprise messengers,https://www.netsfere.com
+teamwire,Teamwire,commercial,Secure and enterprise messengers,https://www.teamwire.eu
+stashcat,stashcat,commercial,Secure and enterprise messengers,https://stashcat.com
+ginlo-business,ginlo Business,commercial,Secure and enterprise messengers,https://www.ginlo.net
+stackfield,Stackfield,commercial,Secure and enterprise messengers,https://www.stackfield.com
+armortext,ArmorText,commercial,Secure and enterprise messengers,https://armortext.com
+blackberry-messenger-enterprise,BlackBerry Messenger Enterprise,commercial,Secure and enterprise messengers,https://www.blackberry.com
+olvid,Olvid,commercial,Secure and enterprise messengers,https://olvid.io
+tixeo,Tixeo,commercial,Secure and enterprise messengers,https://www.tixeo.com
+citadel-team,Citadel Team,commercial,Secure and enterprise messengers,https://www.citadel.team
+rainbow,Rainbow,commercial,Secure and enterprise messengers,https://www.openrainbow.com
+infomaniak-kchat,Infomaniak kChat,commercial,Secure and enterprise messengers,https://www.infomaniak.com/en/ksuite/kchat
+diode-collab,Diode Collab,commercial,Secure and enterprise messengers,https://diode.io
+grape,Grape,commercial,Secure and enterprise messengers,https://www.grape.io
+connecteam,Connecteam,commercial,Frontline and employee communication apps,https://connecteam.com
+staffbase,Staffbase,commercial,Frontline and employee communication apps,https://staffbase.com
+blink,Blink,commercial,Frontline and employee communication apps,https://www.joinblink.com
+beekeeper,Beekeeper,commercial,Frontline and employee communication apps,https://www.beekeeper.io
+lumapps,LumApps,commercial,Frontline and employee communication apps,https://www.lumapps.com
+flip,Flip,commercial,Frontline and employee communication apps,https://www.getflip.com
+speakap,Speakap,commercial,Frontline and employee communication apps,https://www.speakap.com
+workvivo,Workvivo,commercial,Frontline and employee communication apps,https://www.workvivo.com
+microsoft-viva-engage,Microsoft Viva Engage,commercial,Frontline and employee communication apps,https://www.microsoft.com/microsoft-viva/engage
+firstup,Firstup,commercial,Frontline and employee communication apps,https://firstup.io
+poppulo,Poppulo,commercial,Frontline and employee communication apps,https://www.poppulo.com
+mangoapps,MangoApps,commercial,Frontline and employee communication apps,https://www.mangoapps.com
+hubengage,HubEngage,commercial,Frontline and employee communication apps,https://www.hubengage.com
+simpplr,Simpplr,commercial,Frontline and employee communication apps,https://www.simpplr.com
+jostle,Jostle,commercial,Frontline and employee communication apps,https://jostle.me
+unily,Unily,commercial,Frontline and employee communication apps,https://www.unily.com
+appspace,Appspace,commercial,Frontline and employee communication apps,https://www.appspace.com
+haiilo,Haiilo,commercial,Frontline and employee communication apps,https://haiilo.com
+humand,Humand,commercial,Frontline and employee communication apps,https://humand.co
+oneteam,Oneteam,commercial,Frontline and employee communication apps,https://www.oneteam.io
+workjam,WorkJam,commercial,Frontline and employee communication apps,https://www.workjam.com
+yoobic,YOOBIC,commercial,Frontline and employee communication apps,https://yoobic.com
+theemployeeapp,theEMPLOYEEapp,commercial,Frontline and employee communication apps,https://theemployeeapp.com
+itacit,iTacit,commercial,Frontline and employee communication apps,https://www.itacit.com
+weavix,weavix,commercial,Frontline and employee communication apps,https://weavix.com
+zello,Zello,commercial,Frontline and employee communication apps,https://zello.com
+voxer,Voxer,commercial,Frontline and employee communication apps,https://www.voxer.com
+keephub,Keephub,commercial,Frontline and employee communication apps,https://www.keephub.io
+lark,Lark,commercial,Regional team chat,https://www.larksuite.com
+feishu,Feishu,commercial,Regional team chat,https://www.feishu.cn
+dingtalk,DingTalk,commercial,Regional team chat,https://www.dingtalk.com
+wecom,WeCom,commercial,Regional team chat,https://work.weixin.qq.com
+chatwork,Chatwork,commercial,Regional team chat,https://go.chatwork.com
+line-works,LINE WORKS,commercial,Regional team chat,https://line-works.com
+wowtalk,WowTalk,commercial,Regional team chat,https://www.wowtalk.jp
+direct,direct,commercial,Regional team chat,https://direct4b.com
+talknote,Talknote,commercial,Regional team chat,https://talknote.com
+naver-works,NAVER WORKS,commercial,Regional team chat,https://naver.worksmobile.com
+kakao-work,Kakao Work,commercial,Regional team chat,https://www.kakaowork.com
+jandi,JANDI,commercial,Regional team chat,https://www.jandi.com
+swit,Swit,commercial,Regional team chat,https://swit.io
+dooray,Dooray!,commercial,Regional team chat,https://dooray.com
+wimi,Wimi,commercial,Regional team chat,https://www.wimi-teamwork.com
+talkspirit,Talkspirit,commercial,Regional team chat,https://www.talkspirit.com
+whaller,Whaller,commercial,Regional team chat,https://whaller.com
+jamespot,Jamespot,commercial,Regional team chat,https://www.jamespot.com
+arattai,Arattai,commercial,Regional team chat,https://www.arattai.in
+jiochat,JioChat,commercial,Regional team chat,https://www.jiochat.com
+pachca,Pachca,commercial,Regional team chat,https://pachca.com
+compass,Compass,commercial,Regional team chat,https://getcompass.ru
+vk-teams,VK Teams,commercial,Regional team chat,https://biz.mail.ru/teams/
+express,eXpress,commercial,Regional team chat,https://express.ms
+mighty-networks,Mighty Networks,commercial,Community platforms,https://www.mightynetworks.com
+circle,Circle,commercial,Community platforms,https://circle.so
+skool,Skool,commercial,Community platforms,https://www.skool.com
+heartbeat,Heartbeat,commercial,Community platforms,https://www.heartbeat.chat
+bettermode,Bettermode,commercial,Community platforms,https://bettermode.com
+hivebrite,Hivebrite,commercial,Community platforms,https://hivebrite.io
+higher-logic-vanilla,Higher Logic Vanilla,commercial,Community platforms,https://www.higherlogic.com/vanilla/
+khoros-communities,Khoros Communities,commercial,Community platforms,https://khoros.ai
+gainsight-customer-communities,Gainsight Customer Communities,commercial,Community platforms,https://www.gainsight.com/customer-communities/
+verint-community,Verint Community,commercial,Community platforms,https://www.verint.com/channel-automation/engagement-channels/verint-community/
+salesforce-experience-cloud,Salesforce Experience Cloud,commercial,Community platforms,https://www.salesforce.com/products/experience-cloud/
+zoho-communityspaces,Zoho CommunitySpaces,commercial,Community platforms,https://www.zoho.com/communityspaces/
+jive,Jive,commercial,Community platforms,https://ignitetech.ai/software-library/jive/
+zapnito,Zapnito,commercial,Community platforms,https://zapnito.com
+bevy,Bevy,commercial,Community platforms,https://bevy.com
+disco,Disco,commercial,Community platforms,https://www.disco.co
+swarm,Swarm,commercial,Community platforms,https://swarm.to
+scenes,Scenes,commercial,Community platforms,https://www.buildonscenes.com
+guild,Guild,commercial,Community platforms,https://guild.co
+gradual,Gradual,commercial,Community platforms,https://www.gradual.com
+tightknit,Tightknit,commercial,Community platforms,https://tightknit.ai
+talkbase,Talkbase,commercial,Community platforms,https://talkbase.io
+ning,Ning,commercial,Community platforms,https://www.ning.com
+crowdstack,Crowdstack,commercial,Community platforms,https://www.crowdstack.com
+forumbee,Forumbee,commercial,Community platforms,https://forumbee.com
+website-toolbox,Website Toolbox,commercial,Community platforms,https://www.websitetoolbox.com
+invision-community,Invision Community,commercial,Community platforms,https://invisioncommunity.com
+xenforo,XenForo,commercial,Community platforms,https://xenforo.com
+vbulletin,vBulletin,commercial,Community platforms,https://www.vbulletin.com
+proboards,ProBoards,commercial,Community platforms,https://www.proboards.com
+tapatalk-groups,Tapatalk Groups,commercial,Community platforms,https://www.tapatalk.com
+groups-io,Groups.io,commercial,Community platforms,https://groups.io
+gaggle-mail,Gaggle Mail,commercial,Community platforms,https://gaggle.email
+answerbase,Answerbase,commercial,Community platforms,https://answerbase.com
+influitive,Influitive,commercial,Community platforms,https://influitive.com
+kajabi-communities,Kajabi Communities,commercial,Community platforms,https://www.kajabi.com/product/communities
+thinkific-communities,Thinkific Communities,commercial,Community platforms,https://www.thinkific.com
+podia,Podia,commercial,Community platforms,https://www.podia.com
+uscreen,Uscreen,commercial,Community platforms,https://www.uscreen.tv
+whop,Whop,commercial,Community platforms,https://whop.com
+teachable,Teachable,commercial,Community platforms,https://www.teachable.com
+learnworlds,LearnWorlds,commercial,Community platforms,https://www.learnworlds.com
+graphy,Graphy,commercial,Community platforms,https://graphy.com
+heights-platform,Heights Platform,commercial,Community platforms,https://www.heightsplatform.com
+stan,Stan,commercial,Community platforms,https://stan.store
+systeme-io,Systeme.io,commercial,Community platforms,https://systeme.io
+highlevel-communities,HighLevel Communities,commercial,Community platforms,https://www.gohighlevel.com
+ezycourse,EzyCourse,commercial,Community platforms,https://ezycourse.com
+freshlearn,FreshLearn,commercial,Community platforms,https://freshlearn.com
+simplero,Simplero,commercial,Community platforms,https://simplero.com
+membership-io,Membership.io,commercial,Community platforms,https://membership.io
+ruzuku,Ruzuku,commercial,Community platforms,https://www.ruzuku.com
+patreon,Patreon,commercial,Community platforms,https://www.patreon.com
+fourthwall,Fourthwall,commercial,Community platforms,https://fourthwall.com
+locals,Locals,commercial,Community platforms,https://locals.com
+memberful,Memberful,commercial,Community platforms,https://memberful.com
+wix-groups,Wix Groups,commercial,Community platforms,https://www.wix.com
+clubhouse,Clubhouse,commercial,Community platforms,https://www.clubhouse.com
+disciple,Disciple,commercial,Branded (white-label) community app builders,https://www.disciple.community
+mighty-pro,Mighty Pro,commercial,Branded (white-label) community app builders,https://www.mightynetworks.com/mighty-pro
+circle-plus,Circle Plus,commercial,Branded (white-label) community app builders,https://circle.so/plus/branded-app
+honeycommb,Honeycommb,commercial,Branded (white-label) community app builders,https://www.honeycommb.com
+passion-io,Passion.io,commercial,Branded (white-label) community app builders,https://passion.io
+buddyboss,BuddyBoss,commercial,Branded (white-label) community app builders,https://buddyboss.com
+groupapp,GroupApp,commercial,Branded (white-label) community app builders,https://www.group.app
+social-plus,social.plus,commercial,Branded (white-label) community app builders,https://www.social.plus
+buildfire,BuildFire,commercial,Branded (white-label) community app builders,https://buildfire.com
+goodbarber,GoodBarber,commercial,Branded (white-label) community app builders,https://www.goodbarber.com
+shoutem,Shoutem,commercial,Branded (white-label) community app builders,https://shoutem.com
+appy-pie,Appy Pie,commercial,Branded (white-label) community app builders,https://www.appypie.com
+clowder,Clowder,commercial,Branded (white-label) community app builders,https://clowder.com
+membercentric,MemberCentric,commercial,Branded (white-label) community app builders,https://membercentric.com
+raftr,Raftr,commercial,Branded (white-label) community app builders,https://www.raftr.com
+whova,Whova,commercial,Branded (white-label) community app builders,https://whova.com
+swapcard,Swapcard,commercial,Branded (white-label) community app builders,https://www.swapcard.com
+eventmobi,EventMobi,commercial,Branded (white-label) community app builders,https://www.eventmobi.com
+guidebook,Guidebook,commercial,Branded (white-label) community app builders,https://www.guidebook.com
+apollos,Apollos,commercial,Branded (white-label) community app builders,https://apollos.com
+higher-logic-thrive,Higher Logic Thrive,commercial,"Association, membership and alumni software with community features",https://www.higherlogic.com/thrive/
+momentive-community,Momentive Community,commercial,"Association, membership and alumni software with community features",https://momentivesoftware.com/products/community/
+memberclicks-community,MemberClicks Community,commercial,"Association, membership and alumni software with community features",https://memberclicks.com/add-ons/community/
+wild-apricot,Wild Apricot,commercial,"Association, membership and alumni software with community features",https://www.wildapricot.com
+tradewing,Tradewing,commercial,"Association, membership and alumni software with community features",https://www.tradewing.com
+forj,Forj,commercial,"Association, membership and alumni software with community features",https://www.forj.ai
+breezio,Breezio,commercial,"Association, membership and alumni software with community features",https://breezio.com
+glue-up,Glue Up,commercial,"Association, membership and alumni software with community features",https://www.glueup.com
+raklet,Raklet,commercial,"Association, membership and alumni software with community features",https://www.raklet.com
+growthzone,GrowthZone,commercial,"Association, membership and alumni software with community features",https://www.growthzone.com
+yourmembership,YourMembership,commercial,"Association, membership and alumni software with community features",https://www.yourmembership.com
+imis,iMIS,commercial,"Association, membership and alumni software with community features",https://www.imis.com
+re-members,re:Members,commercial,"Association, membership and alumni software with community features",https://www.remembers.com
+aptify,Aptify,commercial,"Association, membership and alumni software with community features",https://www.aptify.com
+fonteva,Fonteva,commercial,"Association, membership and alumni software with community features",https://fonteva.com
+nimble-ams,Nimble AMS,commercial,"Association, membership and alumni software with community features",https://www.nimbleams.com
+novi-ams,Novi AMS,commercial,"Association, membership and alumni software with community features",https://www.noviams.com
+rhythm,Rhythm,commercial,"Association, membership and alumni software with community features",https://www.rhythmsoftware.com
+wicket,Wicket,commercial,"Association, membership and alumni software with community features",https://wicket.io
+starchapter,StarChapter,commercial,"Association, membership and alumni software with community features",https://starchapter.com
+silkstart,SilkStart,commercial,"Association, membership and alumni software with community features",https://www.silkstart.com
+clubexpress,ClubExpress,commercial,"Association, membership and alumni software with community features",https://www.clubexpress.com
+memberplanet,memberplanet,commercial,"Association, membership and alumni software with community features",https://www.memberplanet.com
+member365,Member365,commercial,"Association, membership and alumni software with community features",https://member365.com
+memberleap,MemberLeap,commercial,"Association, membership and alumni software with community features",https://memberleap.com
+membernova,MemberNova,commercial,"Association, membership and alumni software with community features",https://membernova.com
+clubrunner,ClubRunner,commercial,"Association, membership and alumni software with community features",https://site.clubrunner.ca
+dacdb,DACdb,commercial,"Association, membership and alumni software with community features",https://www.dacdb.com
+join-it,Join It,commercial,"Association, membership and alumni software with community features",https://joinit.com
+membershipworks,MembershipWorks,commercial,"Association, membership and alumni software with community features",https://membershipworks.com
+tidyhq,TidyHQ,commercial,"Association, membership and alumni software with community features",https://tidyhq.com
+hello-club,Hello Club,commercial,"Association, membership and alumni software with community features",https://helloclub.com
+myclubhouse,myClubhouse,commercial,"Association, membership and alumni software with community features",https://www.myclubhouse.co.uk
+neon-one,Neon One,commercial,"Association, membership and alumni software with community features",https://neonone.com
+open-social,Open Social,commercial,"Association, membership and alumni software with community features",https://www.getopensocial.com
+almabase,Almabase,commercial,"Association, membership and alumni software with community features",https://www.almabase.com
+gravyty-graduway,Gravyty / Graduway,commercial,"Association, membership and alumni software with community features",https://gravyty.com/graduway/
+peoplegrove,PeopleGrove,commercial,"Association, membership and alumni software with community features",https://www.peoplegrove.com
+360alumni,360Alumni,commercial,"Association, membership and alumni software with community features",https://www.360alumni.com
+aluminati,Aluminati,commercial,"Association, membership and alumni software with community features",https://www.aluminati.com
+alumnforce,AlumnForce,commercial,"Association, membership and alumni software with community features",https://www.alumnforce.com
+protopia,Protopia,commercial,"Association, membership and alumni software with community features",https://protopia.co
+campusgroups,CampusGroups,commercial,"Association, membership and alumni software with community features",https://www.readyeducation.com/campusgroups/
+omegafi,OmegaFi,commercial,"Association, membership and alumni software with community features",https://www.omegafi.com
+greektrack,GreekTrack,commercial,"Association, membership and alumni software with community features",https://www.greektrack.com
+hustle,Hustle,commercial,"Association, membership and alumni software with community features",https://hustle.com
+heylo,Heylo,commercial,"Fitness, sports team and club apps",https://www.heylo.com
+sweatpals,Sweatpals,commercial,"Fitness, sports team and club apps",https://sweatpals.com
+strava-clubs,Strava Clubs,commercial,"Fitness, sports team and club apps",https://www.strava.com
+meetup,Meetup,commercial,"Fitness, sports team and club apps",https://www.meetup.com
+luma,Luma,commercial,"Fitness, sports team and club apps",https://luma.com
+partiful,Partiful,commercial,"Fitness, sports team and club apps",https://partiful.com
+pacely,Pacely,commercial,"Fitness, sports team and club apps",https://pacely.app
+run-club,Run Club,commercial,"Fitness, sports team and club apps",https://runclub.app
+sugarwod,SugarWOD,commercial,"Fitness, sports team and club apps",https://www.sugarwod.com
+wodify,Wodify,commercial,"Fitness, sports team and club apps",https://www.wodify.com
+trainheroic,TrainHeroic,commercial,"Fitness, sports team and club apps",https://www.trainheroic.com
+spond,Spond,commercial,"Fitness, sports team and club apps",https://www.spond.com
+teamsnap,TeamSnap,commercial,"Fitness, sports team and club apps",https://www.teamsnap.com
+heja,Heja,commercial,"Fitness, sports team and club apps",https://heja.io
+sportsengine,SportsEngine,commercial,"Fitness, sports team and club apps",https://www.sportsengine.com
+teamreach,TeamReach,commercial,"Fitness, sports team and club apps",https://teamreach.com
+sportlyzer,Sportlyzer,commercial,"Fitness, sports team and club apps",https://www.sportlyzer.com
+stack-team-app,Stack Team App,commercial,"Fitness, sports team and club apps",https://www.teamapp.com
+pitchero,Pitchero,commercial,"Fitness, sports team and club apps",https://www.pitchero.com
+benchapp,BenchApp,commercial,"Fitness, sports team and club apps",https://www.benchapp.com
+klubraum,Klubraum,commercial,"Fitness, sports team and club apps",https://klubraum.com
+teamplus,TeamPlus,commercial,"Fitness, sports team and club apps",https://player.plus
+sporteasy,SportEasy,commercial,"Fitness, sports team and club apps",https://www.sporteasy.net
+sportmember,SportMember,commercial,"Fitness, sports team and club apps",https://www.sportmember.com
+teamlinkt,TeamLinkt,commercial,"Fitness, sports team and club apps",https://teamlinkt.com
+gamechanger,GameChanger,commercial,"Fitness, sports team and club apps",https://gc.com
+leagueapps,LeagueApps,commercial,"Fitness, sports team and club apps",https://leagueapps.com
+playmetrics,PlayMetrics,commercial,"Fitness, sports team and club apps",https://app.playmetrics.com
+mojo,Mojo,commercial,"Fitness, sports team and club apps",https://mojo.sport
+360player,360Player,commercial,"Fitness, sports team and club apps",https://www.360player.com
+sportsyou,sportsYou,commercial,"Fitness, sports team and club apps",https://sportsyou.com
+crossbar,Crossbar,commercial,"Fitness, sports team and club apps",https://www.crossbar.org
+jersey-watch,Jersey Watch,commercial,"Fitness, sports team and club apps",https://www.jerseywatch.com
+clubee,Clubee,commercial,"Fitness, sports team and club apps",https://get.clubee.com
+squadi,Squadi,commercial,"Fitness, sports team and club apps",https://squadi.com
+teamstuff,Teamstuff,commercial,"Fitness, sports team and club apps",https://teamstuff.com
+opensports,OpenSports,commercial,"Fitness, sports team and club apps",https://opensports.net
+clubspot,Clubspot,commercial,"Fitness, sports team and club apps",https://theclubspot.com
+clubspace,ClubSpace,commercial,"Fitness, sports team and club apps",
+tinyclub,TinyClub,commercial,"Fitness, sports team and club apps",
+pinch,Pinch,commercial,"Fitness, sports team and club apps",
+clubster,Clubster,commercial,"Fitness, sports team and club apps",
+society,Society,commercial,"Fitness, sports team and club apps",
+the-club-hub,The Club Hub,commercial,"Fitness, sports team and club apps",
+flare,Flare,commercial,"Fitness, sports team and club apps",
+chapter-app,Chapter App,commercial,"Fitness, sports team and club apps",
+chapterfire,ChapterFire,commercial,"Fitness, sports team and club apps",
+onrun,onRun,commercial,"Fitness, sports team and club apps",
+runpal,RunPal,commercial,"Fitness, sports team and club apps",
+clubapp,ClubApp,commercial,"Fitness, sports team and club apps",
+memberday,MemberDay,commercial,"Fitness, sports team and club apps",
+subsplash,Subsplash,commercial,"Faith, scouting and school group apps",https://www.subsplash.com
+planning-center,Planning Center,commercial,"Faith, scouting and school group apps",https://www.planningcenter.com
+realm,Realm,commercial,"Faith, scouting and school group apps",https://www.acstechnologies.com
+ministryplatform,MinistryPlatform,commercial,"Faith, scouting and school group apps",https://www.acstechnologies.com/ministryplatform/
+pushpay-churchstaq,Pushpay / ChurchStaq,commercial,"Faith, scouting and school group apps",https://pushpay.com
+tithely,Tithely,commercial,"Faith, scouting and school group apps",https://get.tithe.ly
+breeze,Breeze,commercial,"Faith, scouting and school group apps",https://www.breezechms.com
+elvanto,Elvanto,commercial,"Faith, scouting and school group apps",https://www.elvanto.com
+flocknote,Flocknote,commercial,"Faith, scouting and school group apps",https://flocknote.com
+gloo,Gloo,commercial,"Faith, scouting and school group apps",https://gloo.com
+faithlife,Faithlife,commercial,"Faith, scouting and school group apps",https://faithlife.com
+text-in-church,Text In Church,commercial,"Faith, scouting and school group apps",https://textinchurch.com
+ekklesia,Ekklesia,commercial,"Faith, scouting and school group apps",https://ekklesia.app
+church-social,Church Social,commercial,"Faith, scouting and school group apps",https://churchsocial.com
+chmeetings,ChMeetings,commercial,"Faith, scouting and school group apps",https://www.chmeetings.com
+churchteams,Churchteams,commercial,"Faith, scouting and school group apps",https://go.churchteams.com
+churchtrac,ChurchTrac,commercial,"Faith, scouting and school group apps",https://www.churchtrac.com
+one-church-software,One Church Software,commercial,"Faith, scouting and school group apps",https://onechurchsoftware.com
+touchpoint,TouchPoint,commercial,"Faith, scouting and school group apps",https://www.touchpointsoftware.com
+fellowship-one,Fellowship One,commercial,"Faith, scouting and school group apps",https://www.fellowshipone.com
+aware3,aware3,commercial,"Faith, scouting and school group apps",https://aware3.com
+myparish-app,myParish App,commercial,"Faith, scouting and school group apps",https://myparishapp.com
+parishsoft,ParishSOFT,commercial,"Faith, scouting and school group apps",https://www.parishsoft.com
+trooptrack,TroopTrack,commercial,"Faith, scouting and school group apps",https://trooptrack.com
+troopwebhost,TroopWebHost,commercial,"Faith, scouting and school group apps",https://troopwebhost.com
+remind,Remind,commercial,"Faith, scouting and school group apps",https://www.remind.com
+parentsquare,ParentSquare,commercial,"Faith, scouting and school group apps",https://www.parentsquare.com
+classdojo,ClassDojo,commercial,"Faith, scouting and school group apps",https://www.classdojo.com
+bloomz,Bloomz,commercial,"Faith, scouting and school group apps",https://bloomz.com
+konstella,Konstella,commercial,"Faith, scouting and school group apps",https://www.konstella.com
+band,BAND,commercial,Consumer group messengers and social group products,https://www.band.us
+groupme,GroupMe,commercial,Consumer group messengers and social group products,https://groupme.com
+whatsapp-communities,WhatsApp Communities,commercial,Consumer group messengers and social group products,https://www.whatsapp.com/communities
+telegram,Telegram,commercial,Consumer group messengers and social group products,https://telegram.org
+signal,Signal,commercial,Consumer group messengers and social group products,https://signal.org
+facebook-groups,Facebook Groups,commercial,Consumer group messengers and social group products,https://www.facebook.com/groups/
+messenger,Messenger,commercial,Consumer group messengers and social group products,https://www.messenger.com
+microsoft-teams-free-communities,Microsoft Teams Free Communities,commercial,Consumer group messengers and social group products,https://support.microsoft.com/en-us/teams/free/communities/what-are-communities-and-channels-in-microsoft-teams-free
+viber,Viber,commercial,Consumer group messengers and social group products,https://www.viber.com
+line,LINE,commercial,Consumer group messengers and social group products,https://www.line.me
+kakaotalk,KakaoTalk,commercial,Consumer group messengers and social group products,https://kakaocorp.com/page/service/service/KakaoTalk
+wechat,WeChat,commercial,Consumer group messengers and social group products,https://www.wechat.com
+threema,Threema,commercial,Consumer group messengers and social group products,https://threema.com
+marco-polo,Marco Polo,commercial,Consumer group messengers and social group products,https://www.marcopolo.me
+reddit,Reddit,commercial,Consumer group messengers and social group products,https://www.reddit.com
+nextdoor,Nextdoor,commercial,Consumer group messengers and social group products,https://nextdoor.com
+linkedin-groups,LinkedIn Groups,commercial,Consumer group messengers and social group products,https://www.linkedin.com/groups
+x-communities,X Communities,commercial,Consumer group messengers and social group products,https://x.com
+mewe,MeWe,commercial,Consumer group messengers and social group products,https://mewe.com
+bff,BFF,commercial,Consumer group messengers and social group products,https://bumble.com/bff
+mattermost,Mattermost,open-source,Team chat (Slack-style),https://mattermost.com
+mostlymatter,Mostlymatter,open-source,Team chat (Slack-style),https://framagit.org/framasoft/framateam/mostlymatter
+rocket-chat,Rocket.Chat,open-source,Team chat (Slack-style),https://www.rocket.chat
+zulip,Zulip,open-source,Team chat (Slack-style),https://zulip.com
+campfire,Campfire,open-source,Team chat (Slack-style),https://once.com/campfire
+chatto,Chatto,open-source,Team chat (Slack-style),https://github.com/chattocorp/chatto
+nextcloud-talk,Nextcloud Talk,open-source,Team chat (Slack-style),https://nextcloud.com/talk
+twake-chat,Twake Chat,open-source,Team chat (Slack-style),https://twake.app
+raven,Raven,open-source,Team chat (Slack-style),https://github.com/frappe/raven
+huly,Huly,open-source,Team chat (Slack-style),https://huly.io
+intabia-fusion,Intabia Fusion,open-source,Team chat (Slack-style),https://github.com/intabia-fusion/platform
+tailchat,Tailchat,open-source,Team chat (Slack-style),https://tailchat.msgbyte.com
+colanode,Colanode,open-source,Team chat (Slack-style),https://colanode.com
+macro,Macro,open-source,Team chat (Slack-style),https://macro.com
+buzz,Buzz,open-source,Team chat (Slack-style),https://buzz.xyz
+mezon,Mezon,open-source,Team chat (Slack-style),https://mezon.ai
+hazel,Hazel,open-source,Team chat (Slack-style),https://hazel.sh
+tuff,Tuff,open-source,Team chat (Slack-style),https://github.com/usetuff/tuff
+onecamp,OneCamp,open-source,Team chat (Slack-style),https://github.com/OneMana-Soft/OneCamp-fe
+leafen,Leafen,open-source,Team chat (Slack-style),https://github.com/leafen-org/leafen
+sama,SAMA,open-source,Team chat (Slack-style),https://samacloud.io
+databag,Databag,open-source,Team chat (Slack-style),https://github.com/balzack/databag
+tinode,Tinode,open-source,Team chat (Slack-style),https://tinode.co
+wire,Wire,open-source,Team chat (Slack-style),https://wire.com
+exo-platform,eXo Platform,open-source,Team chat (Slack-style),https://www.exoplatform.com
+meeds,Meeds,open-source,Team chat (Slack-style),https://meeds.io
+onlyoffice-workspace,ONLYOFFICE Workspace,open-source,Team chat (Slack-style),https://github.com/ONLYOFFICE/CommunityServer
+carbonio-ce,Carbonio CE,open-source,Team chat (Slack-style),https://github.com/zextras/carbonio-ws-collaboration-ce
+grommunio-chat,grommunio Chat,open-source,Team chat (Slack-style),https://github.com/grommunio/grommunio-chat
+tchap,Tchap,open-source,Team chat (Slack-style),https://github.com/tchapgouv/tchap-web-v4
+openim,OpenIM,open-source,Team chat (Slack-style),https://github.com/openimsdk/open-im-server
+tangsengdaodao,TangSengDaoDao,open-source,Team chat (Slack-style),https://github.com/TangSengDaoDao/TangSengDaoDaoServer
+wukongim,WuKongIM,open-source,Team chat (Slack-style),https://github.com/WuKongIM/WuKongIM
+wildfire-chat,Wildfire Chat,open-source,Team chat (Slack-style),https://github.com/wildfirechat/im-server
+lumenim,LumenIM,open-source,Team chat (Slack-style),https://github.com/gzydong/LumenIM
+teamgram,Teamgram,open-source,Team chat (Slack-style),https://github.com/teamgram/teamgram-server
+keybase-client,Keybase client,open-source,Team chat (Slack-style),https://github.com/keybase/client
+anytype,Anytype,open-source,Team chat (Slack-style),https://anytype.io
+pager,Pager,open-source,Team chat (Slack-style),https://github.com/HeroTools/pager-frontend
+linen,Linen,open-source,Team chat (Slack-style),https://github.com/Linen-dev/linen.dev
+twake-workplace,Twake Workplace,open-source,Team chat (Slack-style),https://github.com/linagora/twake-workplace
+kandan,Kandan,open-source,Team chat (Slack-style),https://github.com/DamageLabs/kandan
+campsite,Campsite,open-source,Team chat (Slack-style),https://github.com/campsite/campsite
+gitter-webapp,Gitter webapp,open-source,Team chat (Slack-style),https://gitlab.com/gitterHQ/webapp
+let-s-chat,Let's Chat,open-source,Team chat (Slack-style),https://github.com/sdelements/lets-chat
+spectrum,Spectrum,open-source,Team chat (Slack-style),https://github.com/withspectrum/spectrum
+the-desk,The Desk,open-source,Team chat (Slack-style),https://github.com/deskhq/the-desk
+stoat,Stoat,open-source,Discord-style community chat,https://stoat.chat
+fluxer,Fluxer,open-source,Discord-style community chat,https://fluxer.com
+spacebar,Spacebar,open-source,Discord-style community chat,https://spacebar.chat
+fermi,Fermi,open-source,Discord-style community chat,https://github.com/MathMan05/Fermi
+polyphony-polyproto,Polyphony / polyproto,open-source,Discord-style community chat,https://codeberg.org/polyphony
+valour,Valour,open-source,Discord-style community chat,https://valour.gg
+nerimity,Nerimity,open-source,Discord-style community chat,https://nerimity.com
+sharkord,Sharkord,open-source,Discord-style community chat,https://github.com/Sharkord/sharkord
+haven,Haven,open-source,Discord-style community chat,https://github.com/ancsemi/Haven
+dcts,DCTS,open-source,Discord-style community chat,https://github.com/hackthedev/dcts-shipping
+strafe,Strafe,open-source,Discord-style community chat,https://github.com/StrafeChat/web.strafe.chat
+daccord,Daccord,open-source,Discord-style community chat,https://github.com/DaccordProject/daccord
+backspace,Backspace,open-source,Discord-style community chat,https://github.com/TheZwiss/backspace
+gryt,Gryt,open-source,Discord-style community chat,https://github.com/Gryt-chat/gryt
+atrium,Atrium,open-source,Discord-style community chat,https://github.com/atriumchat/atrium
+nodyx,Nodyx,open-source,Discord-style community chat,https://github.com/Pokled/nodyx
+outpost-chat,Outpost Chat,open-source,Discord-style community chat,https://github.com/blindrun/outpost-chat
+roomy,Roomy,open-source,Discord-style community chat,https://roomy.space
+concord,Concord,open-source,Discord-style community chat,https://github.com/concord-protocol/concord
+flotilla,Flotilla,open-source,Discord-style community chat,https://github.com/coracle-social/flotilla
+mumble,Mumble,open-source,Discord-style community chat,https://www.mumble.info
+jam,Jam,open-source,Discord-style community chat,https://github.com/jam-systems/jam
+valkyrie,Valkyrie,open-source,Discord-style community chat,https://github.com/sentrionic/Valkyrie
+harmony,Harmony,open-source,Discord-style community chat,https://github.com/harmony-development
+liphium,Liphium,open-source,Discord-style community chat,https://github.com/Liphium/station
+voltchat,VoltChat,open-source,Discord-style community chat,
+armada,Armada,open-source,Discord-style community chat,
+trycord,Trycord,open-source,Discord-style community chat,
+matrix,Matrix,open-source,Matrix ecosystem,https://matrix.org
+element,Element,open-source,Matrix ecosystem,https://element.io
+element-server-suite-community,Element Server Suite Community,open-source,Matrix ecosystem,https://github.com/element-hq/ess-helm
+element-x-for-ios,Element X for iOS,open-source,Matrix ecosystem,https://github.com/element-hq/element-x-ios
+element-x-for-android,Element X for Android,open-source,Matrix ecosystem,https://github.com/element-hq/element-x-android
+element-call,Element Call,open-source,Matrix ecosystem,https://github.com/element-hq/element-call
+synapse,Synapse,open-source,Matrix ecosystem,https://github.com/element-hq/synapse
+dendrite,Dendrite,open-source,Matrix ecosystem,https://github.com/element-hq/dendrite
+conduit,Conduit,open-source,Matrix ecosystem,https://conduit.rs
+tuwunel,Tuwunel,open-source,Matrix ecosystem,https://tuwunel.chat
+continuwuity,Continuwuity,open-source,Matrix ecosystem,https://continuwuity.org
+zendrite,Zendrite,open-source,Matrix ecosystem,https://codefloe.com/pat-s/zendrite
+venator,Venator,open-source,Matrix ecosystem,https://codeberg.org/matrix-venator/venator
+cinny,Cinny,open-source,Matrix ecosystem,https://cinny.in
+fluffychat,FluffyChat,open-source,Matrix ecosystem,https://fluffychat.im
+schildichat,SchildiChat,open-source,Matrix ecosystem,https://schildi.chat
+commet,Commet,open-source,Matrix ecosystem,https://commet.chat
+sable,Sable,open-source,Matrix ecosystem,https://git.sable.moe
+nheko,Nheko,open-source,Matrix ecosystem,https://github.com/Nheko-Reborn/nheko
+neochat,NeoChat,open-source,Matrix ecosystem,https://apps.kde.org/neochat/
+fractal,Fractal,open-source,Matrix ecosystem,https://gitlab.gnome.org/World/fractal
+gomuks,gomuks,open-source,Matrix ecosystem,https://github.com/gomuks/gomuks
+robrix,Robrix,open-source,Matrix ecosystem,https://github.com/project-robius/robrix
+acter,Acter,open-source,Matrix ecosystem,https://acter.global
+more-matrix-clients,More Matrix clients,open-source,Matrix ecosystem,https://matrix.org/ecosystem/clients/
+conduwuit,conduwuit,open-source,Matrix ecosystem,https://github.com/x86pup/conduwuit
+hydrogen,Hydrogen,open-source,Matrix ecosystem,https://github.com/element-hq/hydrogen-web
+circles,Circles,open-source,Matrix ecosystem,https://github.com/circles-project/circles-android
+xmpp,XMPP,open-source,XMPP ecosystem,https://xmpp.org
+ejabberd,ejabberd,open-source,XMPP ecosystem,https://www.ejabberd.im
+prosody,Prosody,open-source,XMPP ecosystem,https://prosody.im
+openfire,Openfire,open-source,XMPP ecosystem,https://www.igniterealtime.org/projects/openfire/
+mongooseim,MongooseIM,open-source,XMPP ecosystem,https://github.com/esl/MongooseIM
+tigase,Tigase,open-source,XMPP ecosystem,https://tigase.net/xmpp-server
+snikket,Snikket,open-source,XMPP ecosystem,https://snikket.org
+prose,Prose,open-source,XMPP ecosystem,https://prose.org
+spectrum-2,Spectrum 2,open-source,XMPP ecosystem,https://spectrum.im
+conversations,Conversations,open-source,XMPP ecosystem,https://conversations.im
+monal,Monal,open-source,XMPP ecosystem,https://monal-im.org
+siskin-im,Siskin IM,open-source,XMPP ecosystem,https://siskin.im
+movim,Movim,open-source,XMPP ecosystem,https://movim.eu
+converse-js,Converse.js,open-source,XMPP ecosystem,https://conversejs.org
+dino,Dino,open-source,XMPP ecosystem,https://dino.im
+gajim,Gajim,open-source,XMPP ecosystem,https://gajim.org
+kaidan,Kaidan,open-source,XMPP ecosystem,https://invent.kde.org/network/kaidan
+libervia,Libervia,open-source,XMPP ecosystem,https://libervia.org
+cheogram,Cheogram,open-source,XMPP ecosystem,https://cheogram.com
+monocles-chat,monocles chat,open-source,XMPP ecosystem,https://monocles.eu
+ircv3,IRCv3,open-source,IRC,https://ircv3.net
+ergo,Ergo,open-source,IRC,https://ergo.chat
+inspircd,InspIRCd,open-source,IRC,https://www.inspircd.org
+unrealircd,UnrealIRCd,open-source,IRC,https://www.unrealircd.org
+solanum,Solanum,open-source,IRC,https://github.com/solanum-ircd/solanum
+ngircd,ngIRCd,open-source,IRC,https://ngircd.barton.de
+ircd-hybrid,ircd-hybrid,open-source,IRC,https://github.com/ircd-hybrid/ircd-hybrid
+robustirc,RobustIRC,open-source,IRC,https://robustirc.net
+the-lounge,The Lounge,open-source,IRC,https://thelounge.chat
+kiwi-irc,Kiwi IRC,open-source,IRC,https://kiwiirc.com
+convos,Convos,open-source,IRC,https://convos.chat
+obsidianirc,ObsidianIRC,open-source,IRC,https://github.com/obbyworld/obby
+gamja,gamja,open-source,IRC,https://codeberg.org/emersion/gamja
+soju,soju,open-source,IRC,https://soju.im
+znc,ZNC,open-source,IRC,https://znc.in
+quassel,Quassel,open-source,IRC,https://quassel-irc.org
+weechat,WeeChat,open-source,IRC,https://weechat.org
+glowing-bear,Glowing Bear,open-source,IRC,https://github.com/glowing-bear/glowing-bear
+halloy,Halloy,open-source,IRC,https://github.com/squidowl/halloy
+discourse,Discourse,open-source,Community and forum platforms,https://www.discourse.org
+flarum,Flarum,open-source,Community and forum platforms,https://flarum.org
+nodebb,NodeBB,open-source,Community and forum platforms,https://nodebb.org
+misago,Misago,open-source,Community and forum platforms,https://misago-project.org
+talkyard,Talkyard,open-source,Community and forum platforms,https://www.talkyard.io
+phpbb,phpBB,open-source,Community and forum platforms,https://www.phpbb.com
+mybb,MyBB,open-source,Community and forum platforms,https://mybb.com
+simple-machines-forum,Simple Machines Forum,open-source,Community and forum platforms,https://www.simplemachines.org
+bbpress,bbPress,open-source,Community and forum platforms,https://bbpress.org
+buddypress,BuddyPress,open-source,Community and forum platforms,https://buddypress.org
+peepso,PeepSo,open-source,Community and forum platforms,https://peepso.com
+apache-answer,Apache Answer,open-source,Community and forum platforms,https://answer.apache.org
+codidact,Codidact,open-source,Community and forum platforms,https://codidact.com
+scoold,Scoold,open-source,Community and forum platforms,https://scoold.com
+forem,Forem,open-source,Community and forum platforms,https://forem.com
+humhub,HumHub,open-source,Community and forum platforms,https://www.humhub.org
+hylo,Hylo,open-source,Community and forum platforms,https://www.hylo.com
+open-social-open-source,Open Social,open-source,Community and forum platforms,https://github.com/goalgorilla/open_social
+elgg,Elgg,open-source,Community and forum platforms,https://elgg.org
+ossn,OSSN,open-source,Community and forum platforms,https://www.opensource-socialnetwork.org
+bonfire,Bonfire,open-source,Community and forum platforms,https://bonfirenetworks.org
+mobilizon,Mobilizon,open-source,Community and forum platforms,https://mobilizon.org
+karrot,Karrot,open-source,Community and forum platforms,https://karrot.world
+loomio,Loomio,open-source,Community and forum platforms,https://www.loomio.com
+decidim,Decidim,open-source,Community and forum platforms,https://decidim.org
+consul-democracy,CONSUL Democracy,open-source,Community and forum platforms,https://consuldemocracy.org
+citizen-os,Citizen OS,open-source,Community and forum platforms,https://citizenos.com
+zusam,Zusam,open-source,Community and forum platforms,https://github.com/zusam/zusam
+habitat,Habitat,open-source,Community and forum platforms,https://gethabitat.org
+workadventure,WorkAdventure,open-source,Community and forum platforms,https://workadventu.re
+lemmy,Lemmy,open-source,Community and forum platforms,https://join-lemmy.org
+piefed,PieFed,open-source,Community and forum platforms,https://join.piefed.social
+mbin,Mbin,open-source,Community and forum platforms,https://github.com/MbinOrg/mbin
+mastodon,Mastodon,open-source,Community and forum platforms,https://joinmastodon.org
+hometown,Hometown,open-source,Community and forum platforms,https://github.com/hometown-fork/hometown
+friendica,Friendica,open-source,Community and forum platforms,https://friendi.ca
+hubzilla,Hubzilla,open-source,Community and forum platforms,https://hubzilla.org
+diasporastar,diaspora*,open-source,Community and forum platforms,https://diasporafoundation.org
+misskey,Misskey,open-source,Community and forum platforms,https://github.com/misskey-dev/misskey
+akkoma,Akkoma,open-source,Community and forum platforms,https://akkoma.social
+pleroma,Pleroma,open-source,Community and forum platforms,https://pleroma.social
+gotosocial,GoToSocial,open-source,Community and forum platforms,https://docs.gotosocial.org/en/latest/
+socialhome,Socialhome,open-source,Community and forum platforms,https://socialhome.network
+oxwall,Oxwall,open-source,Community and forum platforms,https://github.com/oxwall/oxwall
+vanilla-forums-open-source-edition,Vanilla Forums (open source edition),open-source,Community and forum platforms,
+signal-open-source,Signal,open-source,Peer-to-peer and privacy messengers,https://signal.org
+molly,Molly,open-source,Peer-to-peer and privacy messengers,https://github.com/mollyim/mollyim-android
+session,Session,open-source,Peer-to-peer and privacy messengers,https://getsession.org
+simplex-chat,SimpleX Chat,open-source,Peer-to-peer and privacy messengers,https://simplex.chat
+briar,Briar,open-source,Peer-to-peer and privacy messengers,https://briarproject.org
+delta-chat,Delta Chat,open-source,Peer-to-peer and privacy messengers,https://delta.chat
+threema-clients,Threema clients,open-source,Peer-to-peer and privacy messengers,https://github.com/threema-ch/threema-android
+olvid-clients,Olvid clients,open-source,Peer-to-peer and privacy messengers,https://github.com/olvid-io/olvid-android
+quiet,Quiet,open-source,Peer-to-peer and privacy messengers,https://tryquiet.org
+cwtch,Cwtch,open-source,Peer-to-peer and privacy messengers,https://cwtch.im
+berty,Berty,open-source,Peer-to-peer and privacy messengers,https://berty.tech
+jami,Jami,open-source,Peer-to-peer and privacy messengers,https://jami.net
+tox,Tox,open-source,Peer-to-peer and privacy messengers,https://tox.chat
+qtox,qTox,open-source,Peer-to-peer and privacy messengers,https://github.com/TokTok/qTox
+status,Status,open-source,Peer-to-peer and privacy messengers,https://status.app
+retroshare,RetroShare,open-source,Peer-to-peer and privacy messengers,https://retroshare.cc
+ricochet-refresh,Ricochet Refresh,open-source,Peer-to-peer and privacy messengers,https://github.com/blueprint-freespeech/ricochet-refresh
+peersuite,Peersuite,open-source,Peer-to-peer and privacy messengers,https://github.com/openconstruct/Peersuite
+chitchatter,Chitchatter,open-source,Peer-to-peer and privacy messengers,https://chitchatter.im
+bitchat,bitchat,open-source,Peer-to-peer and privacy messengers,https://github.com/permissionlesstech/bitchat
+0xchat,0xchat,open-source,Peer-to-peer and privacy messengers,https://github.com/0xchat-app/0xchat-app-main
+gnunet,GNUnet,open-source,Peer-to-peer and privacy messengers,https://gnunet.org
+hyphanet,Hyphanet,open-source,Peer-to-peer and privacy messengers,https://hyphanet.org
+white-noise,White Noise,open-source,Peer-to-peer and privacy messengers,https://github.com/marmot-protocol/whitenoise
+manyverse,Manyverse,open-source,Peer-to-peer and privacy messengers,https://gitlab.com/staltz/manyverse
+cabal,Cabal,open-source,Peer-to-peer and privacy messengers,https://cabal.chat
+atox,aTox,open-source,Peer-to-peer and privacy messengers,https://github.com/evilcorpltd/aTox
+jitsi-meet,Jitsi Meet,open-source,Open source voice and video companions,https://jitsi.org
+bigbluebutton,BigBlueButton,open-source,Open source voice and video companions,https://bigbluebutton.org
+gal-ne,Galène,open-source,Open source voice and video companions,https://galene.org
+livekit,LiveKit,open-source,Open source voice and video companions,https://livekit.io
+la-suite-meet,La Suite Meet,open-source,Open source voice and video companions,https://github.com/suitenumerique/meet
+opentalk,OpenTalk,open-source,Open source voice and video companions,https://opentalk.eu
+mirotalk,MiroTalk,open-source,Open source voice and video companions,https://sfu.mirotalk.com
+plugnmeet,plugNmeet,open-source,Open source voice and video companions,https://www.plugnmeet.org
+stream-chat,Stream Chat,build,Commercial chat SDKs and APIs,https://getstream.io/chat/
+sendbird-chat,Sendbird Chat,build,Commercial chat SDKs and APIs,https://sendbird.com/products/chat
+cometchat,CometChat,build,Commercial chat SDKs and APIs,https://www.cometchat.com
+pubnub-chat,PubNub Chat,build,Commercial chat SDKs and APIs,https://www.pubnub.com/products/chat/
+talkjs,TalkJS,build,Commercial chat SDKs and APIs,https://talkjs.com
+twilio-conversations,Twilio Conversations,build,Commercial chat SDKs and APIs,https://www.twilio.com/en-us/messaging/apis/conversations-api
+agora-chat,Agora Chat,build,Commercial chat SDKs and APIs,https://www.agora.io/en/products/chat/
+social-plus-build,social.plus,build,Commercial chat SDKs and APIs,https://www.social.plus
+weavy,Weavy,build,Commercial chat SDKs and APIs,https://www.weavy.com
+mirrorfly,MirrorFly,build,Commercial chat SDKs and APIs,https://www.mirrorfly.com
+quickblox,QuickBlox,build,Commercial chat SDKs and APIs,https://quickblox.com
+connectycube,ConnectyCube,build,Commercial chat SDKs and APIs,https://connectycube.com
+rocket-chat-embedded,Rocket.Chat embedded,build,Commercial chat SDKs and APIs,https://www.rocket.chat
+vonage-conversation-api,Vonage Conversation API,build,Commercial chat SDKs and APIs,https://developer.vonage.com/en/conversation/overview
+zegocloud-in-app-chat,ZEGOCLOUD In-app Chat,build,Commercial chat SDKs and APIs,https://www.zegocloud.com/product/in-app-chat
+tencent-cloud-chat,Tencent Cloud Chat,build,Commercial chat SDKs and APIs,https://trtc.io/products/chat
+nexconn,Nexconn,build,Commercial chat SDKs and APIs,https://www.nexconn.ai
+easemob,Easemob,build,Commercial chat SDKs and APIs,https://www.easemob.com
+mesibo,Mesibo,build,Commercial chat SDKs and APIs,https://mesibo.com
+photon-chat,Photon Chat,build,Commercial chat SDKs and APIs,https://www.photonengine.com/chat
+openim-build,OpenIM,build,Commercial chat SDKs and APIs,https://github.com/openimsdk
+sceyt,Sceyt,build,Commercial chat SDKs and APIs,https://sceyt.com
+ably-chat,Ably Chat,build,Commercial chat SDKs and APIs,https://ably.com/chat
+ethora,Ethora,build,Commercial chat SDKs and APIs,https://ethora.com
+minchat,MinChat,build,Commercial chat SDKs and APIs,https://www.minchat.io
+chatkitty,ChatKitty,build,Commercial chat SDKs and APIs,https://www.chatkitty.com
+liveblocks,Liveblocks,build,Commercial chat SDKs and APIs,https://liveblocks.io
+velt,Velt,build,Commercial chat SDKs and APIs,https://velt.dev
+superviz,SuperViz,build,Commercial chat SDKs and APIs,https://www.superviz.com
+infobip,Infobip,build,Commercial chat SDKs and APIs,https://www.infobip.com
+applozic,Applozic,build,Commercial chat SDKs and APIs,https://www.applozic.com
+netease-yunxin-im,NetEase Yunxin IM,build,Commercial chat SDKs and APIs,https://www.netease.im
+apphitect,Apphitect,build,Commercial chat SDKs and APIs,https://www.apphitect.ae
+matrix-js-sdk,matrix-js-sdk,build,"Open source backends, SDKs and UI kits",https://github.com/matrix-org/matrix-js-sdk
+matrix-rust-sdk,matrix-rust-sdk,build,"Open source backends, SDKs and UI kits",https://github.com/matrix-org/matrix-rust-sdk
+matrix-nio,matrix-nio,build,"Open source backends, SDKs and UI kits",https://github.com/poljar/matrix-nio
+trixnity,Trixnity,build,"Open source backends, SDKs and UI kits",https://trixnity.gitlab.io/trixnity/
+xmpp-js,xmpp.js,build,"Open source backends, SDKs and UI kits",https://github.com/xmppjs/xmpp.js
+smack,Smack,build,"Open source backends, SDKs and UI kits",https://github.com/igniterealtime/Smack
+tinode-build,Tinode,build,"Open source backends, SDKs and UI kits",https://github.com/tinode/chat
+cord,Cord,build,"Open source backends, SDKs and UI kits",https://github.com/getcord/cord
+centrifugo,Centrifugo,build,"Open source backends, SDKs and UI kits",https://centrifugal.dev
+soketi,Soketi,build,"Open source backends, SDKs and UI kits",https://soketi.app
+socket-io,Socket.IO,build,"Open source backends, SDKs and UI kits",https://socket.io
+socketcluster,SocketCluster,build,"Open source backends, SDKs and UI kits",https://socketcluster.io
+phoenix-channels-liveview,Phoenix Channels / LiveView,build,"Open source backends, SDKs and UI kits",https://www.phoenixframework.org
+mercure,Mercure,build,"Open source backends, SDKs and UI kits",https://mercure.rocks
+asp-net-core-signalr,ASP.NET Core SignalR,build,"Open source backends, SDKs and UI kits",https://dotnet.microsoft.com/en-us/apps/aspnet/signalr
+anycable,AnyCable,build,"Open source backends, SDKs and UI kits",https://anycable.io
+hotwire,Hotwire,build,"Open source backends, SDKs and UI kits",https://hotwired.dev
+laravel-reverb,Laravel Reverb,build,"Open source backends, SDKs and UI kits",https://laravel.com/docs/reverb
+django-channels,Django Channels,build,"Open source backends, SDKs and UI kits",https://channels.readthedocs.io
+feathers,Feathers,build,"Open source backends, SDKs and UI kits",https://feathersjs.com
+colyseus,Colyseus,build,"Open source backends, SDKs and UI kits",https://colyseus.io
+nakama,Nakama,build,"Open source backends, SDKs and UI kits",https://heroiclabs.com/nakama/
+nats,NATS,build,"Open source backends, SDKs and UI kits",https://nats.io
+emqx,EMQX,build,"Open source backends, SDKs and UI kits",https://emqx.com
+openmls,OpenMLS,build,"Open source backends, SDKs and UI kits",https://openmls.tech
+libsignal,libsignal,build,"Open source backends, SDKs and UI kits",https://github.com/signalapp/libsignal
+chatmail-core,Chatmail core,build,"Open source backends, SDKs and UI kits",https://github.com/chatmail/core
+fedify,Fedify,build,"Open source backends, SDKs and UI kits",https://fedify.dev
+yjs,Yjs,build,"Open source backends, SDKs and UI kits",https://docs.yjs.dev
+automerge,Automerge,build,"Open source backends, SDKs and UI kits",https://automerge.org
+zulip-api,Zulip API,build,"Open source backends, SDKs and UI kits",https://zulip.com/api/
+mattermost-developer-platform,Mattermost developer platform,build,"Open source backends, SDKs and UI kits",https://developers.mattermost.com
+rocket-chat-developer-platform,Rocket.Chat developer platform,build,"Open source backends, SDKs and UI kits",https://developers.rocket.chat
+rocket-chat-embeddedchat,Rocket.Chat EmbeddedChat,build,"Open source backends, SDKs and UI kits",https://github.com/RocketChat/EmbeddedChat
+react-native-gifted-chat,react-native-gifted-chat,build,"Open source backends, SDKs and UI kits",https://github.com/FaridSafi/react-native-gifted-chat
+flyer-chat,Flyer Chat,build,"Open source backends, SDKs and UI kits",https://flyer.chat
+chatscope,chatscope,build,"Open source backends, SDKs and UI kits",https://chatscope.io
+stream-chat-react,Stream Chat React,build,"Open source backends, SDKs and UI kits",https://github.com/GetStream/stream-chat-react
+stream-chat-react-native,Stream Chat React Native,build,"Open source backends, SDKs and UI kits",https://github.com/GetStream/stream-chat-react-native
+stream-chat-flutter,Stream Chat Flutter,build,"Open source backends, SDKs and UI kits",https://github.com/GetStream/stream-chat-flutter
+sendbird-uikit-for-react,Sendbird UIKit for React,build,"Open source backends, SDKs and UI kits",https://github.com/sendbird/sendbird-uikit-react
+cometchat-ui-kit-for-react,CometChat UI Kit for React,build,"Open source backends, SDKs and UI kits",https://github.com/cometchat/cometchat-uikit-react
+chat-sdk,Chat SDK,build,"Open source backends, SDKs and UI kits",https://chatsdk.co
+matrix-build,Matrix,build,Open protocols,https://matrix.org
+xmpp-build,XMPP,build,Open protocols,https://xmpp.org
+ircv3-build,IRCv3,build,Open protocols,https://ircv3.net
+mls-rfc-9420,MLS (RFC 9420),build,Open protocols,https://datatracker.ietf.org/doc/rfc9420/
+mimi,MIMI,build,Open protocols,https://datatracker.ietf.org/wg/mimi/about/
+nostr,Nostr,build,Open protocols,https://nostr.com
+activitypub,ActivityPub,build,Open protocols,https://www.w3.org/TR/activitypub/
+at-protocol,AT Protocol,build,Open protocols,https://atproto.com
+xmtp,XMTP,build,Open protocols,https://xmtp.org
+waku,Waku,build,Open protocols,https://waku.org
+simplex-messaging-protocol,SimpleX Messaging Protocol,build,Open protocols,https://simplex.chat
+jmap,JMAP,build,Open protocols,https://jmap.io
+webrtc,WebRTC,build,Open protocols,https://webrtc.org
+mqtt,MQTT,build,Open protocols,https://mqtt.org
+websocket-rfc-6455,WebSocket (RFC 6455),build,Open protocols,https://www.rfc-editor.org/rfc/rfc6455
+webtransport,WebTransport,build,Open protocols,https://www.w3.org/TR/webtransport/
+web-push,Web Push,build,Open protocols,https://www.w3.org/TR/push-api/
+unifiedpush,UnifiedPush,build,Open protocols,https://unifiedpush.org
+rcs,RCS,build,Open protocols,https://www.gsma.com/solutions-and-impact/technologies/networks/rcs/
+firebase,Firebase,build,Real-time and backend platforms,https://firebase.google.com
+supabase,Supabase,build,Real-time and backend platforms,https://supabase.com
+convex,Convex,build,Real-time and backend platforms,https://www.convex.dev
+appwrite,Appwrite,build,Real-time and backend platforms,https://appwrite.io
+aws-amplify,AWS Amplify,build,Real-time and backend platforms,https://docs.amplify.aws
+aws-appsync,AWS AppSync,build,Real-time and backend platforms,https://aws.amazon.com/appsync/
+azure-web-pubsub,Azure Web PubSub,build,Real-time and backend platforms,https://azure.microsoft.com/en-us/products/web-pubsub
+azure-signalr-service,Azure SignalR Service,build,Real-time and backend platforms,https://azure.microsoft.com/en-us/products/signalr-service
+azure-communication-services,Azure Communication Services,build,Real-time and backend platforms,https://azure.microsoft.com/en-us/products/communication-services
+ably,Ably,build,Real-time and backend platforms,https://ably.com
+pusher-channels,Pusher Channels,build,Real-time and backend platforms,https://pusher.com/channels/
+pubnub,PubNub,build,Real-time and backend platforms,https://www.pubnub.com
+cloudflare-durable-objects,Cloudflare Durable Objects,build,Real-time and backend platforms,https://developers.cloudflare.com/durable-objects/
+partykit-partyserver,PartyKit / PartyServer,build,Real-time and backend platforms,https://github.com/cloudflare/partykit
+nhost,Nhost,build,Real-time and backend platforms,https://nhost.io
+pocketbase,PocketBase,build,Real-time and backend platforms,https://pocketbase.io
+trailbase,TrailBase,build,Real-time and backend platforms,https://trailbase.io
+parse-platform,Parse Platform,build,Real-time and backend platforms,https://parseplatform.org
+back4app,Back4App,build,Real-time and backend platforms,https://www.back4app.com
+backendless,Backendless,build,Real-time and backend platforms,https://backendless.com
+xano,Xano,build,Real-time and backend platforms,https://www.xano.com
+directus,Directus,build,Real-time and backend platforms,https://directus.io
+hasura,Hasura,build,Real-time and backend platforms,https://hasura.io
+instantdb,InstantDB,build,Real-time and backend platforms,https://www.instantdb.com
+zero,Zero,build,Real-time and backend platforms,https://zero.rocicorp.dev
+electricsql,ElectricSQL,build,Real-time and backend platforms,https://electric-sql.com
+powersync,PowerSync,build,Real-time and backend platforms,https://www.powersync.com
+triplit,Triplit,build,Real-time and backend platforms,https://github.com/aspen-cloud/triplit
+jazz,Jazz,build,Real-time and backend platforms,https://jazz.tools
+livestore,LiveStore,build,Real-time and backend platforms,https://livestore.dev
+rxdb,RxDB,build,Real-time and backend platforms,https://rxdb.info
+momento,Momento,build,Real-time and backend platforms,https://www.gomomento.com
+couchbase-mobile,Couchbase Mobile,build,Real-time and backend platforms,https://www.couchbase.com/products/mobile/
+ditto,Ditto,build,Real-time and backend platforms,https://www.ditto.com
+spacetimedb,SpacetimeDB,build,Real-time and backend platforms,https://spacetimedb.com
+rivet,Rivet,build,Real-time and backend platforms,https://rivet.dev
+encore,Encore,build,Real-time and backend platforms,https://encore.dev
+scaledrone,Scaledrone,build,Real-time and backend platforms,https://www.scaledrone.com
+piesocket,PieSocket,build,Real-time and backend platforms,https://www.piesocket.com
+hivemq,HiveMQ,build,Real-time and backend platforms,https://www.hivemq.com
+firebase-cloud-messaging,Firebase Cloud Messaging,build,Supporting services: Push and notifications,https://firebase.google.com/products/cloud-messaging
+apple-push-notification-service,Apple Push Notification service,build,Supporting services: Push and notifications,https://developer.apple.com/documentation/usernotifications
+onesignal,OneSignal,build,Supporting services: Push and notifications,https://onesignal.com
+expo-push-notifications,Expo Push Notifications,build,Supporting services: Push and notifications,https://docs.expo.dev/push-notifications/overview/
+knock,Knock,build,Supporting services: Push and notifications,https://knock.app
+novu,Novu,build,Supporting services: Push and notifications,https://novu.co
+courier,Courier,build,Supporting services: Push and notifications,https://www.courier.com
+pusher-beams,Pusher Beams,build,Supporting services: Push and notifications,https://pusher.com/beams/
+magicbell,MagicBell,build,Supporting services: Push and notifications,https://www.magicbell.com
+suprsend,SuprSend,build,Supporting services: Push and notifications,https://www.suprsend.com
+airship,Airship,build,Supporting services: Push and notifications,https://www.airship.com
+azure-notification-hubs,Azure Notification Hubs,build,Supporting services: Push and notifications,https://learn.microsoft.com/en-us/azure/notification-hubs/
+amazon-sns,Amazon SNS,build,Supporting services: Push and notifications,https://aws.amazon.com/sns/
+ntfy,ntfy,build,Supporting services: Push and notifications,https://ntfy.sh
+engagespot,Engagespot,build,Supporting services: Push and notifications,https://engagespot.co
+clerk,Clerk,build,Supporting services: Sign-in and identity,https://clerk.com
+auth0,Auth0,build,Supporting services: Sign-in and identity,https://auth0.com
+workos,WorkOS,build,Supporting services: Sign-in and identity,https://workos.com
+better-auth,Better Auth,build,Supporting services: Sign-in and identity,https://www.better-auth.com
+supabase-auth,Supabase Auth,build,Supporting services: Sign-in and identity,https://supabase.com
+firebase-authentication,Firebase Authentication,build,Supporting services: Sign-in and identity,https://firebase.google.com/products/auth
+stytch,Stytch,build,Supporting services: Sign-in and identity,https://stytch.com
+keycloak,Keycloak,build,Supporting services: Sign-in and identity,https://www.keycloak.org
+supertokens,SuperTokens,build,Supporting services: Sign-in and identity,https://supertokens.com
+ory,Ory,build,Supporting services: Sign-in and identity,https://www.ory.sh
+zitadel,ZITADEL,build,Supporting services: Sign-in and identity,https://zitadel.com
+authentik,authentik,build,Supporting services: Sign-in and identity,https://goauthentik.io
+logto,Logto,build,Supporting services: Sign-in and identity,https://logto.io
+amazon-cognito,Amazon Cognito,build,Supporting services: Sign-in and identity,https://aws.amazon.com/cognito/
+descope,Descope,build,Supporting services: Sign-in and identity,https://www.descope.com
+kinde,Kinde,build,Supporting services: Sign-in and identity,https://kinde.com
+stack-auth,Stack Auth,build,Supporting services: Sign-in and identity,https://stackauth.com
+fusionauth,FusionAuth,build,Supporting services: Sign-in and identity,https://fusionauth.io
+livekit-build,LiveKit,build,Supporting services: Voice and video,https://livekit.io
+daily,Daily,build,Supporting services: Voice and video,https://www.daily.co
+agora,Agora,build,Supporting services: Voice and video,https://www.agora.io
+twilio-video,Twilio Video,build,Supporting services: Voice and video,https://www.twilio.com/en-us/video
+100ms,100ms,build,Supporting services: Voice and video,https://www.100ms.live
+jitsi,Jitsi,build,Supporting services: Voice and video,https://jitsi.org
+cloudflare-realtimekit,Cloudflare RealtimeKit,build,Supporting services: Voice and video,https://developers.cloudflare.com/realtime/realtimekit/
+stream-video,Stream Video,build,Supporting services: Voice and video,https://getstream.io/video/
+videosdk,VideoSDK,build,Supporting services: Voice and video,https://www.videosdk.live
+whereby-embedded,Whereby Embedded,build,Supporting services: Voice and video,https://whereby.com/information/embedded
+vonage-video-api,Vonage Video API,build,Supporting services: Voice and video,https://www.vonage.com/communications-apis/video/
+amazon-chime-sdk,Amazon Chime SDK,build,Supporting services: Voice and video,https://aws.amazon.com/chime/chime-sdk/
+enablex,EnableX,build,Supporting services: Voice and video,https://www.enablex.io
+mediasoup,mediasoup,build,Supporting services: Voice and video,https://mediasoup.org
+bigbluebutton-build,BigBlueButton,build,Supporting services: Voice and video,https://bigbluebutton.org
+cloudinary,Cloudinary,build,Supporting services: Media and moderation,https://cloudinary.com
+mux,Mux,build,Supporting services: Media and moderation,https://www.mux.com
+imagekit,ImageKit,build,Supporting services: Media and moderation,https://imagekit.io
+uploadthing,UploadThing,build,Supporting services: Media and moderation,https://uploadthing.com
+uploadcare,Uploadcare,build,Supporting services: Media and moderation,https://uploadcare.com
+hive-moderation,Hive Moderation,build,Supporting services: Media and moderation,https://thehive.ai
+openai-moderation-api,OpenAI Moderation API,build,Supporting services: Media and moderation,https://platform.openai.com/docs/guides/moderation
+perspective-api,Perspective API,build,Supporting services: Media and moderation,https://perspectiveapi.com
+sightengine,Sightengine,build,Supporting services: Media and moderation,https://www.sightengine.com
+stream-moderation,Stream Moderation,build,Supporting services: Media and moderation,https://getstream.io/moderation/
+checkstep,Checkstep,build,Supporting services: Media and moderation,https://www.checkstep.com
+algolia,Algolia,build,Supporting services: Search,https://www.algolia.com
+meilisearch,Meilisearch,build,Supporting services: Search,https://www.meilisearch.com
+typesense,Typesense,build,Supporting services: Search,https://typesense.org
+elasticsearch,Elasticsearch,build,Supporting services: Search,https://www.elastic.co
+opensearch,OpenSearch,build,Supporting services: Search,https://opensearch.org
+orama,Orama,build,Supporting services: Search,https://orama.com
+react-native,React Native,build,App frameworks,https://reactnative.dev
+expo,Expo,build,App frameworks,https://expo.dev
+flutter,Flutter,build,App frameworks,https://flutter.dev
+kotlin-multiplatform,Kotlin Multiplatform,build,App frameworks,https://kotlinlang.org/multiplatform/
+compose-multiplatform,Compose Multiplatform,build,App frameworks,https://kotlinlang.org/compose-multiplatform/
+net-maui,.NET MAUI,build,App frameworks,https://dotnet.microsoft.com/en-us/apps/maui
+uno-platform,Uno Platform,build,App frameworks,https://platform.uno
+avalonia,Avalonia,build,App frameworks,https://avaloniaui.net
+ionic,Ionic,build,App frameworks,https://ionicframework.com
+capacitor,Capacitor,build,App frameworks,https://capacitorjs.com
+apache-cordova,Apache Cordova,build,App frameworks,https://cordova.apache.org
+nativescript,NativeScript,build,App frameworks,https://nativescript.org
+tauri,Tauri,build,App frameworks,https://tauri.app
+lynx,Lynx,build,App frameworks,https://lynxjs.org
+skip,Skip,build,App frameworks,https://skip.dev
+next-js,Next.js,build,App frameworks,https://nextjs.org
+react-router,React Router,build,App frameworks,https://reactrouter.com
+tanstack-start,TanStack Start,build,App frameworks,https://tanstack.com/start
+sveltekit,SvelteKit,build,App frameworks,https://svelte.dev
+nuxt,Nuxt,build,App frameworks,https://nuxt.com
+electron,Electron,build,App frameworks,https://www.electronjs.org
+tamagui,Tamagui,build,App frameworks,https://tamagui.dev
+one,One,build,App frameworks,https://onestack.dev
+solito,Solito,build,App frameworks,https://solito.dev
+quasar,Quasar,build,App frameworks,https://quasar.dev
+framework7,Framework7,build,App frameworks,https://framework7.io
+flet,Flet,build,App frameworks,https://flet.dev
+progressive-web-app,Progressive Web App,build,App frameworks,
+flutterflow,FlutterFlow,build,Low-code and AI app builders,https://flutterflow.io
+dreamflow,Dreamflow,build,Low-code and AI app builders,https://dreamflow.app
+bubble,Bubble,build,Low-code and AI app builders,https://bubble.io
+adalo,Adalo,build,Low-code and AI app builders,https://www.adalo.com
+glide,Glide,build,Low-code and AI app builders,https://www.glideapps.com
+draftbit,Draftbit,build,Low-code and AI app builders,https://draftbit.com
+bravo-studio,Bravo Studio,build,Low-code and AI app builders,https://www.bravostudio.app
+thunkable,Thunkable,build,Low-code and AI app builders,https://thunkable.com
+softr,Softr,build,Low-code and AI app builders,https://www.softr.io
+weweb,WeWeb,build,Low-code and AI app builders,https://www.weweb.io
+appsheet,AppSheet,build,Low-code and AI app builders,https://about.appsheet.com/home/
+kodular,Kodular,build,Low-code and AI app builders,https://www.kodular.io
+sap-build-apps,SAP Build Apps,build,Low-code and AI app builders,https://www.appgyver.com
+lovable,Lovable,build,Low-code and AI app builders,https://lovable.dev
+bolt,Bolt,build,Low-code and AI app builders,https://bolt.new
+v0,v0,build,Low-code and AI app builders,https://v0.app
+replit,Replit,build,Low-code and AI app builders,https://replit.com
+rork,Rork,build,Low-code and AI app builders,https://rork.com
+a0-dev,a0.dev,build,Low-code and AI app builders,https://a0.dev
+anything,Anything,build,Low-code and AI app builders,https://www.anything.com
+base44,Base44,build,Low-code and AI app builders,https://base44.com
+emergent,Emergent,build,Low-code and AI app builders,https://emergent.sh
+claude-code,Claude Code,build,Low-code and AI app builders,https://claude.com/product/claude-code
+cursor,Cursor,build,Low-code and AI app builders,https://cursor.com
+supabase-slack-clone-example,Supabase Slack clone example,build,Starter kits and reference apps to fork,https://github.com/supabase/supabase/tree/master/examples/slack-clone
+supabase-realtime-chat-component,Supabase Realtime Chat component,build,Starter kits and reference apps to fork,https://supabase.com/ui/docs/nextjs/realtime-chat
+convex-templates,Convex templates,build,Starter kits and reference apps to fork,https://www.convex.dev/templates
+convex-demos,Convex demos,build,Starter kits and reference apps to fork,https://github.com/get-convex/convex-demos
+openteam,OpenTeam,build,Starter kits and reference apps to fork,https://github.com/NoQuarterTeam/openteam
+hofa1997-chat-app,HoFa1997 chat-app,build,Starter kits and reference apps to fork,https://github.com/HoFa1997/chat-app
+stream-slack-clone-for-react-native,Stream Slack clone for React Native,build,Starter kits and reference apps to fork,https://github.com/GetStream/slack-clone-react-native
+stream-slack-clone-tutorial,Stream Slack clone tutorial,build,Starter kits and reference apps to fork,https://getstream.io/blog/slack-clone-with-stream-chat-part-1/
+campfire-source,Campfire source,build,Starter kits and reference apps to fork,https://github.com/basecamp/once-campfire
+zulip-server,Zulip server,build,Starter kits and reference apps to fork,https://github.com/zulip/zulip
+zulip-flutter-mobile-app,Zulip Flutter mobile app,build,Starter kits and reference apps to fork,https://github.com/zulip/zulip-flutter
+mattermost-server,Mattermost server,build,Starter kits and reference apps to fork,https://github.com/mattermost/mattermost
+mattermost-mobile,Mattermost Mobile,build,Starter kits and reference apps to fork,https://github.com/mattermost/mattermost-mobile
+rocket-chat-server,Rocket.Chat server,build,Starter kits and reference apps to fork,https://github.com/RocketChat/Rocket.Chat
+rocket-chat-react-native,Rocket.Chat React Native,build,Starter kits and reference apps to fork,https://github.com/RocketChat/Rocket.Chat.ReactNative
+element-web,Element Web,build,Starter kits and reference apps to fork,https://github.com/element-hq/element-web
+stoat-source,Stoat source,build,Starter kits and reference apps to fork,https://github.com/stoatchat
+spacebar-source,Spacebar source,build,Starter kits and reference apps to fork,https://github.com/spacebarchat
+huly-platform-source,Huly Platform source,build,Starter kits and reference apps to fork,https://github.com/hcengineering/platform
+chatwoot,Chatwoot,build,Starter kits and reference apps to fork,https://github.com/chatwoot/chatwoot

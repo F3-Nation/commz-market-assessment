@@ -13,6 +13,7 @@ Each round applies written cutoff criteria to every option still in consideratio
 | Round | Status | Options entering | Cut | Remaining |
 |---|---|---|---|---|
 | [0. Research](rounds/00-research.md) | complete | 871 | 33 | 838 |
+| [1. Hard requirements](rounds/01-hard-requirements.md) | draft | 838 | 0 | 838 |
 
 ## Still in consideration, by track
 

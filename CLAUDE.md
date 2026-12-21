@@ -112,7 +112,7 @@ The `build` track mixes chat engines with parts. In the hard-requirements round 
   SDKs and APIs", and any other `build` row that is itself a complete chat service or server,
   meaning it stores and delivers channel messages (for example `tinode-build` or
   `mattermost-server`). List the chosen ids in the round's `README.md`.
-- **App frameworks** are checked against C16 only, and only once the user has agreed C16.
+- **App frameworks** are checked against C16 only.
 - **Everything else is a part.** Give it `keep` with the reason "building block; judged as part of
   a build approach", cutting it only if it is discontinued.
 
