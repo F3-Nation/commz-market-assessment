@@ -1,6 +1,6 @@
 # Current state
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Where things stand
 
@@ -17,8 +17,8 @@ Last updated: 2026-12-20
 
 ## Next step
 
-Review the first-pass draft in `criteria.md` with the user: fill in the blank Facts (member
-count, peak users, regions, budget, volunteer capacity, data requirements, date) and agree or
+Review the first-pass draft in `criteria.md` with the user: fill in the blank Facts (budget,
+volunteer capacity, data requirements) and agree or
 change each hard requirement. The user also plans to show how the Slackbot is used in a live
 Slack workspace, which may refine C9 to C11. Do not start round 1 until the hard requirements
 are agreed.
@@ -74,3 +74,4 @@ None.
 - 2026-12-20: Measured F3's size and growth from read-only production database queries and estimated message volume from the DOCO Slack workspace; added to Facts in `criteria.md`.
 - 2026-12-20: Added a second region (Front Range) to the message-volume sample; estimate is about 10,000 messages and 10,000 reactions a day, up to 20,000 each.
 - 2026-12-20: Added `parity.md` (Slack and Band feature checklist) and weighted criterion W1 for parity; build now publishes it.
+- 2026-12-21: Removed the deadline question from Facts at the user's direction; timing will come from a later "1.0 release plan" for leadership.

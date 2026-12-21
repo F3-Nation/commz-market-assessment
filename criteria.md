@@ -48,7 +48,7 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | Annual budget ceiling for the Commz engine (licence or hosting plus running costs)? | |
 | How much volunteer time is available to run and upgrade a self-hosted server? | |
 | Any data ownership, export or data-location requirements? | |
-| When must the engine be ready? Convergence milestone M2 (Commz in testing) needs it first. | |
+| Is there a deadline? | No (user, 2026-12-21). The team is all volunteers and does not commit to dates. Later, F3 leadership will be offered a "1.0 release plan" with a timeline estimate, and can approve it or remove content to shorten it. Do not cut or score an option on a delivery date; do record build effort, which feeds that estimate. |
 
 ### Size of F3
 
