@@ -1,8 +1,7 @@
 # Slack and Band parity checklist
 
-**Status: under review by the user (2026-12-21).** Priorities and target releases are proposals until
-the user says the list is final. Decided so far: message search (P18) is a Must for 1.0, custom emoji
-(P6) is Later, and the features listed as withdrawn under "The checklist" are not criteria.
+**Status: priorities and target releases agreed by the user on 2026-12-21.** The regional advisory
+group has not reviewed them.
 
 Regions choose whether to move to Convergence or keep the Slack or Band setup they have. A region
 is more likely to move if Convergence does what its members already rely on. This checklist lists
@@ -52,7 +51,7 @@ calendar and HCs in the Map/Cal tab). Record them, but they do not count for or 
 
 ## Priority
 
-Proposed; the user is reviewing them. Ideally the regional advisory group will check them too.
+Agreed by the user on 2026-12-21. Ideally the regional advisory group will check them too.
 
 - **Must:** regions are unlikely to move without it.
 - **Important:** noticeably missed; a region might delay moving.

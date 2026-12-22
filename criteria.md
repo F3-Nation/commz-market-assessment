@@ -40,7 +40,7 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | Which regions are in scope? | Regions on Slack today and regions on Band or no chat tool. Slack regions move over one way, with no sync bridge. |
 | Does Slack history need to be migrated? | No, and it is not a criterion (user, 2026-12-21). The Convergence plan lists importing Slack exports as an optional later item (M5), but no option is judged on it. Workout, Q and badge history already lives in F3's database and carries over. |
 | Which messaging features does launch need? | Region channels, AO channels, workout preblast and backblast threads, one-to-one and group direct messages, reactions, mentions, image uploads, announcements, unread counts and push. Org-level rooms (Area to Nation) and following other regions come at nationwide launch (M4). |
-| Which features are still undecided? | Every feature in `parity.md` has a proposed priority and target release, which the user is reviewing. |
+| Which features are still undecided? | None. The user agreed a priority and target release for every feature in `parity.md` on 2026-12-21. |
 | Are there separate test and live environments? | Required. Staging must be fully separate so test messages never reach real members. |
 | When is the busiest time? | Around 5:30 to 6:30 AM local time nationwide, when workouts start and backblasts are posted. |
 | How many members need accounts, now and in three years? | About 25,000 men posted at least once in the last 90 days (November 2026); about 107,000 people are linked to F3 Slack accounts and 115,000 user records exist. Plan for 25,000 to 30,000 monthly active members and up to 150,000 accounts in three years. See "Size of F3" below. |
