@@ -304,10 +304,10 @@ F3 leadership.
 
 9. The user chooses from a side-by-side comparison, without scores or weights. The session recommends finalists
    and explains why.
-10. Finalists get a hands-on test: a small sample chat in F3's kind of app that posts a backblast with a button,
-    edits it, replies in a thread, searches, and gets a phone alert. Finalists F3 would run itself also get a load
-    test: 30,000 members in one channel with 4,000 connected, then the W4 sizes. The user approves the plan and any
-    cost first.
+10. Finalists are checked from documentation, published results and organizations already using them at a similar
+    size. For finalists F3 would run itself, the session may also try a small copy of the server on one computer,
+    with the user's OK. No app, phone alert or load test is needed in round 3. The recommendation says what is
+    still unproven, and those tests happen after leadership chooses, before regions move over.
 11. Anything that could cut an option or decide a finalist is confirmed at the source by a second reviewer.
 
 **Order of work:** Zulip, Discourse and Matrix first, because they do not depend on vendor replies.

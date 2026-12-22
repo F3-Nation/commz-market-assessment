@@ -72,6 +72,9 @@ The plan is:
 - To check in round 3: whether F3's server can set, for each member, which channels send alerts (P59). All 12
   products left have per-channel settings, but whether F3's server can set them is not confirmed.
 
+- Round 2's notes ask for load tests of self-hosted options. Under round 3 rule 10 those happen after leadership
+  chooses, not in round 3. F3 has no app yet to test with.
+
 ## Late additions
 
 None.
