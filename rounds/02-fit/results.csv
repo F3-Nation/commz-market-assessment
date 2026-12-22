@@ -13,8 +13,8 @@ symphony,Symphony,,,,,
 armortext,ArmorText,cut,C19,"Not enough public information. Only marketing pages describe the integration gateway; no API reference, help site or code library was found.",https://armortext.com/secure-gateway/,2026-12-21
 olvid,Olvid,cut,C19,"Not enough public information. The API is well documented and one service can hold several profiles, but it is sold as a paid bot option. No page says whether it may, or can, host 30,000 members.",https://olvid.io/faq/olvid-bots/,2026-12-21
 citadel-team,Citadel Team,cut,C19,"Not enough public information. The help center says outside services can connect through its APIs but gives no details, only a support address. Its server answers standard Matrix requests, but permitted use is not stated.",https://support.citadel.team/kb/guide/en/is-it-possible-to-connect-an-external-application-to-citadel-WY0kpHVJu4/Steps/33781,2026-12-21
-rainbow,Rainbow,,,,,
-infomaniak-kchat,Infomaniak kChat,,,,,
+rainbow,Rainbow,cut,C17,"Rainbow's current feature list (October 2026) caps a group chat at 300 people on its largest plans. F3 needs one channel that can hold 30,000.",https://help.openrainbow.com/hc/en-us/articles/20572471983506-Browse-the-Features-List,2026-12-21
+infomaniak-kchat,Infomaniak kChat,cut,C20,"The largest plan allows at most 1,000 public and 1,000 private channels. F3 needs about 5,900, one for each AO and region, and no way to raise the limit is described.",https://www.infomaniak.com/en/support/faq/2732/create-and-manage-chat-channels-in-kchat,2026-12-21
 beekeeper,Beekeeper,,,,,
 microsoft-viva-engage,Microsoft Viva Engage,cut,C10,"Microsoft's list of all supported calls can post and delete messages but has no way to edit one, and says calls not listed are unsupported.",https://learn.microsoft.com/en-us/rest/api/yammer/yammer-core-apis,2026-12-21
 mangoapps,MangoApps,,,,,
@@ -28,7 +28,7 @@ keephub,Keephub,cut,C19,"Not enough public information. The site claims full API
 lark,Lark,,,,,
 feishu,Feishu,,,,,
 wecom,WeCom,cut,C17,"Groups that F3's server can create through the API hold at most 2,000 members.",http://web.archive.org/web/20260713160646/https://developer.work.weixin.qq.com/document/path/90245,2026-12-21
-swit,Swit,,,,,
+swit,Swit,cut,C10,"Swit's own API reference lets F3's server create and delete a channel message but has no call to edit one. Only direct and group chats have an edit call, and those cannot stand in for channels: there is no call to remove a member and no new-message notice for them.",https://devdocs.swit.io/docs/core1/ref,2026-12-21
 wimi,Wimi,,,,,
 whaller,Whaller,,,,,
 pachca,Pachca,,,,,
@@ -57,7 +57,7 @@ zulip,Zulip,,,,,
 chatto,Chatto,,,,,
 nextcloud-talk,Nextcloud Talk,,,,,
 raven,Raven,,,,,
-huly,Huly,,,,,
+huly,Huly,cut,C1,"Its own page says the code is frozen and no longer actively maintained, and that the hosted service has shut down.",https://github.com/hcengineering/platform/blob/HEAD/README.md,2026-12-21
 intabia-fusion,Intabia Fusion,,,,,
 macro,Macro,,,,,
 buzz,Buzz,,,,,
@@ -78,8 +78,8 @@ nerimity,Nerimity,,,,,
 sharkord,Sharkord,,,,,
 haven,Haven,,,,,
 dcts,DCTS,,,,,
-strafe,Strafe,,,,,
-daccord,Daccord,,,,,
+strafe,Strafe,cut,C15,"Apart from private groups of up to 50 people, every channel sits inside a separate space, and the source code fixes a space at 500 channels. F3 needs about 5,900, so it cannot fit in one space.",https://github.com/StrafeChat/equinox/blob/HEAD/internal/modules/spaces/service_roles.go,2026-12-21
+daccord,Daccord,cut,C5,"The server F3 would have to run has no licence. Its README points to a licence file that does not exist, and the project's own table lists no licence for it, so nothing gives F3 the right to use it.",https://github.com/DaccordProject/accordserver,2026-12-21
 backspace,Backspace,,,,,
 gryt,Gryt,,,,,
 outpost-chat,Outpost Chat,,,,,
@@ -340,4 +340,4 @@ rocket-chat-react-native,Rocket.Chat React Native,keep,,building block; judged a
 element-web,Element Web,keep,,building block; judged as part of a build approach,,2026-12-21
 stoat-source,Stoat source,,,,,
 spacebar-source,Spacebar source,,,,,
-huly-platform-source,Huly Platform source,,,,,
+huly-platform-source,Huly Platform source,cut,C1,"Its own page says the code is frozen and no longer actively maintained, and that the hosted service has shut down.",https://github.com/hcengineering/platform/blob/HEAD/README.md,2026-12-21

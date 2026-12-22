@@ -10,9 +10,9 @@ Last updated: 2026-12-21
 - **Round 1 (hard requirements) is complete.** The user approved it on 2026-12-21, including the six
   rule readings in its `README.md`. 496 options cut, 342 kept: 148 products and chat engines, and
   194 building blocks and app frameworks. Applied to `data/options.csv`.
-- **Round 2 (fit) is in progress** on branch `round-02-fit`, with a draft pull request. Step 1 (message
-  search and the second look at unverified options) is done: 38 cut, 110 left to score. Nothing has been
-  applied to `data/options.csv`.
+- **Round 2 (fit) is in progress** on branch `round-02-fit`, with a draft pull request. Both steps are
+  done: 45 listings cut, and 85 products (103 listings) scored and ranked. The user has not yet chosen
+  which go to round 3. Nothing has been applied to `data/options.csv`.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
@@ -27,10 +27,10 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Score the 110 options with a blank `decision` in `rounds/02-fit/results.csv` against every Must and
-Important feature in `parity.md`, following "Round 2 rules" in `criteria.md`. Score each product with
-two ids once. Then add building on F3's own systems, cost (W2), effort (W3) and data ownership (C14), and
-bring the user the ranked table.
+**The user chooses which options go to round 3** (about 8 to 12) from the ranked tables in
+`rounds/02-fit/README.md`, "Step 2". A suggested list of nine is there. Then record the choice in
+`rounds/02-fit/results.csv` (every blank `decision`, following the "Round 2 rules" in `criteria.md`), ask the
+user to approve the round, and only then set `Status: approved` and run `apply` and `build`.
 
 The plan (round 2 is agreed; the later steps are not yet) is:
 
@@ -41,8 +41,9 @@ The plan (round 2 is agreed; the later steps are not yet) is:
 
 ## Open questions for the user
 
-- Review the data ownership (C14) flags on Stream Chat and CometChat, and decide whether C14 becomes
-  a knockout.
+- Review the 13 data ownership (C14) flags listed in `rounds/02-fit/README.md`, including Stream Chat,
+  CometChat and Sendbird, and decide whether C14 becomes a knockout.
+- Decide whether vendors may be contacted for written quotes (Sendbird, TalkJS, Mattermost, Rocket.Chat).
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -50,7 +51,8 @@ The plan (round 2 is agreed; the later steps are not yet) is:
 
 - 31 options have `link_check` set to `not-confirmed`: the link did not load on 2026-12-19 or
   no official site was found. Confirm these before relying on them.
-- Options have been checked against the hard requirements only, not yet for parity, cost or effort.
+- Parity, cost, upkeep and data ownership are recorded for the 85 products left in round 2
+  (`rounds/02-fit/scored-options.csv`). Work days are planning estimates for comparison, not a schedule.
 - Known gaps in the research are listed in `rounds/00-research/README.md`.
 
 ## Late additions
@@ -82,3 +84,4 @@ None.
 - 2026-12-21: The user moved message search to 1.0 as a hard requirement (C18; search built by F3 counts), set custom emoji to Later, and dropped collecting dues (P28), no-code workflows (P43), AI summaries (P44) and Slack history import (P52). They then agreed the rest of `parity.md`. No assessment work.
 - 2026-12-21: The user agreed the round 2 rules, recorded in `criteria.md` with C19 and C20. Round 2 not created yet.
 - 2026-12-21: Created round 2 and finished step 1. Message search cut nothing; the second look cut 38 of 49 unverified options.
+- 2026-12-21: Scored the remaining products on 37 features, cut six more, and added cost, upkeep and data ownership. 85 products are ranked; awaiting the user's choice for round 3.
