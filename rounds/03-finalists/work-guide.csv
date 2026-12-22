@@ -1,0 +1,20 @@
+part,choice,days,meaning
+features,S,3,Each 1.0 feature at level B or F with effort S in rounds/02-fit/scoring-guide.csv
+features,M,15,Each 1.0 feature at level B or F with effort M
+features,L,60,Each 1.0 feature at level B or F with effort L
+screens,kit,30,"Maintained ready-made chat screens for React Native; F3 adapts the look and fills gaps"
+screens,partial,60,"Some ready-made screens for React Native, or a kit that needs major gaps filled"
+screens,library,120,"No screens, but a maintained client library that runs in React Native and handles live updates, storage and sending"
+screens,api,180,"No screens and no such library; F3 works from the server's API"
+sign-in,easy,3,F3's server can sign a member in with a token or by F3's own OAuth or OIDC sign-in
+sign-in,hard,15,Needs a custom bridge or a plugin
+membership,easy,3,F3's server can create channels and add or remove members with documented calls
+membership,hard,15,Needs a workaround or a plugin
+posts,easy,3,F3's server can post and edit messages that carry F3's own data for buttons
+posts,hard,15,No custom data or buttons; F3 needs a workaround
+push,easy,3,The engine sends push through F3's own Apple and Google keys and F3 can set who gets it
+push,medium,15,F3 runs a gateway or sends push itself from new-message events that include who should be alerted
+push,hard,30,F3 must work out who to alert and send every push itself
+setup,vendor,3,The vendor runs the servers
+setup,medium,15,One or two servers to set up for staging and production
+setup,high,30,Several services or a cluster to set up for staging and production

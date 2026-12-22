@@ -27,13 +27,15 @@ Last updated: 2026-12-22
   notifications set by F3 for each member) as a Must for 1.0, which makes 55 features. Members' own per-channel
   settings (P19) stay Later. Rounds 1 and 2 were not reopened.
 - **The round 3 rules are agreed (2026-12-22):** see "Round 3 rules" and W4 (room for sudden growth) in
-  `criteria.md`. Round 3 has not been created yet.
+  `criteria.md`. Round 3 is in progress on branch `round-03-finalists`
+  with a draft pull request.
 
 ## Next step
 
-**Create round 3 and start the write-ups.** On a new branch from the latest `main`, run
-`python3 scripts/assess.py new-round finalists`, fill in the round's `README.md` from "Round 3 rules" in
-`criteria.md`, and write up Zulip, Discourse and Matrix first. They do not depend on vendor replies.
+**Finish the round 3 write-ups.** `rounds/03-finalists/README.md` shows which entries are done. Write each one from
+`assessments/_template.md`, estimate work from `rounds/03-finalists/work-guide.csv`, and have a second reviewer
+check the key facts. Zulip, Discourse and Matrix come first; the other six wait for vendor replies, which the
+user passes on.
 
 Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
 Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
@@ -109,3 +111,4 @@ None.
 - 2026-12-21: The user approved round 2. Applied it to the master list.
 - 2026-12-21: Drafted vendor questions for the user to review. Nothing sent.
 - 2026-12-22: Recorded the agreed round 3 rules, W4 (sudden growth) and P59 (notification defaults set by F3). The user agreed not to re-run rounds 1 or 2.
+- 2026-12-22: Created round 3 with its rules, work guide and write-up template. Started Zulip, Discourse and Matrix.
