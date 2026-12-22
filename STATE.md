@@ -23,8 +23,9 @@ Last updated: 2026-12-22
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
 - **The parity list is agreed (2026-12-21):** `parity.md` has features with priorities and target
-  releases, for weighted criterion W1. On 2026-12-22 the user moved P19 (notification settings per channel) to
-  1.0 and added P59 (starting notification settings), which makes 55 features. Rounds 1 and 2 were not reopened.
+  releases, for weighted criterion W1. On 2026-12-22 the user added P59 (default
+  notifications set by F3 for each member) as a Must for 1.0, which makes 55 features. Members' own per-channel
+  settings (P19) stay Later. Rounds 1 and 2 were not reopened.
 - **The round 3 rules are agreed (2026-12-22):** see "Round 3 rules" and W4 (room for sudden growth) in
   `criteria.md`. Round 3 has not been created yet.
 
@@ -68,8 +69,8 @@ The plan is:
   (50 on the plan above). At F3's size that is about 625,000 messages, or roughly two months.
   Source: https://www.cometchat.com/pricing, read 2026-12-21.
 
-- To check in round 3: whether F3's server can set each member's notification settings in each product (P59).
-  All 12 products left have per-channel settings (P19).
+- To check in round 3: whether F3's server can set, for each member, which channels send alerts (P59). All 12
+  products left have per-channel settings, but whether F3's server can set them is not confirmed.
 
 ## Late additions
 
@@ -104,4 +105,4 @@ None.
 - 2026-12-21: The user chose the suggested nine for round 3, with the reasonable Matrix servers compared as one entry. Recorded a decision and reason for every option; awaiting approval of the round.
 - 2026-12-21: The user approved round 2. Applied it to the master list.
 - 2026-12-21: Drafted vendor questions for the user to review. Nothing sent.
-- 2026-12-22: Recorded the agreed round 3 rules, W4 (sudden growth), P19 in 1.0 and P59 (notification defaults). The user agreed not to re-run rounds 1 or 2.
+- 2026-12-22: Recorded the agreed round 3 rules, W4 (sudden growth) and P59 (notification defaults set by F3). The user agreed not to re-run rounds 1 or 2.
