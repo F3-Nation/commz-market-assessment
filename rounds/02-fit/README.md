@@ -1,8 +1,8 @@
 # Round 2: fit with what regions use today
 
-Status: draft
+Status: approved
 
-Approved by: (name and date, filled in when the user approves)
+Approved by: BigGillyStyle, 2026-12-21
 
 ## Goal
 
@@ -50,7 +50,7 @@ second look covers the other 49.
 ## Results summary
 
 Scoring is finished. **148 products and chat engines entered; 45 listings are cut and 85 products (103 listings, because some are
-listed twice) remain.** The user then chose nine entries (12 products) for round 3. Nothing is final until the user approves the round.
+listed twice) remain.** The user then chose nine entries (12 products) for round 3. The user approved the round on 2026-12-21.
 
 ### Step 1: message search and second look
 

@@ -10,9 +10,9 @@ Last updated: 2026-12-21
 - **Round 1 (hard requirements) is complete.** The user approved it on 2026-12-21, including the six
   rule readings in its `README.md`. 496 options cut, 342 kept: 148 products and chat engines, and
   194 building blocks and app frameworks. Applied to `data/options.csv`.
-- **Round 2 (fit) is in progress** on branch `round-02-fit`, with a draft pull request. Both steps are
-  done: 45 listings cut, and 85 products (103 listings) scored and ranked. The user chose nine
-  entries (12 products) for round 3 but has not yet approved the round. Nothing has been applied to `data/options.csv`.
+- **Round 2 (fit) is complete.** The user approved it on 2026-12-21. 126 options cut, 216 kept: 12 products
+  (22 listings, because some are listed more than once) and 194 building blocks and app frameworks. Applied
+  to `data/options.csv`.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
@@ -27,18 +27,19 @@ Last updated: 2026-12-21
 
 ## Next step
 
-**The user approves round 2.** Every option has a decision in `rounds/02-fit/results.csv`: 216 kept (22
-listings of the 12 chosen products, and 194 building blocks) and 126 cut. After a clear yes, set
-`Status: approved` with who and when in `rounds/02-fit/README.md`, run `python3 scripts/assess.py apply 02`,
-then `build`, and update pull request 7 for the user to merge.
+**Agree with the user how round 3 (deep assessment) will work, before creating it.** Settle what each
+write-up must answer, whether vendors may be contacted for quotes, whether to run load tests, and how
+the short list for leadership will be picked. Then run `python3 scripts/assess.py new-round <slug>` on a new
+branch from the latest `main`.
 
-Then plan round 3 with the user. The nine entries are Stream Chat, CometChat, Sendbird Chat, TalkJS,
-Mattermost, Rocket.Chat, Zulip, Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared
-as one entry).
+Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
+Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
+chat (`assessments/build-f3-native.md`) is the comparison point. What round 3 must settle for each is in
+`rounds/02-fit/README.md`, "Step 3".
 
-The plan (round 2 is agreed; the later steps are not yet) is:
+The plan (the later steps are not agreed yet) is:
 
-1. **Round 2, fit.** Narrow the 148 to about 8 to 12, following the agreed rules.
+1. **Round 2, fit.** Done.
 2. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
    at F3's scale, and pick the short list for leadership.
 3. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
@@ -90,3 +91,4 @@ None.
 - 2026-12-21: Created round 2 and finished step 1. Message search cut nothing; the second look cut 38 of 49 unverified options.
 - 2026-12-21: Scored the remaining products on 37 features, cut six more, and added cost, upkeep and data ownership. 85 products are ranked; awaiting the user's choice for round 3.
 - 2026-12-21: The user chose the suggested nine for round 3, with the reasonable Matrix servers compared as one entry. Recorded a decision and reason for every option; awaiting approval of the round.
+- 2026-12-21: The user approved round 2. Applied it to the master list.
