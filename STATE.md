@@ -6,42 +6,38 @@ Last updated: 2026-12-21
 
 - **Round 0 (research) is complete.** 871 options were catalogued: 344 commercial, 222 open
   source, 272 build-it-yourself building blocks, and 33 that had already been discontinued.
-  838 remain in consideration.
-- No trimming round has started.
+  838 entered round 1.
+- **Round 1 (hard requirements) is complete.** The user approved it on 2026-12-21, including the six
+  rule readings in its `README.md`. 496 options cut, 342 kept: 148 products and chat engines, and
+  194 building blocks and app frameworks. Applied to `data/options.csv`.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- **The hard requirements are agreed (2026-12-21):** C1 to C15 in `criteria.md`, with C2 and C6
+- **The hard requirements are agreed (2026-12-21):** C1 to C17 in `criteria.md`, with C2 and C6
   withdrawn. C14 (data ownership) is flagged for the user, never cut on.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
 - `parity.md` (draft) lists 58 features with draft priorities and target releases, for weighted
-  criterion W1. The user is reviewing the priorities. Round 1 does not need them.
+  criterion W1. The user is reviewing the priorities. Round 2 needs them.
 
 ## Next step
 
-Once the pull request that agreed the requirements is merged, start round 1 on a new branch from
-`main`: `python3 scripts/assess.py new-round hard-requirements`. Write its `README.md` first
-(cutoff criteria, method, and which `build` rows count as chat engines) and get the user's
-agreement, including a yes or no on C16, before assessing anything.
+Get the user's review of the draft priorities and target releases in `parity.md`, then agree round 2's
+weights and cutoff with them before creating the round. Start from "Notes for the next round" in
+`rounds/01-hard-requirements/README.md`.
 
-Expect C7 ("can sit behind F3's own app") to cut most of the commercial track, since most of
-those products work only through their own apps.
+The suggested plan (not yet agreed with the user) is:
 
-After that, the suggested plan (not yet agreed with the user) is:
-
-1. **Round 1, hard requirements.** Cut anything that fails a must-have or is abandoned. Expect
-   this to remove most of the list.
-2. **Round 2, fit.** Score the survivors on parity (W1) and record cost (W2) and effort to run
+1. **Round 2, fit.** Score the survivors on parity (W1) and record cost (W2) and effort to run
    (W3) for the user to review; cut the weak ones.
-3. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
+2. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
    at F3's scale, and pick the short list for leadership.
-4. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
+3. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
 
 ## Open questions for the user
 
-- Agree C16, which would cut the app frameworks that do not work with Expo? The 28 app frameworks
-  are kept until it is agreed.
+- Review the data ownership (C14) flags on Stream Chat and CometChat, and decide whether C14 becomes
+  a knockout.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -49,9 +45,7 @@ After that, the suggested plan (not yet agreed with the user) is:
 
 - 31 options have `link_check` set to `not-confirmed`: the link did not load on 2026-12-19 or
   no official site was found. Confirm these before relying on them.
-- Links were checked only for loading. No option has been assessed for features, cost or fit.
-- Many association, church and sports tools in the commercial track may offer only
-  announcements or forums, not real chat.
+- Options have been checked against the hard requirements only, not yet for parity, cost or effort.
 - Known gaps in the research are listed in `rounds/00-research/README.md`.
 
 ## Late additions
@@ -76,3 +70,7 @@ None.
 - 2026-12-21: Added the F3 tech leads' requests: C15 (channels not locked to one group), changes to C3, C9, C11 and C12, target releases and P53 to P58 in `parity.md`. Traced in `criteria.md`.
 - 2026-12-21: The user agreed all open hard requirements. Raised a new question about how round 1 treats the `build` track.
 - 2026-12-21: The user decided that chat engines in the `build` track are assessed one by one in round 1 (rule in `CLAUDE.md`). Proposed C16.
+- 2026-12-21: The user agreed C16. Created round 1 with its cutoff criteria and method; nothing assessed yet.
+- 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
+- 2026-12-21: The user required that one channel can hold all of F3's members. Added C17, tested at 30,000 active members (the user's choice), and cut four options on it.
+- 2026-12-21: The user approved round 1. Applied it to the master list.
