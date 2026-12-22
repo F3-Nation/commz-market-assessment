@@ -4,7 +4,7 @@
 
 F3 Nation is assessing options to replace Slack for member messaging: buying a commercial product, adopting open source software, or building our own.
 
-**871 options researched. 216 still in consideration.** Last updated 2026-12-21.
+**871 options researched. 216 still in consideration.** Last updated 2026-12-22.
 
 ## The funnel
 

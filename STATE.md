@@ -1,6 +1,6 @@
 # Current state
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Where things stand
 
@@ -22,35 +22,37 @@ Last updated: 2026-12-21
   cutoffs.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
-- **The parity list is agreed (2026-12-21):** `parity.md` has 54 features with priorities and target
-  releases, for weighted criterion W1.
+- **The parity list is agreed (2026-12-21):** `parity.md` has features with priorities and target
+  releases, for weighted criterion W1. On 2026-12-22 the user moved P19 (notification settings per channel) to
+  1.0 and added P59 (starting notification settings), which makes 55 features. Rounds 1 and 2 were not reopened.
+- **The round 3 rules are agreed (2026-12-22):** see "Round 3 rules" and W4 (room for sudden growth) in
+  `criteria.md`. Round 3 has not been created yet.
 
 ## Next step
 
-**Agree with the user how round 3 (deep assessment) will work, before creating it.** Settle what each
-write-up must answer, whether vendors may be contacted for quotes, whether to run load tests, and how
-the short list for leadership will be picked. Then run `python3 scripts/assess.py new-round <slug>` on a new
-branch from the latest `main`.
+**Create round 3 and start the write-ups.** On a new branch from the latest `main`, run
+`python3 scripts/assess.py new-round finalists`, fill in the round's `README.md` from "Round 3 rules" in
+`criteria.md`, and write up Zulip, Discourse and Matrix first. They do not depend on vendor replies.
 
 Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
 Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
 chat (`assessments/build-f3-native.md`) is the comparison point. What round 3 must settle for each is in
 `rounds/02-fit/README.md`, "Step 3".
 
-The plan (the later steps are not agreed yet) is:
+The plan is:
 
 1. **Round 2, fit.** Done.
 2. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
-   at F3's scale, and pick the short list for leadership.
+   at F3's scale, and pick two or three finalists for leadership.
 3. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
 
 ## Open questions for the user
 
 - Review the 13 data ownership (C14) flags listed in `rounds/02-fit/README.md`, including Stream Chat,
   CometChat and Sendbird, and decide whether C14 becomes a knockout.
-- Vendor quotes: on 2026-12-21 the user asked for draft requests to Sendbird, TalkJS, Mattermost, Rocket.Chat,
-  Stream and CometChat. The drafts are with the user, outside this public repo. **Nothing has been sent;**
-  the user decides whether and how to send them.
+- Vendor questions were sent to Sendbird, TalkJS, Mattermost, Rocket.Chat, Stream and CometChat by 2026-12-22, by
+  F3's tech team. Replies go to F3, not to this repo; ask the user for them. Do not commit quotes here. They
+  were sent before W4 was added, so a question about sudden growth is held back as a possible follow-up.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -65,6 +67,9 @@ The plan (the later steps are not agreed yet) is:
 - To check in round 3: CometChat's Advanced plan searches only the newest messages, up to 25 per monthly user
   (50 on the plan above). At F3's size that is about 625,000 messages, or roughly two months.
   Source: https://www.cometchat.com/pricing, read 2026-12-21.
+
+- To check in round 3: whether F3's server can set each member's notification settings in each product (P59).
+  All 12 products left have per-channel settings (P19).
 
 ## Late additions
 
@@ -99,3 +104,4 @@ None.
 - 2026-12-21: The user chose the suggested nine for round 3, with the reasonable Matrix servers compared as one entry. Recorded a decision and reason for every option; awaiting approval of the round.
 - 2026-12-21: The user approved round 2. Applied it to the master list.
 - 2026-12-21: Drafted vendor questions for the user to review. Nothing sent.
+- 2026-12-22: Recorded the agreed round 3 rules, W4 (sudden growth), P19 in 1.0 and P59 (notification defaults). The user agreed not to re-run rounds 1 or 2.
