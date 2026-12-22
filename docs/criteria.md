@@ -1,7 +1,7 @@
 # Requirements and criteria
 
-**Status: hard requirements agreed by the user on 2026-12-21.** They can be used to cut options in
-round 1, except C14, which is flagged for the user and never cut on. The weighted criteria are
+**Status: hard requirements agreed by the user on 2026-12-21.** They can be used to cut options,
+except C14, which is flagged for the user and never cut on. The weighted criteria are
 still a draft.
 
 ## Scope: what this assessment chooses
@@ -38,9 +38,9 @@ Known facts come from the Convergence plan unless noted. Blank answers are still
 | Who would run it? | F3's volunteer tech team. No paid staff named. |
 | Which Slack plan do regions use? | Free, in every region and the nation (user, 2026-12-20): history visible for 90 days and deleted after a year, up to 10 apps. |
 | Which regions are in scope? | Regions on Slack today and regions on Band or no chat tool. Slack regions move over one way, with no sync bridge. |
-| Does Slack history need to be migrated? | Not for launch. Importing Slack exports is an optional later item (M5). Workout, Q and badge history already lives in F3's database and carries over. |
+| Does Slack history need to be migrated? | No, and it is not a criterion (user, 2026-12-21). The Convergence plan lists importing Slack exports as an optional later item (M5), but no option is judged on it. Workout, Q and badge history already lives in F3's database and carries over. |
 | Which messaging features does launch need? | Region channels, AO channels, workout preblast and backblast threads, one-to-one and group direct messages, reactions, mentions, image uploads, announcements, unread counts and push. Org-level rooms (Area to Nation) and following other regions come at nationwide launch (M4). |
-| Which features are still undecided? | Those marked "Not set" in `parity.md`, for example polls, pinned posts and photo albums. The F3 tech leads have placed rich text, video, search, bots and link previews; see "Requests from the F3 tech leads" below. |
+| Which features are still undecided? | None. The user agreed a priority and target release for every feature in `parity.md` on 2026-12-21. |
 | Are there separate test and live environments? | Required. Staging must be fully separate so test messages never reach real members. |
 | When is the busiest time? | Around 5:30 to 6:30 AM local time nationwide, when workouts start and backblasts are posted. |
 | How many members need accounts, now and in three years? | About 25,000 men posted at least once in the last 90 days (November 2026); about 107,000 people are linked to F3 Slack accounts and 115,000 user records exist. Plan for 25,000 to 30,000 monthly active members and up to 150,000 accounts in three years. See "Size of F3" below. |
@@ -220,6 +220,7 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C15 | **Channels are not locked to one group.** With one account, a member can be in channels belonging to one org at any level (AO to Nation), several orgs, or no org. An engine that shuts each channel inside a single team or workspace fails, unless all of F3 can work inside one. | Area-to-Nation channels are needed for 1.0. Interest channels and multi-region events come later, but the structure must allow them. | yes, 2026-12-21 |
 | C16 | **Fits Convergence's choice of Expo.** Applies only to the "App frameworks" category: the framework must be Expo, something Expo is built on, or usable with an Expo app (including as its later desktop wrapper). | Convergence has already chosen Expo, so competing frameworks are not needed. | yes, 2026-12-21 |
 | C17 | **One channel can hold all of F3's members.** A single channel can have every F3 member in it, with its normal features. "All" means 30,000 monthly active members, with 4,000 connected at once (user, 2026-12-21). | F3 needs to reach everyone in one place. | yes, 2026-12-21 |
+| C18 | **Members can search message history.** Full-text search across the channels and direct messages a member can see. The engine provides it, or lets F3 build it by giving F3's server the message text (through an API, webhook, event stream or its database). Cut only an engine that allows neither. | The user moved search to 1.0 and made it a reason to eliminate an option. Added after round 1, so round 2 checks it first. | yes, 2026-12-21; that search built by F3 counts is to be confirmed |
 
 ### Channel access rules belong to Convergence
 
@@ -252,7 +253,7 @@ Collected 2026-12-20 and 2026-12-21. This shows where each request landed.
 | Channels tied to several orgs or none | Later, but the structure must allow it | C15, P58 |
 | Third-party bots and API | Later | P42 |
 | Code and Markdown | Later | P57 |
-| Text search | Later | P18 |
+| Text search | Later; moved to 1.0 by the user on 2026-12-21 | P18, C18 |
 | Link previews and link safety | Later | P14 |
 
 ## Weighted criteria (used to rank the survivors)
@@ -261,7 +262,7 @@ To be defined and weighted before round 2. Ids are permanent, like the C ids.
 
 | Id | Criterion | How it is scored | Weight | Agreed? |
 |---|---|---|---|---|
-| W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a draft priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). More E and B on Must features scores higher; an X on a Must feature scores very low. Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | not set | no |
+| W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). More E and B on Must features scores higher; an X on a Must feature scores very low. Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | not set | no |
 | W2 | **Cost.** Purchase price plus every ongoing cost. | Fill in the cost table in `assessments/README.md`. **For the user to review; do not cut or score an option on cost until they have.** | not set | approach agreed 2026-12-21 |
 | W3 | **Effort to run.** People's time to set up and maintain the engine. | Fill in the effort table in `assessments/README.md`. **For the user to review; do not cut or score an option on effort until they have.** | not set | approach agreed 2026-12-21 |
 
@@ -275,4 +276,3 @@ Other candidates from the Convergence plan and the Slackbot:
 - Linking to or forwarding a message from another channel.
 - `@here` (notify members who are active) as well as `@channel`.
 - Vendor or project stability.
-- Effort to import Slack history later.

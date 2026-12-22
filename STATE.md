@@ -13,18 +13,19 @@ Last updated: 2026-12-21
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- **The hard requirements are agreed (2026-12-21):** C1 to C17 in `criteria.md`, with C2 and C6
-  withdrawn. C14 (data ownership) is flagged for the user, never cut on.
+- **The hard requirements are agreed (2026-12-21):** C1 to C18 in `criteria.md`, with C2 and C6
+  withdrawn. C14 (data ownership) is flagged for the user, never cut on. C18 (message search) was
+  added after round 1, so **no option has been checked against it yet**.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
-- `parity.md` (draft) lists 58 features with draft priorities and target releases, for weighted
-  criterion W1. The user is reviewing the priorities. Round 2 needs them.
+- **The parity priorities are agreed (2026-12-21):** `parity.md` lists 57 features with priorities and
+  target releases, for weighted criterion W1. Importing Slack history is not a criterion.
 
 ## Next step
 
-Get the user's review of the draft priorities and target releases in `parity.md`, then agree round 2's
-weights and cutoff with them before creating the round. Start from "Notes for the next round" in
-`rounds/01-hard-requirements/README.md`.
+Agree round 2's weights and cutoff with the user, then create the round. Its first check is C18 (message
+search) on all 148 products and chat engines; score only those that pass. Start from "Notes for the next
+round" in `rounds/01-hard-requirements/README.md`.
 
 The suggested plan (not yet agreed with the user) is:
 
@@ -36,6 +37,7 @@ The suggested plan (not yet agreed with the user) is:
 
 ## Open questions for the user
 
+- C18: does search that F3 builds itself count? It is written that way in `criteria.md`; confirm.
 - Review the data ownership (C14) flags on Stream Chat and CometChat, and decide whether C14 becomes
   a knockout.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
@@ -74,3 +76,4 @@ None.
 - 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
 - 2026-12-21: The user required that one channel can hold all of F3's members. Added C17, tested at 30,000 active members (the user's choice), and cut four options on it.
 - 2026-12-21: The user approved round 1. Applied it to the master list.
+- 2026-12-21: The user agreed the parity priorities and releases, moved message search to 1.0 as a hard requirement (C18), and dropped Slack history import (P52). No assessment work.
