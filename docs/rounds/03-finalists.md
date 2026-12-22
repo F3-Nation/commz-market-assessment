@@ -49,9 +49,9 @@ In progress.
 
 | Entry | Write-up | Waiting on the vendor? |
 |---|---|---|
-| Zulip | [Written](../../assessments/zulip.md) | No |
-| Discourse | [Written](../../assessments/discourse.md) | No |
-| Matrix (Synapse suggested) | [Written](../../assessments/matrix.md) | No |
+| Zulip | [Written](../assessments/zulip.md) | No |
+| Discourse | [Written](../assessments/discourse.md) | No |
+| Matrix (Synapse suggested) | [Written](../assessments/matrix.md) | No |
 | Stream Chat | Not started | Yes |
 | CometChat | Not started | Yes |
 | Sendbird Chat | Not started | Yes |
@@ -67,7 +67,7 @@ Work days and costs are planning estimates for comparing options. Nothing was in
 |---|---|---|---|
 | Work before 1.0 (days) | 183, or 243 if the phone library fails | 273 | 282 |
 | Of that, chat screens (days) | 120, or 180 | 180 | 180 |
-| Hosting a year at 25,000 members | About $17,700, including a standby database | About $13,000, no standby | About $11,900 |
+| Hosting a year at 25,000 members | About $17,700, including a standby database | About $13,000, no standby | About $11,900, including a standby database |
 | Upkeep | High | Medium | Medium to high |
 | F3's server can set each member's alerts (P59) | Yes, from the code | Yes | Yes |
 | F3 holds all its data (C14) | Yes | Yes | Yes |
