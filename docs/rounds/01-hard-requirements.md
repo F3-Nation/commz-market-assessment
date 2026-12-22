@@ -2,9 +2,9 @@
 
 # Round 1: Hard requirements
 
-Status: draft
+Status: approved
 
-Approved by: (name and date, filled in when the user approves)
+Approved by: BigGillyStyle (repo owner), 2026-12-21, including the six rule readings below
 
 ## Goal
 
@@ -98,7 +98,7 @@ wrong, the affected category is redone.
 
 ## Results summary
 
-**496 of the 838 options are cut and 342 go forward.** These results await the user's approval.
+**496 of the 838 options are cut and 342 go forward.** The user approved these results on 2026-12-21.
 
 | Group | Entered | Cut | Kept | Of those kept, main question still open |
 |---|---|---|---|---|

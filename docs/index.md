@@ -4,7 +4,7 @@
 
 F3 Nation is assessing options to replace Slack for member messaging: buying a commercial product, adopting open source software, or building our own.
 
-**871 options researched. 838 still in consideration.** Last updated 2026-12-21.
+**871 options researched. 342 still in consideration.** Last updated 2026-12-21.
 
 ## The funnel
 
@@ -13,15 +13,15 @@ Each round applies written cutoff criteria to every option still in consideratio
 | Round | Status | Options entering | Cut | Remaining |
 |---|---|---|---|---|
 | [0. Research](rounds/00-research.md) | complete | 871 | 33 | 838 |
-| [1. Hard requirements](rounds/01-hard-requirements.md) | draft | 838 | 496 | 342 |
+| [1. Hard requirements](rounds/01-hard-requirements.md) | approved | 838 | 496 | 342 |
 
 ## Still in consideration, by track
 
 | Track | Options |
 |---|---|
-| Commercial | 344 |
-| Open source | 222 |
-| Build ourselves | 272 |
+| Commercial | 51 |
+| Open source | 62 |
+| Build ourselves | 229 |
 
 ## More
 

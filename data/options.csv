@@ -1,401 +1,401 @@
 id,name,url,track,category,link_check,note,status,decided_round,decision_reason
-slack,Slack,https://slack.com,commercial,Team chat (Slack-style),ok,"the current tool, for reference",candidate,,
-microsoft-teams,Microsoft Teams,https://www.microsoft.com/microsoft-teams,commercial,Team chat (Slack-style),ok,,candidate,,
+slack,Slack,https://slack.com,commercial,Team chat (Slack-style),ok,"the current tool, for reference",eliminated,1,"C7: API terms do not allow using the APIs to replicate or compete with Slack's services, which would cover a replacement client."
+microsoft-teams,Microsoft Teams,https://www.microsoft.com/microsoft-teams,commercial,Team chat (Slack-style),ok,,eliminated,1,"C15: One team holds at most 1,000 channels and 25,000 members; F3 has over 5,000 AO channels, so F3 cannot fit in one team."
 google-chat,Google Chat,https://workspace.google.com/products/chat/,commercial,Team chat (Slack-style),ok,,candidate,,
 zoom-team-chat,Zoom Team Chat,https://www.zoom.com/en/products/team-chat/,commercial,Team chat (Slack-style),ok,,candidate,,
-webex,Webex,https://www.webex.com,commercial,Team chat (Slack-style),ok,,candidate,,
-discord,Discord,https://discord.com,commercial,Team chat (Slack-style),ok,,candidate,,
-root,Root,https://rootapp.com,commercial,Team chat (Slack-style),ok,,candidate,,
-pumble,Pumble,https://pumble.com,commercial,Team chat (Slack-style),ok,,candidate,,
-chanty,Chanty,https://www.chanty.com,commercial,Team chat (Slack-style),ok,,candidate,,
-flock,Flock,https://www.flock.com,commercial,Team chat (Slack-style),ok,,candidate,,
-ryver,Ryver,https://ryver.com,commercial,Team chat (Slack-style),ok,,candidate,,
-twist,Twist,https://twist.com,commercial,Team chat (Slack-style),ok,,candidate,,
-zoho-cliq,Zoho Cliq,https://www.zoho.com/cliq/,commercial,Team chat (Slack-style),ok,,candidate,,
-zoho-connect,Zoho Connect,https://www.zoho.com/connect/,commercial,Team chat (Slack-style),ok,,candidate,,
+webex,Webex,https://www.webex.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C17: One space or team holds at most 5,000 members, with no way to raise it."
+discord,Discord,https://discord.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Consumer chat app; its Social SDK is for games and does not support web, and its bot API needs members to use Discord's own app."
+root,Root,https://rootapp.com,commercial,Team chat (Slack-style),ok,,eliminated,1,C7: Community chat app; its developer platform only runs apps and bots inside Root's own client.
+pumble,Pumble,https://pumble.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Service terms do not allow using the service to produce a substantially similar product, which would cover a replacement chat client."
+chanty,Chanty,https://www.chanty.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Team chat app: no messaging API found (site, help and search checked); it offers one-way webhooks only."
+flock,Flock,https://www.flock.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C10: The API can send and fetch messages, but its method list has no way to edit or delete one."
+ryver,Ryver,https://ryver.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C10: The documented API creates messages, teams and memberships, but shows no way to edit or delete a message."
+twist,Twist,https://twist.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C1: The site no longer offers sign-up, points new customers to Todoist Comms, and says Twist closes on March 1, 2027."
+zoho-cliq,Zoho Cliq,https://www.zoho.com/cliq/,commercial,Team chat (Slack-style),ok,,eliminated,1,"C17: One channel holds at most 20,000 members, on the top two plans."
+zoho-connect,Zoho Connect,https://www.zoho.com/connect/,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Intranet product; its API covers posts, groups, tasks, events and manuals, not chat messaging."
 troop-messenger,Troop Messenger,https://www.troopmessenger.com,commercial,Team chat (Slack-style),ok,,candidate,,
-brosix,Brosix,https://www.brosix.com,commercial,Team chat (Slack-style),ok,,candidate,,
+brosix,Brosix,https://www.brosix.com,commercial,Team chat (Slack-style),ok,,eliminated,1,C7: Team messenger; its API only sends one-way notifications into Brosix.
 fleep,Fleep,https://fleep.io,commercial,Team chat (Slack-style),ok,,candidate,,
 convo,Convo,https://www.convo.com,commercial,Team chat (Slack-style),ok,,candidate,,
-rock,Rock,https://rock.so,commercial,Team chat (Slack-style),ok,,candidate,,
-clariti,Clariti,https://clariti.app,commercial,Team chat (Slack-style),ok,,candidate,,
-glue,Glue,https://glue.ai,commercial,Team chat (Slack-style),ok,,candidate,,
-pronto,Pronto,https://pronto.io,commercial,Team chat (Slack-style),ok,,candidate,,
-chatstead,Chatstead,https://chatstead.com,commercial,Team chat (Slack-style),ok,,candidate,,
-teamwork-chat,Teamwork Chat,https://www.teamwork.com/chat/,commercial,Team chat (Slack-style),ok,,candidate,,
+rock,Rock,https://rock.so,commercial,Team chat (Slack-style),ok,,eliminated,1,"C9: The public API only creates messages, tasks and notes through a bot in one space; it cannot create spaces or manage members."
+clariti,Clariti,https://clariti.app,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Email and team chat app: no messaging API found (site, help and search checked)."
+glue,Glue,https://glue.ai,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Team chat app; its API acts only as an app user, and tokens for ordinary members are not yet offered, so F3's screens could not post as members."
+pronto,Pronto,https://pronto.io,commercial,Team chat (Slack-style),ok,,eliminated,1,"C8: Each member's API token is created inside the Pronto app by an administrator, and no way for F3's server to issue tokens or use its own login is documented."
+chatstead,Chatstead,https://chatstead.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Self-hosted team chat sold with source code: no messaging API found (site, help and search checked)."
+teamwork-chat,Teamwork Chat,https://www.teamwork.com/chat/,commercial,Team chat (Slack-style),ok,,eliminated,1,C7: Team chat app; the vendor's developer site covers its other products but has no API for Chat.
 clickup-chat,ClickUp Chat,https://clickup.com/features/chat,commercial,Team chat (Slack-style),ok,,candidate,,
-basecamp,Basecamp,https://basecamp.com,commercial,Team chat (Slack-style),ok,,candidate,,
-hive,Hive,https://hive.com,commercial,Team chat (Slack-style),ok,,candidate,,
+basecamp,Basecamp,https://basecamp.com,commercial,Team chat (Slack-style),ok,,eliminated,1,C8: Members sign in with a vendor account through 37signals Launchpad; no sign-in through F3's own login or server-issued member tokens is documented.
+hive,Hive,https://hive.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Project management app; its API covers projects and posts one-way automated messages to a group, not member chat."
 nifty,Nifty,https://niftypm.com,commercial,Team chat (Slack-style),ok,,candidate,,
-proofhub,ProofHub,https://www.proofhub.com,commercial,Team chat (Slack-style),ok,,candidate,,
-bitrix24,Bitrix24,https://www.bitrix24.com,commercial,Team chat (Slack-style),ok,,candidate,,
-missive,Missive,https://missiveapp.com,commercial,Team chat (Slack-style),ok,,candidate,,
-spike,Spike,https://www.spikenow.com,commercial,Team chat (Slack-style),ok,,candidate,,
-ringcentral-team-messaging,RingCentral Team Messaging,https://www.ringcentral.com,commercial,Team chat (Slack-style),ok,formerly Glip,candidate,,
-dialpad,Dialpad,https://www.dialpad.com,commercial,Team chat (Slack-style),ok,,candidate,,
-nextiva,Nextiva,https://www.nextiva.com,commercial,Team chat (Slack-style),ok,,candidate,,
-8x8-work,8x8 Work,https://www.8x8.com,commercial,Team chat (Slack-style),ok,,candidate,,
-goto-connect,GoTo Connect,https://www.goto.com/connect,commercial,Team chat (Slack-style),ok,,candidate,,
+proofhub,ProofHub,https://www.proofhub.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Project management app; its API covers projects, tasks, discussion topics, files and people, not chat."
+bitrix24,Bitrix24,https://www.bitrix24.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C3: Chat API offers a single like on a message and lists no emoji reactions or threads, and these cannot be added using the engine's own message data."
+missive,Missive,https://missiveapp.com,commercial,Team chat (Slack-style),ok,,eliminated,1,C7: Shared email inbox app; its API adds posts to email conversations and does not cover members' chat.
+spike,Spike,https://www.spikenow.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Email and chat app: no messaging API found (site, help and search checked)."
+ringcentral-team-messaging,RingCentral Team Messaging,https://www.ringcentral.com,commercial,Team chat (Slack-style),ok,formerly Glip,eliminated,1,C7: API license terms do not allow apps that substantially replicate RingCentral's products or its own client apps.
+dialpad,Dialpad,https://www.dialpad.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C10: The API manages channels and members, but can only send messages and has no way to edit or delete one."
+nextiva,Nextiva,https://www.nextiva.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Business phone and contact center service; its SDKs cover contact center work, and no team chat API was found (site, help and search checked)."
+8x8-work,8x8 Work,https://www.8x8.com,commercial,Team chat (Slack-style),ok,,eliminated,1,C9: The beta chat API only sends and fetches messages in a room; it does not manage rooms or members.
+goto-connect,GoTo Connect,https://www.goto.com/connect,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Business phone service; its messaging API covers customer channels such as SMS and WhatsApp, not team chat."
 cisco-jabber,Cisco Jabber,https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html,commercial,Team chat (Slack-style),ok,legacy,candidate,,
-roam,Roam,https://ro.am,commercial,Team chat (Slack-style),ok,,candidate,,
-gather,Gather,https://www.gather.town,commercial,Team chat (Slack-style),ok,,candidate,,
-kumospace,Kumospace,https://www.kumospace.com,commercial,Team chat (Slack-style),ok,,candidate,,
-tandem,Tandem,https://tandem.chat,commercial,Team chat (Slack-style),ok,,candidate,,
+roam,Roam,https://ro.am,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Virtual office app; a member's API token posts only as a personal bot, so F3's screens could not post as members."
+gather,Gather,https://www.gather.town,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Virtual office app: no messaging API found (site, help and search checked)."
+kumospace,Kumospace,https://www.kumospace.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Virtual office with built-in chat; no messaging API found (site, help and search checked)."
+tandem,Tandem,https://tandem.chat,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: Virtual office app: no messaging API found (site, help and search checked)."
 carbon-voice,Carbon Voice,https://getcarbon.app,commercial,Team chat (Slack-style),ok,,candidate,,
-trillian-for-business,Trillian for Business,https://trillian.im,commercial,Team chat (Slack-style),ok,,candidate,,
-output-messenger,Output Messenger,https://www.outputmessenger.com,commercial,Team chat (Slack-style),ok,,candidate,,
-bigant-office-messenger,BigAnt Office Messenger,https://www.bigantsoft.com,commercial,Team chat (Slack-style),ok,,candidate,,
-thirdlane-connect,Thirdlane Connect,https://www.thirdlane.com,commercial,Team chat (Slack-style),ok,,candidate,,
+trillian-for-business,Trillian for Business,https://trillian.im,commercial,Team chat (Slack-style),ok,,eliminated,1,"C10: The server API manages group chats, members and history, but documents no way to send or edit a message."
+output-messenger,Output Messenger,https://www.outputmessenger.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C10: The API creates users and rooms and sends messages, but documents no way to edit or delete one."
+bigant-office-messenger,BigAnt Office Messenger,https://www.bigantsoft.com,commercial,Team chat (Slack-style),ok,,eliminated,1,C7: Office messenger; its SDK sends messages into BigAnt's own client and does not support building another client.
+thirdlane-connect,Thirdlane Connect,https://www.thirdlane.com,commercial,Team chat (Slack-style),ok,,eliminated,1,"C7: The published messaging API only sends texts or posts into a Connect channel or direct message; no way to read, edit or delete team chat is documented."
 ando,Ando,https://ando.so,commercial,Team chat (Slack-style),ok,new in 2026,candidate,,
-superapp,SuperApp,https://superapp.chat,commercial,Team chat (Slack-style),ok,"new in 2026, formerly Instabase",candidate,,
-promptql,PromptQL,https://promptql.io,commercial,Team chat (Slack-style),ok,new in 2026,candidate,,
-threema-work,Threema Work,https://threema.com/work,commercial,Secure and enterprise messengers,ok,,candidate,,
-aws-wickr,AWS Wickr,https://aws.amazon.com/wickr/,commercial,Secure and enterprise messengers,ok,,candidate,,
+superapp,SuperApp,https://superapp.chat,commercial,Team chat (Slack-style),ok,"new in 2026, formerly Instabase",eliminated,1,"C7: AI team chat app: no messaging API found (site, help and search checked)."
+promptql,PromptQL,https://promptql.io,commercial,Team chat (Slack-style),ok,new in 2026,eliminated,1,C7: AI workspace with shared rooms; its SDK for building on it is listed as coming soon.
+threema-work,Threema Work,https://threema.com/work,commercial,Secure and enterprise messengers,ok,,eliminated,1,C7: Secure messenger; its Gateway API exchanges messages with people who use Threema's own apps.
+aws-wickr,AWS Wickr,https://aws.amazon.com/wickr/,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Secure messenger; its API covers administration of networks, users and bots, not messaging."
 symphony,Symphony,https://symphony.com,commercial,Secure and enterprise messengers,ok,,candidate,,
-netsfere,NetSfere,https://www.netsfere.com,commercial,Secure and enterprise messengers,ok,,candidate,,
-teamwire,Teamwire,https://www.teamwire.eu,commercial,Secure and enterprise messengers,ok,,candidate,,
-stashcat,stashcat,https://stashcat.com,commercial,Secure and enterprise messengers,ok,,candidate,,
-ginlo-business,ginlo Business,https://www.ginlo.net,commercial,Secure and enterprise messengers,ok,,candidate,,
-stackfield,Stackfield,https://www.stackfield.com,commercial,Secure and enterprise messengers,ok,,candidate,,
+netsfere,NetSfere,https://www.netsfere.com,commercial,Secure and enterprise messengers,ok,,eliminated,1,C9: The public API only gets and sends messages in existing conversations; it does not create channels or manage members.
+teamwire,Teamwire,https://www.teamwire.eu,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Secure messenger; its SDK is a Python library for bots, and members use Teamwire's own apps."
+stashcat,stashcat,https://stashcat.com,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Secure messenger: no messaging API found (site, help and search checked); it offers incoming webhooks only."
+ginlo-business,ginlo Business,https://www.ginlo.net,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Secure messenger; its documented API covers importing and syncing users, not messaging."
+stackfield,Stackfield,https://www.stackfield.com,commercial,Secure and enterprise messengers,ok,,eliminated,1,C7: Collaboration app; its API covers tasks and one-way webhooks that create messages.
 armortext,ArmorText,https://armortext.com,commercial,Secure and enterprise messengers,ok,,candidate,,
-blackberry-messenger-enterprise,BlackBerry Messenger Enterprise,https://www.blackberry.com,commercial,Secure and enterprise messengers,ok,,candidate,,
+blackberry-messenger-enterprise,BlackBerry Messenger Enterprise,https://www.blackberry.com,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Secure messaging app whose SDK is no longer listed among BlackBerry developer products; no messaging API found (site, help and search checked)."
 olvid,Olvid,https://olvid.io,commercial,Secure and enterprise messengers,ok,,candidate,,
-tixeo,Tixeo,https://www.tixeo.com,commercial,Secure and enterprise messengers,ok,,candidate,,
+tixeo,Tixeo,https://www.tixeo.com,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Secure video meeting product: no messaging API found (site, help and search checked)."
 citadel-team,Citadel Team,https://www.citadel.team,commercial,Secure and enterprise messengers,ok,Thales,candidate,,
 rainbow,Rainbow,https://www.openrainbow.com,commercial,Secure and enterprise messengers,ok,Alcatel-Lucent Enterprise,candidate,,
 infomaniak-kchat,Infomaniak kChat,https://www.infomaniak.com/en/ksuite/kchat,commercial,Secure and enterprise messengers,ok,,candidate,,
-diode-collab,Diode Collab,https://diode.io,commercial,Secure and enterprise messengers,ok,,candidate,,
-grape,Grape,https://www.grape.io,commercial,Secure and enterprise messengers,not-confirmed,,candidate,,
-connecteam,Connecteam,https://connecteam.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-staffbase,Staffbase,https://staffbase.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-blink,Blink,https://www.joinblink.com,commercial,Frontline and employee communication apps,ok,,candidate,,
+diode-collab,Diode Collab,https://diode.io,commercial,Secure and enterprise messengers,ok,,eliminated,1,"C7: Peer-to-peer collaboration app; its API controls one installed copy of the app, with no server for F3 to call."
+grape,Grape,https://www.grape.io,commercial,Secure and enterprise messengers,not-confirmed,,eliminated,1,C1: The company behind Grape filed for insolvency in November 2021 and its website no longer responds.
+connecteam,Connecteam,https://connecteam.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Chat API only creates conversations and posts as a custom publisher; no endpoint to read history or send as a member, and no client SDK."
+staffbase,Staffbase,https://staffbase.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Chat API only creates and deletes conversations; it has no endpoint to read messages, so members would chat in Staffbase's apps."
+blink,Blink,https://www.joinblink.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Chat API acts only as an app identity (bot); no member-level API or client SDK, so members chat in Blink's own apps."
 beekeeper,Beekeeper,https://www.beekeeper.io,commercial,Frontline and employee communication apps,ok,now part of LumApps,candidate,,
-lumapps,LumApps,https://www.lumapps.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-flip,Flip,https://www.getflip.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-speakap,Speakap,https://www.speakap.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-workvivo,Workvivo,https://www.workvivo.com,commercial,Frontline and employee communication apps,ok,Zoom,candidate,,
+lumapps,LumApps,https://www.lumapps.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Intranet platform; its public API covers content, communities, users and notifications, not chat; chat is the separate Beekeeper product."
+flip,Flip,https://www.getflip.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Public API covers channel posts, comments, tasks and users; no chat or direct message API found."
+speakap,Speakap,https://www.speakap.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: API covers users, groups and timeline messages (posts); no chat or direct message resource (site, docs and search checked)."
+workvivo,Workvivo,https://www.workvivo.com,commercial,Frontline and employee communication apps,ok,Zoom,eliminated,1,"C7: Chat API creates channels, adds members and posts as bots; no endpoint to read history or send as a member."
 microsoft-viva-engage,Microsoft Viva Engage,https://www.microsoft.com/microsoft-viva/engage,commercial,Frontline and employee communication apps,ok,formerly Yammer,candidate,,
-firstup,Firstup,https://firstup.io,commercial,Frontline and employee communication apps,ok,,candidate,,
-poppulo,Poppulo,https://www.poppulo.com,commercial,Frontline and employee communication apps,ok,now includes Sociabble,candidate,,
+firstup,Firstup,https://firstup.io,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Employee communications platform; no messaging API found (site, help and search checked); API covers content publishing, feeds, users and groups."
+poppulo,Poppulo,https://www.poppulo.com,commercial,Frontline and employee communication apps,ok,now includes Sociabble,eliminated,1,"C7: Employee communications platform; no messaging API found (site, help and search checked); GraphQL API covers feeds, content, users and reporting."
 mangoapps,MangoApps,https://www.mangoapps.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-hubengage,HubEngage,https://www.hubengage.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-simpplr,Simpplr,https://www.simpplr.com,commercial,Frontline and employee communication apps,ok,,candidate,,
+hubengage,HubEngage,https://www.hubengage.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Employee communications app; no messaging API found (site, help and search checked)."
+simpplr,Simpplr,https://www.simpplr.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Intranet product; no messaging API found (site, help and search checked); public API lists people and content endpoints."
 jostle,Jostle,https://jostle.me,commercial,Frontline and employee communication apps,ok,,candidate,,
 unily,Unily,https://www.unily.com,commercial,Frontline and employee communication apps,ok,,candidate,,
 appspace,Appspace,https://www.appspace.com,commercial,Frontline and employee communication apps,ok,,candidate,,
 haiilo,Haiilo,https://haiilo.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-humand,Humand,https://humand.co,commercial,Frontline and employee communication apps,ok,,candidate,,
-oneteam,Oneteam,https://www.oneteam.io,commercial,Frontline and employee communication apps,ok,,candidate,,
+humand,Humand,https://humand.co,commercial,Frontline and employee communication apps,ok,,eliminated,1,C7: Employee app whose Chat API sends only as bot users through an API key; no way to issue member tokens to another app is documented.
+oneteam,Oneteam,https://www.oneteam.io,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Frontline employee app; no messaging API found (site, help and search checked); help center covers HR syncs, webhooks and SSO."
 workjam,WorkJam,https://www.workjam.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-yoobic,YOOBIC,https://yoobic.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-theemployeeapp,theEMPLOYEEapp,https://theemployeeapp.com,commercial,Frontline and employee communication apps,ok,,candidate,,
+yoobic,YOOBIC,https://yoobic.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,C7: Public API chat support is a single send-message endpoint (POST /public/api/chats); no way to read messages or manage chats.
+theemployeeapp,theEMPLOYEEapp,https://theemployeeapp.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Frontline employee app; no messaging API found (site, help and search checked); integrations cover user provisioning and learning."
 itacit,iTacit,https://www.itacit.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-weavix,weavix,https://weavix.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-zello,Zello,https://zello.com,commercial,Frontline and employee communication apps,ok,,candidate,,
-voxer,Voxer,https://www.voxer.com,commercial,Frontline and employee communication apps,ok,,candidate,,
+weavix,weavix,https://weavix.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,C7: REST API is for administrators to send and search channel messages; no member-level API or client SDK found.
+zello,Zello,https://zello.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,C10: Channel API can send text and images but has no command to edit or delete a message or attach custom data.
+voxer,Voxer,https://www.voxer.com,commercial,Frontline and employee communication apps,ok,,eliminated,1,"C7: Push-to-talk app; its only developer offering is a 2021 beta client SDK whose sign-up page is gone; no server messaging API found (site, help and search checked)."
 keephub,Keephub,https://www.keephub.io,commercial,Frontline and employee communication apps,ok,,candidate,,
 lark,Lark,https://www.larksuite.com,commercial,Regional team chat,ok,international edition of Feishu,candidate,,
 feishu,Feishu,https://www.feishu.cn,commercial,Regional team chat,ok,China,candidate,,
-dingtalk,DingTalk,https://www.dingtalk.com,commercial,Regional team chat,ok,China,candidate,,
+dingtalk,DingTalk,https://www.dingtalk.com,commercial,Regional team chat,ok,China,eliminated,1,C7: The server API index lists chat messages sent and recalled by robots only; no way to read and send as a member was found.
 wecom,WeCom,https://work.weixin.qq.com,commercial,Regional team chat,ok,China,candidate,,
-chatwork,Chatwork,https://go.chatwork.com,commercial,Regional team chat,ok,Japan,candidate,,
-line-works,LINE WORKS,https://line-works.com,commercial,Regional team chat,ok,Japan,candidate,,
-wowtalk,WowTalk,https://www.wowtalk.jp,commercial,Regional team chat,ok,Japan,candidate,,
-direct,direct,https://direct4b.com,commercial,Regional team chat,ok,Japan,candidate,,
-talknote,Talknote,https://talknote.com,commercial,Regional team chat,ok,Japan,candidate,,
-naver-works,NAVER WORKS,https://naver.worksmobile.com,commercial,Regional team chat,ok,Korea,candidate,,
-kakao-work,Kakao Work,https://www.kakaowork.com,commercial,Regional team chat,ok,Korea; new workspaces suspended November 2026,candidate,,
-jandi,JANDI,https://www.jandi.com,commercial,Regional team chat,ok,Korea,candidate,,
+chatwork,Chatwork,https://go.chatwork.com,commercial,Regional team chat,ok,Japan,eliminated,1,"C3: The API lists no emoji reactions or threads, and messages are plain text, so these cannot be added using the engine's own message data."
+line-works,LINE WORKS,https://line-works.com,commercial,Regional team chat,ok,Japan,eliminated,1,C7: The API sends chat messages as a bot only; no way to read and send as a member is documented.
+wowtalk,WowTalk,https://www.wowtalk.jp,commercial,Regional team chat,ok,Japan,eliminated,1,"C7: Japanese business chat; no messaging API found (site, help and search checked)."
+direct,direct,https://direct4b.com,commercial,Regional team chat,ok,Japan,eliminated,1,"C7: Japanese field chat; its developer offering is a bot SDK (daab), so members would chat in direct's own apps."
+talknote,Talknote,https://talknote.com,commercial,Regional team chat,ok,Japan,eliminated,1,C9: The API only reads and posts messages; it lists no calls to create groups or to add and remove members.
+naver-works,NAVER WORKS,https://naver.worksmobile.com,commercial,Regional team chat,ok,Korea,eliminated,1,"C7: Shares the LINE WORKS API, which sends chat messages as a bot only; no way to read and send as a member is documented."
+kakao-work,Kakao Work,https://www.kakaowork.com,commercial,Regional team chat,ok,Korea; new workspaces suspended November 2026,eliminated,1,C7: Web API is for bots (app key); members chat in Kakao Work's own apps and there is no member-level client API.
+jandi,JANDI,https://www.jandi.com,commercial,Regional team chat,ok,Korea,eliminated,1,"C7: Korean team chat; no messaging API found (site, help and search checked); only incoming and outgoing webhooks are documented."
 swit,Swit,https://swit.io,commercial,Regional team chat,ok,Korea / US,candidate,,
-dooray,Dooray!,https://dooray.com,commercial,Regional team chat,ok,Korea,candidate,,
+dooray,Dooray!,https://dooray.com,commercial,Regional team chat,ok,Korea,eliminated,1,"C8: The API uses a personal token tied to each member, and no way for F3's server to issue those tokens was found."
 wimi,Wimi,https://www.wimi-teamwork.com,commercial,Regional team chat,ok,France,candidate,,
-talkspirit,Talkspirit,https://www.talkspirit.com,commercial,Regional team chat,ok,France,candidate,,
+talkspirit,Talkspirit,https://www.talkspirit.com,commercial,Regional team chat,ok,France,eliminated,1,"C7: REST API is a partner API for directory, roles, tasks, meetings and documents; it lists no chat message endpoints."
 whaller,Whaller,https://whaller.com,commercial,Regional team chat,ok,France,candidate,,
-jamespot,Jamespot,https://www.jamespot.com,commercial,Regional team chat,ok,France,candidate,,
-arattai,Arattai,https://www.arattai.in,commercial,Regional team chat,ok,"India, Zoho",candidate,,
-jiochat,JioChat,https://www.jiochat.com,commercial,Regional team chat,ok,India,candidate,,
+jamespot,Jamespot,https://www.jamespot.com,commercial,Regional team chat,ok,France,eliminated,1,"C7: Social intranet; its published API covers users, groups, articles and comments, not chat."
+arattai,Arattai,https://www.arattai.in,commercial,Regional team chat,ok,"India, Zoho",eliminated,1,"C7: Consumer messenger; no messaging API found (site, help and search checked); its Zapier connector only posts to channels."
+jiochat,JioChat,https://www.jiochat.com,commercial,Regional team chat,ok,India,eliminated,1,"C7: Consumer messenger; no messaging API found (site, help and search checked)."
 pachca,Pachca,https://pachca.com,commercial,Regional team chat,not-confirmed,Russia,candidate,,
-compass,Compass,https://getcompass.ru,commercial,Regional team chat,not-confirmed,Russia,candidate,,
-vk-teams,VK Teams,https://biz.mail.ru/teams/,commercial,Regional team chat,not-confirmed,Russia,candidate,,
-express,eXpress,https://express.ms,commercial,Regional team chat,not-confirmed,Russia,candidate,,
-mighty-networks,Mighty Networks,https://www.mightynetworks.com,commercial,Community platforms,ok,"site now brands itself ""Mighty"" at onmighty.com",candidate,,
+compass,Compass,https://getcompass.ru,commercial,Regional team chat,not-confirmed,Russia,eliminated,1,"C7: Team messenger; its published API is bot-only (send messages, reactions, list groups) and cannot act as a member."
+vk-teams,VK Teams,https://biz.mail.ru/teams/,commercial,Regional team chat,not-confirmed,Russia,eliminated,1,"C7: Team messenger; its published API is a Bot API that works only through bot accounts, not as a member."
+express,eXpress,https://express.ms,commercial,Regional team chat,not-confirmed,Russia,eliminated,1,"C7: Team messenger; its developer docs cover only chatbots and in-app mini apps, with no API to act as a member (docs index read as archived 2026-05-16)."
+mighty-networks,Mighty Networks,https://www.mightynetworks.com,commercial,Community platforms,ok,"site now brands itself ""Mighty"" at onmighty.com",eliminated,1,"C10: The API can create and delete chat messages, but its full list of changes has none for editing a chat message."
 circle,Circle,https://circle.so,commercial,Community platforms,ok,,candidate,,
-skool,Skool,https://www.skool.com,commercial,Community platforms,ok,,candidate,,
-heartbeat,Heartbeat,https://www.heartbeat.chat,commercial,Community platforms,ok,,candidate,,
-bettermode,Bettermode,https://bettermode.com,commercial,Community platforms,ok,formerly Tribe,candidate,,
-hivebrite,Hivebrite,https://hivebrite.io,commercial,Community platforms,ok,,candidate,,
-higher-logic-vanilla,Higher Logic Vanilla,https://www.higherlogic.com/vanilla/,commercial,Community platforms,ok,,candidate,,
+skool,Skool,https://www.skool.com,commercial,Community platforms,ok,,eliminated,1,"C7: Community platform with Zapier integration only; no messaging API found (site, help and search checked)."
+heartbeat,Heartbeat,https://www.heartbeat.chat,commercial,Community platforms,ok,,eliminated,1,C10: API can create chat messages but has no endpoint to edit or delete them.
+bettermode,Bettermode,https://bettermode.com,commercial,Community platforms,ok,formerly Tribe,eliminated,1,C10: Chat mutations have no custom data field and no single-message delete.
+hivebrite,Hivebrite,https://hivebrite.io,commercial,Community platforms,ok,,eliminated,1,"C7: Community platform; its public APIs cover users, groups, posts, comments, forums and events, with no chat or messaging endpoints."
+higher-logic-vanilla,Higher Logic Vanilla,https://www.higherlogic.com/vanilla/,commercial,Community platforms,ok,,eliminated,1,C3: Forum platform with an API; its product page lists forums and knowledge base but no real-time channels (read as archived 2026-12-20).
 khoros-communities,Khoros Communities,https://khoros.ai,commercial,Community platforms,ok,,candidate,,
-gainsight-customer-communities,Gainsight Customer Communities,https://www.gainsight.com/customer-communities/,commercial,Community platforms,ok,formerly inSided,candidate,,
-verint-community,Verint Community,https://www.verint.com/channel-automation/engagement-channels/verint-community/,commercial,Community platforms,ok,,candidate,,
-salesforce-experience-cloud,Salesforce Experience Cloud,https://www.salesforce.com/products/experience-cloud/,commercial,Community platforms,ok,,candidate,,
-zoho-communityspaces,Zoho CommunitySpaces,https://www.zoho.com/communityspaces/,commercial,Community platforms,ok,,candidate,,
-jive,Jive,https://ignitetech.ai/software-library/jive/,commercial,Community platforms,ok,,candidate,,
-zapnito,Zapnito,https://zapnito.com,commercial,Community platforms,ok,,candidate,,
-bevy,Bevy,https://bevy.com,commercial,Community platforms,ok,,candidate,,
-disco,Disco,https://www.disco.co,commercial,Community platforms,ok,,candidate,,
-swarm,Swarm,https://swarm.to,commercial,Community platforms,ok,,candidate,,
-scenes,Scenes,https://www.buildonscenes.com,commercial,Community platforms,ok,,candidate,,
-guild,Guild,https://guild.co,commercial,Community platforms,ok,,candidate,,
-gradual,Gradual,https://www.gradual.com,commercial,Community platforms,ok,,candidate,,
-tightknit,Tightknit,https://tightknit.ai,commercial,Community platforms,ok,runs on top of Slack,candidate,,
-talkbase,Talkbase,https://talkbase.io,commercial,Community platforms,not-confirmed,,candidate,,
-ning,Ning,https://www.ning.com,commercial,Community platforms,ok,,candidate,,
-crowdstack,Crowdstack,https://www.crowdstack.com,commercial,Community platforms,ok,formerly Hoop.la,candidate,,
-forumbee,Forumbee,https://forumbee.com,commercial,Community platforms,ok,,candidate,,
-website-toolbox,Website Toolbox,https://www.websitetoolbox.com,commercial,Community platforms,ok,,candidate,,
+gainsight-customer-communities,Gainsight Customer Communities,https://www.gainsight.com/customer-communities/,commercial,Community platforms,ok,formerly inSided,eliminated,1,"C3: API covers topics, questions, ideas and replies; no chat or private messages."
+verint-community,Verint Community,https://www.verint.com/channel-automation/engagement-channels/verint-community/,commercial,Community platforms,ok,,eliminated,1,C3: REST API has forums and private conversations; no real-time chat channels.
+salesforce-experience-cloud,Salesforce Experience Cloud,https://www.salesforce.com/products/experience-cloud/,commercial,Community platforms,ok,,eliminated,1,"C7: Community sites built on Chatter feeds; the API guide limits polling for feed updates to once a minute, so another app cannot show near real-time chat."
+zoho-communityspaces,Zoho CommunitySpaces,https://www.zoho.com/communityspaces/,commercial,Community platforms,ok,,eliminated,1,"C3: API covers spaces, posts, events and manuals; no chat or direct messages."
+jive,Jive,https://ignitetech.ai/software-library/jive/,commercial,Community platforms,ok,,eliminated,1,C3: REST API has discussions and direct messages; no real-time chat channels.
+zapnito,Zapnito,https://zapnito.com,commercial,Community platforms,ok,,eliminated,1,"C7: API covers users, groups, rooms and posts; no chat messaging."
+bevy,Bevy,https://bevy.com,commercial,Community platforms,ok,,eliminated,1,"C7: Public API covers chapters, events, forum discussions and users; no chat messaging."
+disco,Disco,https://www.disco.co,commercial,Community platforms,ok,,eliminated,1,"C7: API covers members, groups and programs; no chat messaging."
+swarm,Swarm,https://swarm.to,commercial,Community platforms,ok,,eliminated,1,C7: API is read-only access to spaces and posts; no chat messaging.
+scenes,Scenes,https://www.buildonscenes.com,commercial,Community platforms,ok,,eliminated,1,"C10: Public API covers groups, channels, roles and forum posts; no chat message calls and no custom data."
+guild,Guild,https://guild.co,commercial,Community platforms,ok,,eliminated,1,C1: Guild states it closed on 1 October 2024.
+gradual,Gradual,https://www.gradual.com,commercial,Community platforms,ok,,eliminated,1,"C7: Public API covers users, events, courses and a read-only forum; no chat."
+tightknit,Tightknit,https://tightknit.ai,commercial,Community platforms,ok,runs on top of Slack,eliminated,1,C7: Slack-based community site; API lists stored Slack messages but cannot send.
+talkbase,Talkbase,https://talkbase.io,commercial,Community platforms,not-confirmed,,eliminated,1,C1: talkbase.io shows a domain registration expired page.
+ning,Ning,https://www.ning.com,commercial,Community platforms,ok,,eliminated,1,"C3: Posts, comments, photos and users; no chat or direct messages."
+crowdstack,Crowdstack,https://www.crowdstack.com,commercial,Community platforms,ok,formerly Hoop.la,eliminated,1,"C10: REST API reads chat rooms and reads and posts messages, but cannot edit or delete chat messages."
+forumbee,Forumbee,https://forumbee.com,commercial,Community platforms,ok,,eliminated,1,C7: Forum and Q&A platform; its API retrieves community content and does not cover messaging.
+website-toolbox,Website Toolbox,https://www.websitetoolbox.com,commercial,Community platforms,ok,,eliminated,1,C3: Forum posts and private conversations; no real-time channels.
 invision-community,Invision Community,https://invisioncommunity.com,commercial,Community platforms,ok,,candidate,,
-xenforo,XenForo,https://xenforo.com,commercial,Community platforms,ok,,candidate,,
+xenforo,XenForo,https://xenforo.com,commercial,Community platforms,ok,,eliminated,1,C3: Forums and private conversations; no real-time chat channels.
 vbulletin,vBulletin,https://www.vbulletin.com,commercial,Community platforms,ok,,candidate,,
-proboards,ProBoards,https://www.proboards.com,commercial,Community platforms,ok,,candidate,,
-tapatalk-groups,Tapatalk Groups,https://www.tapatalk.com,commercial,Community platforms,ok,,candidate,,
-groups-io,Groups.io,https://groups.io,commercial,Community platforms,ok,,candidate,,
-gaggle-mail,Gaggle Mail,https://gaggle.email,commercial,Community platforms,ok,,candidate,,
-answerbase,Answerbase,https://answerbase.com,commercial,Community platforms,ok,,candidate,,
-influitive,Influitive,https://influitive.com,commercial,Community platforms,ok,,candidate,,
-kajabi-communities,Kajabi Communities,https://www.kajabi.com/product/communities,commercial,Community platforms,ok,,candidate,,
-thinkific-communities,Thinkific Communities,https://www.thinkific.com,commercial,Community platforms,ok,,candidate,,
-podia,Podia,https://www.podia.com,commercial,Community platforms,ok,,candidate,,
-uscreen,Uscreen,https://www.uscreen.tv,commercial,Community platforms,ok,,candidate,,
+proboards,ProBoards,https://www.proboards.com,commercial,Community platforms,ok,,eliminated,1,"C7: Hosted forum with in-page plugins only; no messaging API found (site, help and search checked)."
+tapatalk-groups,Tapatalk Groups,https://www.tapatalk.com,commercial,Community platforms,ok,,eliminated,1,"C7: Hosted forum service; no messaging API found (site, help and search checked); site and support pages read as archived in 2026."
+groups-io,Groups.io,https://groups.io,commercial,Community platforms,ok,,eliminated,1,"C10: Email group service: chat API has join, leave and history but no send, edit or delete of chat messages."
+gaggle-mail,Gaggle Mail,https://gaggle.email,commercial,Community platforms,ok,,eliminated,1,C10: Email list service: API sends group messages but cannot edit or delete them.
+answerbase,Answerbase,https://answerbase.com,commercial,Community platforms,ok,,eliminated,1,"C7: Product Q&A platform; headless API is Q&A content, not messaging."
+influitive,Influitive,https://influitive.com,commercial,Community platforms,ok,,eliminated,1,"C7: Advocacy hub; public API logs events only, not messaging."
+kajabi-communities,Kajabi Communities,https://www.kajabi.com/product/communities,commercial,Community platforms,ok,,eliminated,1,"C7: Public API covers contacts, courses, offers and billing; no community or chat endpoints."
+thinkific-communities,Thinkific Communities,https://www.thinkific.com,commercial,Community platforms,ok,,eliminated,1,"C7: Admin API covers courses, users, groups and orders; no community or chat endpoints."
+podia,Podia,https://www.podia.com,commercial,Community platforms,ok,,eliminated,1,"C7: Help center says there is no public API; no messaging API found (site, help and search checked)."
+uscreen,Uscreen,https://www.uscreen.tv,commercial,Community platforms,ok,,eliminated,1,C7: Video membership platform; Publisher API has no chat messaging.
 whop,Whop,https://whop.com,commercial,Community platforms,ok,,candidate,,
-teachable,Teachable,https://www.teachable.com,commercial,Community platforms,ok,,candidate,,
-learnworlds,LearnWorlds,https://www.learnworlds.com,commercial,Community platforms,ok,,candidate,,
-graphy,Graphy,https://graphy.com,commercial,Community platforms,ok,,candidate,,
-heights-platform,Heights Platform,https://www.heightsplatform.com,commercial,Community platforms,ok,,candidate,,
-stan,Stan,https://stan.store,commercial,Community platforms,ok,,candidate,,
-systeme-io,Systeme.io,https://systeme.io,commercial,Community platforms,ok,,candidate,,
-highlevel-communities,HighLevel Communities,https://www.gohighlevel.com,commercial,Community platforms,ok,,candidate,,
-ezycourse,EzyCourse,https://ezycourse.com,commercial,Community platforms,ok,,candidate,,
-freshlearn,FreshLearn,https://freshlearn.com,commercial,Community platforms,ok,,candidate,,
-simplero,Simplero,https://simplero.com,commercial,Community platforms,ok,,candidate,,
-membership-io,Membership.io,https://membership.io,commercial,Community platforms,ok,,candidate,,
-ruzuku,Ruzuku,https://www.ruzuku.com,commercial,Community platforms,ok,,candidate,,
-patreon,Patreon,https://www.patreon.com,commercial,Community platforms,ok,,candidate,,
-fourthwall,Fourthwall,https://fourthwall.com,commercial,Community platforms,ok,,candidate,,
-locals,Locals,https://locals.com,commercial,Community platforms,ok,,candidate,,
-memberful,Memberful,https://memberful.com,commercial,Community platforms,ok,,candidate,,
-wix-groups,Wix Groups,https://www.wix.com,commercial,Community platforms,not-confirmed,,candidate,,
-clubhouse,Clubhouse,https://www.clubhouse.com,commercial,Community platforms,ok,,candidate,,
-disciple,Disciple,https://www.disciple.community,commercial,Branded (white-label) community app builders,ok,,candidate,,
-mighty-pro,Mighty Pro,https://www.mightynetworks.com/mighty-pro,commercial,Branded (white-label) community app builders,ok,,candidate,,
+teachable,Teachable,https://www.teachable.com,commercial,Community platforms,ok,,eliminated,1,"C7: API covers courses, users, enrollments and sales; no messaging."
+learnworlds,LearnWorlds,https://www.learnworlds.com,commercial,Community platforms,ok,,eliminated,1,C10: API manages community spaces and members but can only read community posts; no chat.
+graphy,Graphy,https://graphy.com,commercial,Community platforms,ok,,eliminated,1,"C7: Course platform; API gets school data; no messaging API found (site, help and search checked)."
+heights-platform,Heights Platform,https://www.heightsplatform.com,commercial,Community platforms,ok,,eliminated,1,"C9: API lists and creates community channels and reads posts, but cannot add members or post messages."
+stan,Stan,https://stan.store,commercial,Community platforms,ok,,eliminated,1,"C7: Creator storefront; no messaging API found (site, help and search checked)."
+systeme-io,Systeme.io,https://systeme.io,commercial,Community platforms,ok,,eliminated,1,C9: API lists communities and manages memberships; no channel creation and no messaging.
+highlevel-communities,HighLevel Communities,https://www.gohighlevel.com,commercial,Community platforms,ok,,eliminated,1,C7: API covers CRM conversations and publishing posts; no community chat endpoints.
+ezycourse,EzyCourse,https://ezycourse.com,commercial,Community platforms,ok,,eliminated,1,"C7: Course platform whose chat is used in its own app; no messaging API found (site, help and search checked)."
+freshlearn,FreshLearn,https://freshlearn.com,commercial,Community platforms,ok,,eliminated,1,"C7: API covers members, courses, enrollments and payments; no messaging."
+simplero,Simplero,https://simplero.com,commercial,Community platforms,ok,,eliminated,1,C10: API can send chat messages but has no endpoint to edit or delete them.
+membership-io,Membership.io,https://membership.io,commercial,Community platforms,ok,,eliminated,1,"C7: Membership content platform; no messaging API found (site, help and search checked)."
+ruzuku,Ruzuku,https://www.ruzuku.com,commercial,Community platforms,ok,,eliminated,1,"C7: Course platform; no messaging API found (site, help and search checked)."
+patreon,Patreon,https://www.patreon.com,commercial,Community platforms,ok,,eliminated,1,"C7: API covers campaigns, members, posts, lives and webhooks; no messaging."
+fourthwall,Fourthwall,https://fourthwall.com,commercial,Community platforms,ok,,eliminated,1,"C7: Creator shop platform; Platform API manages the shop, with no messaging."
+locals,Locals,https://locals.com,commercial,Community platforms,ok,,eliminated,1,"C7: Creator community site; no messaging API found (site, help and search checked)."
+memberful,Memberful,https://memberful.com,commercial,Community platforms,ok,,eliminated,1,"C7: Membership billing; GraphQL API covers members and plans, not messaging."
+wix-groups,Wix Groups,https://www.wix.com,commercial,Community platforms,not-confirmed,,eliminated,1,C9: Messaging API is between a business and a contact; no member group channels can be created.
+clubhouse,Clubhouse,https://www.clubhouse.com,commercial,Community platforms,ok,,eliminated,1,"C7: Consumer audio and chat app; no messaging API found (site, help and search checked); help center read as archived 2026-10-19."
+disciple,Disciple,https://www.disciple.community,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: API covers users, groups, posts and events; no chat messaging."
+mighty-pro,Mighty Pro,https://www.mightynetworks.com/mighty-pro,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C10: Uses the same API as Mighty Networks, which can create and delete chat messages but lists no call for editing one."
 circle-plus,Circle Plus,https://circle.so/plus/branded-app,commercial,Branded (white-label) community app builders,ok,,candidate,,
-honeycommb,Honeycommb,https://www.honeycommb.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-passion-io,Passion.io,https://passion.io,commercial,Branded (white-label) community app builders,ok,,candidate,,
-buddyboss,BuddyBoss,https://buddyboss.com,commercial,Branded (white-label) community app builders,ok,commercial product on an open source WordPress core,candidate,,
-groupapp,GroupApp,https://www.group.app,commercial,Branded (white-label) community app builders,ok,,candidate,,
+honeycommb,Honeycommb,https://www.honeycommb.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Community app builder; offers outgoing webhooks and Zapier actions; no API to read and send chat found (archived site and help, and search checked)."
+passion-io,Passion.io,https://passion.io,commercial,Branded (white-label) community app builders,ok,,eliminated,1,C9: Only programmatic messaging seen is Zapier send-to-channel and send-DM actions; no channel creation or member management.
+buddyboss,BuddyBoss,https://buddyboss.com,commercial,Branded (white-label) community app builders,ok,commercial product on an open source WordPress core,eliminated,1,C10: WordPress community plugin; its REST API creates and deletes whole message threads but cannot edit or delete a single message.
+groupapp,GroupApp,https://www.group.app,commercial,Branded (white-label) community app builders,ok,,eliminated,1,C8: Direct messages need each member to connect a GroupApp account; no sign-in through F3's own login or server-issued member tokens is documented.
 social-plus,social.plus,https://www.social.plus,commercial,Branded (white-label) community app builders,ok,formerly Amity; also a build-it-yourself SDK,candidate,,
-buildfire,BuildFire,https://buildfire.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-goodbarber,GoodBarber,https://www.goodbarber.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-shoutem,Shoutem,https://shoutem.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
+buildfire,BuildFire,https://buildfire.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,C7: SDK is for plugins inside BuildFire apps; public APIs have no messaging.
+goodbarber,GoodBarber,https://www.goodbarber.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: App builder; public APIs cover users, groups, push and content; no chat messaging."
+shoutem,Shoutem,https://shoutem.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,C7: App builder whose chat is a Sendbird extension; no messaging API of its own found.
 appy-pie,Appy Pie,https://www.appypie.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-clowder,Clowder,https://clowder.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-membercentric,MemberCentric,https://membercentric.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-raftr,Raftr,https://www.raftr.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-whova,Whova,https://whova.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-swapcard,Swapcard,https://www.swapcard.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-eventmobi,EventMobi,https://www.eventmobi.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-guidebook,Guidebook,https://www.guidebook.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-apollos,Apollos,https://apollos.com,commercial,Branded (white-label) community app builders,ok,,candidate,,
-higher-logic-thrive,Higher Logic Thrive,https://www.higherlogic.com/thrive/,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-momentive-community,Momentive Community,https://momentivesoftware.com/products/community/,commercial,"Association, membership and alumni software with community features",ok,new in 2026; Personify CommUnity folded into Momentive,candidate,,
+clowder,Clowder,https://clowder.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Association app; no messaging API found (site, help and search checked)."
+membercentric,MemberCentric,https://membercentric.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Listed as the mobile app for Higher Logic communities; no messaging API found (site, help and search checked)."
+raftr,Raftr,https://www.raftr.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Campus community app; no messaging API found (site, help and search checked)."
+whova,Whova,https://whova.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Event app with a community board; no messaging API found (site, help and search checked)."
+swapcard,Swapcard,https://www.swapcard.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Event platform; APIs cover event content, analytics and leads, with no call to send chat messages."
+eventmobi,EventMobi,https://www.eventmobi.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Event app; no messaging API found (site, help and search checked)."
+guidebook,Guidebook,https://www.guidebook.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,C9: Event app API has organizer-to-attendee inbox messages; no member chat channels can be created (inboxes are read-only).
+apollos,Apollos,https://apollos.com,commercial,Branded (white-label) community app builders,ok,,eliminated,1,"C7: Church app service; no messaging API found (site, help and search checked)."
+higher-logic-thrive,Higher Logic Thrive,https://www.higherlogic.com/thrive/,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C9: The API handles discussions, private messages and community invitations but cannot create communities or remove members."
+momentive-community,Momentive Community,https://momentivesoftware.com/products/community/,commercial,"Association, membership and alumni software with community features",ok,new in 2026; Personify CommUnity folded into Momentive,eliminated,1,"C7: Association online community with its own apps; no messaging API found (site, help and search checked)"
 memberclicks-community,MemberClicks Community,https://memberclicks.com/add-ons/community/,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-wild-apricot,Wild Apricot,https://www.wildapricot.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-tradewing,Tradewing,https://www.tradewing.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-forj,Forj,https://www.forj.ai,commercial,"Association, membership and alumni software with community features",ok,absorbed Mobilize,candidate,,
-breezio,Breezio,https://breezio.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-glue-up,Glue Up,https://www.glueup.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-raklet,Raklet,https://www.raklet.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
+wild-apricot,Wild Apricot,https://www.wildapricot.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: API covers contacts, events, payments and one-off push messages to a contact (send only); no chat channels or message history."
+tradewing,Tradewing,https://www.tradewing.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Association community platform with vendor-built integrations; no messaging API found (site, help and search checked)."
+forj,Forj,https://www.forj.ai,commercial,"Association, membership and alumni software with community features",ok,absorbed Mobilize,eliminated,1,"C7: The public API (Journey by Forj) covers groups, members, activities, courses and purchases; it has no messages or posts."
+breezio,Breezio,https://breezio.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Community platform with threaded discussions that advertises undocumented AMS integration APIs; no messaging API found (site, help and search checked)."
+glue-up,Glue Up,https://www.glueup.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: The open API covers users, events, subscriptions, memberships and finance; no messaging."
+raklet,Raklet,https://www.raklet.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: REST API covers contacts, memberships, payments, events and board posts; no chat or direct messages."
 growthzone,GrowthZone,https://www.growthzone.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-yourmembership,YourMembership,https://www.yourmembership.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-imis,iMIS,https://www.imis.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-re-members,re:Members,https://www.remembers.com,commercial,"Association, membership and alumni software with community features",ok,formerly Billhighway and Impexium,candidate,,
-aptify,Aptify,https://www.aptify.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-fonteva,Fonteva,https://fonteva.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-nimble-ams,Nimble AMS,https://www.nimbleams.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-novi-ams,Novi AMS,https://www.noviams.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-rhythm,Rhythm,https://www.rhythmsoftware.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-wicket,Wicket,https://wicket.io,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
+yourmembership,YourMembership,https://www.yourmembership.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C3: Member feed with posts, comments, likes and one-recipient private messages; no emoji reactions or group direct messages."
+imis,iMIS,https://www.imis.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: REST API covers contacts, groups, events and communication records; no chat messaging."
+re-members,re:Members,https://www.remembers.com,commercial,"Association, membership and alumni software with community features",ok,formerly Billhighway and Impexium,eliminated,1,"C7: Association management software; no messaging API found (site, help and search checked)"
+aptify,Aptify,https://www.aptify.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Association management software with a data integration REST API; no messaging API found (site, help and search checked)"
+fonteva,Fonteva,https://fonteva.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Salesforce membership software whose API covers membership, orders and payments; no messaging API found (site, help and search checked)"
+nimble-ams,Nimble AMS,https://www.nimbleams.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Salesforce association management software; no messaging API found (site, help and search checked)"
+novi-ams,Novi AMS,https://www.noviams.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: API covers members, events, blogs, ecommerce and webhooks; no messaging."
+rhythm,Rhythm,https://www.rhythmsoftware.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Association management software; its API covers contacts, membership, committees, events and finance, not messaging (docs index read as archived 2026-11-19)."
+wicket,Wicket,https://wicket.io,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Member data API; its Messages resource can only list, read and delete records, with no send and no chat."
 starchapter,StarChapter,https://starchapter.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-silkstart,SilkStart,https://www.silkstart.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-clubexpress,ClubExpress,https://www.clubexpress.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
+silkstart,SilkStart,https://www.silkstart.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Association management software; no messaging API found (site, help and search checked)"
+clubexpress,ClubExpress,https://www.clubexpress.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,C7: The only documented web service verifies membership; no messaging.
 memberplanet,memberplanet,https://www.memberplanet.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-member365,Member365,https://member365.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-memberleap,MemberLeap,https://memberleap.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-membernova,MemberNova,https://membernova.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-clubrunner,ClubRunner,https://site.clubrunner.ca,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
+member365,Member365,https://member365.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: REST API covers contacts, events, forms and tasks; no messaging API found (site, help and search checked)"
+memberleap,MemberLeap,https://memberleap.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,C7: Vendor states there is no open API; the managed API covers member and event data only.
+membernova,MemberNova,https://membernova.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Club membership software; no messaging API found (site, help and search checked)"
+clubrunner,ClubRunner,https://site.clubrunner.ca,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Club management software; no messaging API found (site, help and search checked)"
 dacdb,DACdb,https://www.dacdb.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-join-it,Join It,https://joinit.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-membershipworks,MembershipWorks,https://membershipworks.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-tidyhq,TidyHQ,https://tidyhq.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-hello-club,Hello Club,https://helloclub.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-myclubhouse,myClubhouse,https://www.myclubhouse.co.uk,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-neon-one,Neon One,https://neonone.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-open-social,Open Social,https://www.getopensocial.com,commercial,"Association, membership and alumni software with community features",ok,commercial service on an open source base,candidate,,
-almabase,Almabase,https://www.almabase.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-gravyty-graduway,Gravyty / Graduway,https://gravyty.com/graduway/,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
+join-it,Join It,https://joinit.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: API covers memberships, payments, events and webhooks; no messaging."
+membershipworks,MembershipWorks,https://membershipworks.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Website membership software; no messaging API found (site, help and search checked)"
+tidyhq,TidyHQ,https://tidyhq.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: API covers contacts, groups, memberships, events, invoices and email; no chat messaging."
+hello-club,Hello Club,https://helloclub.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Club management software whose API gives access to club data; no messaging API found (site, help and search checked)"
+myclubhouse,myClubhouse,https://www.myclubhouse.co.uk,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: API reads events, bookings, users and ride results; no messaging."
+neon-one,Neon One,https://neonone.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: REST API covers constituents, donations, memberships, events and campaigns; no messaging."
+open-social,Open Social,https://www.getopensocial.com,commercial,"Association, membership and alumni software with community features",ok,commercial service on an open source base,eliminated,1,"C7: Self-hosted community software whose GraphQL API creates only events, topics and uploads; it cannot send messages or posts."
+almabase,Almabase,https://www.almabase.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Alumni platform whose API covers records, gifts and events; no messaging API found (site, help and search checked)"
+gravyty-graduway,Gravyty / Graduway,https://gravyty.com/graduway/,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Alumni community and mentoring platform; no messaging API found (site, help and search checked)"
 peoplegrove,PeopleGrove,https://www.peoplegrove.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-360alumni,360Alumni,https://www.360alumni.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-aluminati,Aluminati,https://www.aluminati.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-alumnforce,AlumnForce,https://www.alumnforce.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-protopia,Protopia,https://protopia.co,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-campusgroups,CampusGroups,https://www.readyeducation.com/campusgroups/,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-omegafi,OmegaFi,https://www.omegafi.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-greektrack,GreekTrack,https://www.greektrack.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-hustle,Hustle,https://hustle.com,commercial,"Association, membership and alumni software with community features",ok,,candidate,,
-heylo,Heylo,https://www.heylo.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-sweatpals,Sweatpals,https://sweatpals.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-strava-clubs,Strava Clubs,https://www.strava.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-meetup,Meetup,https://www.meetup.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-luma,Luma,https://luma.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-partiful,Partiful,https://partiful.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-pacely,Pacely,https://pacely.app,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-run-club,Run Club,https://runclub.app,commercial,"Fitness, sports team and club apps",not-confirmed,,candidate,,
-sugarwod,SugarWOD,https://www.sugarwod.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-wodify,Wodify,https://www.wodify.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-trainheroic,TrainHeroic,https://www.trainheroic.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-spond,Spond,https://www.spond.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-teamsnap,TeamSnap,https://www.teamsnap.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-heja,Heja,https://heja.io,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-sportsengine,SportsEngine,https://www.sportsengine.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-teamreach,TeamReach,https://teamreach.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-sportlyzer,Sportlyzer,https://www.sportlyzer.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-stack-team-app,Stack Team App,https://www.teamapp.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-pitchero,Pitchero,https://www.pitchero.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-benchapp,BenchApp,https://www.benchapp.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
+360alumni,360Alumni,https://www.360alumni.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Alumni CRM and community platform; no messaging API found (site, help and search checked)"
+aluminati,Aluminati,https://www.aluminati.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Alumni community platform; no messaging API found (site, help and search checked)"
+alumnforce,AlumnForce,https://www.alumnforce.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Alumni community platform; no messaging API found (site, help and search checked)"
+protopia,Protopia,https://protopia.co,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Managed alumni and donor matching service; no messaging API found (site, help and search checked)"
+campusgroups,CampusGroups,https://www.readyeducation.com/campusgroups/,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Student engagement platform with a data export API; no messaging API found (site, help and search checked)"
+omegafi,OmegaFi,https://www.omegafi.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Chapter management software; no messaging API found (site, help and search checked)"
+greektrack,GreekTrack,https://www.greektrack.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,"C7: Fraternity and sorority management software; no messaging API found (site, help and search checked)"
+hustle,Hustle,https://hustle.com,commercial,"Association, membership and alumni software with community features",ok,,eliminated,1,C7: Texting service: the API sends SMS texts to phone numbers; it has no in-app chat client or channels.
+heylo,Heylo,https://www.heylo.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Community group app whose API covers events, attendance, roles and members only: no messaging API found (site, help and search checked)"
+sweatpals,Sweatpals,https://sweatpals.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Event and community app with Zapier and Meta Pixel integrations only: no messaging API found (site, help and search checked)"
+strava-clubs,Strava Clubs,https://www.strava.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Fitness app whose API covers activities, athletes, clubs, routes and segments only: no messaging API found (site, help and search checked)"
+meetup,Meetup,https://www.meetup.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Events platform whose API covers events, groups and network administration only: no messaging API found (site, help and search checked)"
+luma,Luma,https://luma.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Event platform whose API covers events, guests, contacts, email blasts and webhooks only: no messaging API found (site, help and search checked)"
+partiful,Partiful,https://partiful.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Event invitation app used through its own apps: no messaging API found (site, help and search checked)"
+pacely,Pacely,https://pacely.app,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Screen-time app for families and teams, with an assistant connector for limits only: no messaging API found (site, help and search checked)"
+run-club,Run Club,https://runclub.app,commercial,"Fitness, sports team and club apps",not-confirmed,,eliminated,1,"C1: The listed site runclub.app is a parked domain offered for sale, so the listed product is not available."
+sugarwod,SugarWOD,https://www.sugarwod.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Gym workout app whose API covers athletes, lifts, movements and workouts only: no messaging API found (site, help and search checked)"
+wodify,Wodify,https://www.wodify.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: API can send in-app chat messages but lists no endpoint to read them or manage chats, so members can read them only in Wodify's own apps."
+trainheroic,TrainHeroic,https://www.trainheroic.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Training app whose help article states its API is closed: no messaging API found (site, help and search checked)"
+spond,Spond,https://www.spond.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team app whose help center says there is no open API: no messaging API found (site, help and search checked)"
+teamsnap,TeamSnap,https://www.teamsnap.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: API covers rosters, events, forum posts and email or alert broadcasts; its team chat resource only sends push, with no endpoint to send or read chat messages."
+heja,Heja,https://heja.io,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team app used through its own apps: no messaging API found (site, help and search checked)"
+sportsengine,SportsEngine,https://www.sportsengine.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Sports management platform whose GraphQL API covers organizations, profiles, teams, events and registrations only: no messaging API found (site, help and search checked)"
+teamreach,TeamReach,https://teamreach.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team app used through its own apps: no messaging API found (site, help and search checked)"
+sportlyzer,Sportlyzer,https://www.sportlyzer.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Sports club management app used through its own apps: no messaging API found (site, help and search checked)"
+stack-team-app,Stack Team App,https://www.teamapp.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team and club app builder used through its own apps: no messaging API found (site, help and search checked)"
+pitchero,Pitchero,https://www.pitchero.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Sports club website and app service: no messaging API found (site, help and search checked)"
+benchapp,BenchApp,https://www.benchapp.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Its AI assistant connector handles attendance, rosters, schedules, reminders and payments, with no chat send or read; no messaging API found."
 klubraum,Klubraum,https://klubraum.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
 teamplus,TeamPlus,https://player.plus,commercial,"Fitness, sports team and club apps",ok,formerly PlayerPlus / SpielerPlus,candidate,,
-sporteasy,SportEasy,https://www.sporteasy.net,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-sportmember,SportMember,https://www.sportmember.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-teamlinkt,TeamLinkt,https://teamlinkt.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-gamechanger,GameChanger,https://gc.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-leagueapps,LeagueApps,https://leagueapps.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-playmetrics,PlayMetrics,https://app.playmetrics.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-mojo,Mojo,https://mojo.sport,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-360player,360Player,https://www.360player.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-sportsyou,sportsYou,https://sportsyou.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-crossbar,Crossbar,https://www.crossbar.org,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-jersey-watch,Jersey Watch,https://www.jerseywatch.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
+sporteasy,SportEasy,https://www.sporteasy.net,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team and club management app: no messaging API found (site, help and search checked)"
+sportmember,SportMember,https://www.sportmember.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Club management app used through its own apps and website: no messaging API found (site, help and search checked)"
+teamlinkt,TeamLinkt,https://teamlinkt.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Youth sports management app: no messaging API found (site, help and search checked)"
+gamechanger,GameChanger,https://gc.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team scorekeeping app whose only embed is a scoreboard widget: no messaging API found (site, help and search checked)"
+leagueapps,LeagueApps,https://leagueapps.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Youth sports platform whose API covers programs, members, registrations and transactions only: no messaging API found (site, help and search checked)"
+playmetrics,PlayMetrics,https://app.playmetrics.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Youth sports club management platform: no messaging API found (site, help and search checked)"
+mojo,Mojo,https://mojo.sport,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Youth sports coaching app: no messaging API found (site, help and search checked)"
+360player,360Player,https://www.360player.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Sports club management platform: no messaging API found (site, help and search checked)"
+sportsyou,sportsYou,https://sportsyou.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Team communication app used through its own apps: no messaging API found (site, help and search checked)"
+crossbar,Crossbar,https://www.crossbar.org,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Youth sports management platform: no messaging API found (site, help and search checked)"
+jersey-watch,Jersey Watch,https://www.jerseywatch.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Youth sports website and registration platform: no messaging API found (site, help and search checked)"
 clubee,Clubee,https://get.clubee.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-squadi,Squadi,https://squadi.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-teamstuff,Teamstuff,https://teamstuff.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
+squadi,Squadi,https://squadi.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Sports competition and club management platform: no messaging API found (site, help and search checked)"
+teamstuff,Teamstuff,https://teamstuff.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,C1: App Store listing was last updated 2018-05-27 and the teamstuff.com domain is for sale.
 opensports,OpenSports,https://opensports.net,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-clubspot,Clubspot,https://theclubspot.com,commercial,"Fitness, sports team and club apps",ok,,candidate,,
-clubspace,ClubSpace,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-tinyclub,TinyClub,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-pinch,Pinch,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-clubster,Clubster,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-society,Society,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-the-club-hub,The Club Hub,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-flare,Flare,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-chapter-app,Chapter App,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-chapterfire,ChapterFire,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-onrun,onRun,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-runpal,RunPal,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-clubapp,ClubApp,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-memberday,MemberDay,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,candidate,,
-subsplash,Subsplash,https://www.subsplash.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-planning-center,Planning Center,https://www.planningcenter.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-realm,Realm,https://www.acstechnologies.com,commercial,"Faith, scouting and school group apps",ok,ACS Technologies,candidate,,
-ministryplatform,MinistryPlatform,https://www.acstechnologies.com/ministryplatform/,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-pushpay-churchstaq,Pushpay / ChurchStaq,https://pushpay.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-tithely,Tithely,https://get.tithe.ly,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-breeze,Breeze,https://www.breezechms.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-elvanto,Elvanto,https://www.elvanto.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-flocknote,Flocknote,https://flocknote.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-gloo,Gloo,https://gloo.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-faithlife,Faithlife,https://faithlife.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-text-in-church,Text In Church,https://textinchurch.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-ekklesia,Ekklesia,https://ekklesia.app,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-church-social,Church Social,https://churchsocial.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-chmeetings,ChMeetings,https://www.chmeetings.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-churchteams,Churchteams,https://go.churchteams.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-churchtrac,ChurchTrac,https://www.churchtrac.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-one-church-software,One Church Software,https://onechurchsoftware.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-touchpoint,TouchPoint,https://www.touchpointsoftware.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-fellowship-one,Fellowship One,https://www.fellowshipone.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-aware3,aware3,https://aware3.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-myparish-app,myParish App,https://myparishapp.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-parishsoft,ParishSOFT,https://www.parishsoft.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-trooptrack,TroopTrack,https://trooptrack.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-troopwebhost,TroopWebHost,https://troopwebhost.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-remind,Remind,https://www.remind.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-parentsquare,ParentSquare,https://www.parentsquare.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-classdojo,ClassDojo,https://www.classdojo.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-bloomz,Bloomz,https://bloomz.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-konstella,Konstella,https://www.konstella.com,commercial,"Faith, scouting and school group apps",ok,,candidate,,
-band,BAND,https://www.band.us,commercial,Consumer group messengers and social group products,ok,,candidate,,
-groupme,GroupMe,https://groupme.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-whatsapp-communities,WhatsApp Communities,https://www.whatsapp.com/communities,commercial,Consumer group messengers and social group products,ok,,candidate,,
-telegram,Telegram,https://telegram.org,commercial,Consumer group messengers and social group products,ok,,candidate,,
-signal,Signal,https://signal.org,commercial,Consumer group messengers and social group products,ok,also open source,candidate,,
-facebook-groups,Facebook Groups,https://www.facebook.com/groups/,commercial,Consumer group messengers and social group products,ok,,candidate,,
-messenger,Messenger,https://www.messenger.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-microsoft-teams-free-communities,Microsoft Teams Free Communities,https://support.microsoft.com/en-us/teams/free/communities/what-are-communities-and-channels-in-microsoft-teams-free,commercial,Consumer group messengers and social group products,ok,,candidate,,
-viber,Viber,https://www.viber.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-line,LINE,https://www.line.me,commercial,Consumer group messengers and social group products,ok,,candidate,,
-kakaotalk,KakaoTalk,https://kakaocorp.com/page/service/service/KakaoTalk,commercial,Consumer group messengers and social group products,ok,,candidate,,
-wechat,WeChat,https://www.wechat.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-threema,Threema,https://threema.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-marco-polo,Marco Polo,https://www.marcopolo.me,commercial,Consumer group messengers and social group products,ok,,candidate,,
-reddit,Reddit,https://www.reddit.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-nextdoor,Nextdoor,https://nextdoor.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-linkedin-groups,LinkedIn Groups,https://www.linkedin.com/groups,commercial,Consumer group messengers and social group products,ok,,candidate,,
-x-communities,X Communities,https://x.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-mewe,MeWe,https://mewe.com,commercial,Consumer group messengers and social group products,ok,,candidate,,
-bff,BFF,https://bumble.com/bff,commercial,Consumer group messengers and social group products,ok,Bumble; successor to Geneva,candidate,,
+clubspot,Clubspot,https://theclubspot.com,commercial,"Fitness, sports team and club apps",ok,,eliminated,1,"C7: Club management software whose API covers members, orders, reservations and events only: no messaging API found (site, help and search checked)"
+clubspace,ClubSpace,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Two unrelated club apps use this name, both used through their own apps and sites: no messaging API found (site, help and search checked)"
+tinyclub,TinyClub,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C1: The App Store entry is no longer available, and no Google Play listing or official site was found."
+pinch,Pinch,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Community and event management app: no messaging API found (site, help and search checked)"
+clubster,Clubster,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Club engagement app used through its own apps and website: no messaging API found (site, help and search checked)"
+society,Society,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Club and society app used through its own apps: no messaging API found (site, help and search checked)"
+the-club-hub,The Club Hub,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: School student-life platform: no messaging API found (site, help and search checked)"
+flare,Flare,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Group chat and events app used through its own apps: no messaging API found (site, help and search checked)"
+chapter-app,Chapter App,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C1: App Store listing for Chapter App was last updated 2024-02-01, and no newer dated update was found."
+chapterfire,ChapterFire,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Community app, now GroupFire, whose integrations are webhooks, calendars and an assistant connector for events and chapter data: no messaging API found (site, help and search checked)"
+onrun,onRun,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Running app whose API covers events, runners, clubs, races and checkout only: no messaging API found (site, help and search checked)"
+runpal,RunPal,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Running club app used through its own app: no messaging API found (site, help and search checked)"
+clubapp,ClubApp,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Name used by club apps (SMA ClubApp, AllUnited ClubApp) that are used through their own apps: no messaging API found (site, help and search checked)"
+memberday,MemberDay,,commercial,"Fitness, sports team and club apps",not-confirmed,seen only in app-store listings,eliminated,1,"C7: Club management software with a built-in member chat: no messaging API found (site, help and search checked)"
+subsplash,Subsplash,https://www.subsplash.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: REST API covers groups, members, events, media, giving and push notifications; no chat messages."
+planning-center,Planning Center,https://www.planningcenter.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: The public Chat API documents only the organization record, with no message or channel endpoints."
+realm,Realm,https://www.acstechnologies.com,commercial,"Faith, scouting and school group apps",ok,ACS Technologies,eliminated,1,"C7: Church management software with its own chat; no messaging API found (site, help and search checked); the vendor's developer docs cover other products."
+ministryplatform,MinistryPlatform,https://www.acstechnologies.com/ministryplatform/,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: REST API covers records, files and email and text communications; no chat channels."
+pushpay-churchstaq,Pushpay / ChurchStaq,https://pushpay.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: APIs cover church database records, groups, events and giving; no chat messaging."
+tithely,Tithely,https://get.tithe.ly,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Public API covers payments, accounts and organizations; nothing for its app's group chat."
+breeze,Breeze,https://www.breezechms.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API covers people, events, giving, forms and tags; no messaging."
+elvanto,Elvanto,https://www.elvanto.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API covers people, groups, services, songs, calendar and financials; no messaging."
+flocknote,Flocknote,https://flocknote.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Church email and text messaging service; no messaging API found (site, help and search checked)"
+gloo,Gloo,https://gloo.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,C7: Developer APIs are for AI text generation (its AI chat API is retired); no member-to-member messaging.
+faithlife,Faithlife,https://faithlife.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Church and Bible study platform; its API covers accounts, groups, notes and comments, not messaging (docs read as archived 2026-11-09)."
+text-in-church,Text In Church,https://textinchurch.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API sends and lists SMS, email and voice broadcasts; no in-app chat or channels."
+ekklesia,Ekklesia,https://ekklesia.app,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: The listed site shows only a placeholder for an NFT Bible project (dated 2022); no messaging API found (site, help and search checked)"
+church-social,Church Social,https://churchsocial.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,C7: REST API covers only public events and sermons.
+chmeetings,ChMeetings,https://www.chmeetings.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API covers people, groups, giving and news posts, with comments read-only; no chat or direct messages."
+churchteams,Churchteams,https://go.churchteams.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Church management software; no messaging API found (site, help and search checked)"
+churchtrac,ChurchTrac,https://www.churchtrac.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Church management software; no messaging API found (site, help and search checked)"
+one-church-software,One Church Software,https://onechurchsoftware.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API covers people, groups, giving and email and text logs; no endpoints for chat."
+touchpoint,TouchPoint,https://www.touchpointsoftware.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,C7: API covers church records and email queueing; no chat messaging.
+fellowship-one,Fellowship One,https://www.fellowshipone.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API covers people, groups and events; no messaging."
+aware3,aware3,https://aware3.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Church app (now FACTS); no messaging API found (site, help and search checked)"
+myparish-app,myParish App,https://myparishapp.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Parish app; no messaging API found (site, help and search checked)"
+parishsoft,ParishSOFT,https://www.parishsoft.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,C7: Family Suite API covers parish records; no messaging endpoints.
+trooptrack,TroopTrack,https://trooptrack.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: API covers events, achievements, photos, users and mailing lists; no messaging."
+troopwebhost,TroopWebHost,https://troopwebhost.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Scout troop management website; no messaging API found (site, help and search checked)"
+remind,Remind,https://www.remind.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: School messaging service offering only an embeddable share composer; no messaging API found (site, help and search checked)"
+parentsquare,ParentSquare,https://www.parentsquare.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: School and family communication platform; no messaging API found (site, help and search checked)"
+classdojo,ClassDojo,https://www.classdojo.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: ClassDojo says it is only exploring an API, which is not yet available."
+bloomz,Bloomz,https://bloomz.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Partner API is read-only (posts, events, documents, athletics) with webhooks; it cannot send messages."
+konstella,Konstella,https://www.konstella.com,commercial,"Faith, scouting and school group apps",ok,,eliminated,1,"C7: Parent-group app with its own chat; no messaging API found (site, help and search checked)."
+band,BAND,https://www.band.us,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C7: BAND Open API reads and writes bands, posts, comments and albums; it has no chat messaging API."
+groupme,GroupMe,https://groupme.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C8: Every API call uses a GroupMe user's access token, so every member needs a GroupMe account."
+whatsapp-communities,WhatsApp Communities,https://www.whatsapp.com/communities,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Business APIs only; group participants join by invite and chat in WhatsApp itself.
+telegram,Telegram,https://telegram.org,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C8: Client API requires each user to log in to a Telegram account.
+signal,Signal,https://signal.org,commercial,Consumer group messengers and social group products,ok,also open source,eliminated,1,"C7: Consumer messenger; no messaging API found (site, help and search checked); published docs are encryption specifications (support pages read as archived 2026-12-20)."
+facebook-groups,Facebook Groups,https://www.facebook.com/groups/,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C7: Meta deprecated the Groups API in Graph API v19.0, so groups are usable only in Facebook's apps."
+messenger,Messenger,https://www.messenger.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Messenger Platform only lets business Pages reply to people who message them in Messenger; no client or group API.
+microsoft-teams-free-communities,Microsoft Teams Free Communities,https://support.microsoft.com/en-us/teams/free/communities/what-are-communities-and-channels-in-microsoft-teams-free,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C7: Microsoft Graph chat messaging does not support personal Microsoft accounts, so communities are usable only in Teams."
+viber,Viber,https://www.viber.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Developer API is a bot API; members would chat in Viber's own apps.
+line,LINE,https://www.line.me,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Developer API is the Messaging API for bots; members chat in LINE's own apps.
+kakaotalk,KakaoTalk,https://kakaocorp.com/page/service/service/KakaoTalk,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Message API only sends template messages to oneself or friends; there is no chat read or group API.
+wechat,WeChat,https://www.wechat.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Developer APIs are for service and official accounts; members chat in WeChat itself.
+threema,Threema,https://threema.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Gateway API only sends and receives messages for a business Threema ID; members chat in Threema's apps.
+marco-polo,Marco Polo,https://www.marcopolo.me,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C7: Video messaging app; no messaging API found (site, help and search checked)."
+reddit,Reddit,https://www.reddit.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C8: The API, including private messages, acts for logged-in Reddit accounts, so every member needs one."
+nextdoor,Nextdoor,https://nextdoor.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,C7: Developer APIs cover publishing posts and searching public content; no messaging API.
+linkedin-groups,LinkedIn Groups,https://www.linkedin.com/groups,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C8: Messaging API is restricted to approved partners and acts for LinkedIn members, so every member needs a LinkedIn account."
+x-communities,X Communities,https://x.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C8: Chat API acts for authenticated X users, so every member needs an X account."
+mewe,MeWe,https://mewe.com,commercial,Consumer group messengers and social group products,ok,,eliminated,1,"C8: Developer-preview API works with signed-in MeWe accounts, so every member would need a MeWe account."
+bff,BFF,https://bumble.com/bff,commercial,Consumer group messengers and social group products,ok,Bumble; successor to Geneva,eliminated,1,"C7: Consumer friend-finding app; no messaging API found (site, help and search checked); help center read as archived 2026-12-19."
 mattermost,Mattermost,https://mattermost.com,open-source,Team chat (Slack-style),ok,paid tiers available,candidate,,
 mostlymatter,Mostlymatter,https://framagit.org/framasoft/framateam/mostlymatter,open-source,Team chat (Slack-style),ok,Mattermost fork,candidate,,
 rocket-chat,Rocket.Chat,https://www.rocket.chat,open-source,Team chat (Slack-style),ok,paid tiers available,candidate,,
 zulip,Zulip,https://zulip.com,open-source,Team chat (Slack-style),ok,hosted option: Zulip Cloud,candidate,,
-campfire,Campfire,https://once.com/campfire,open-source,Team chat (Slack-style),ok,37signals; open source since August 2025,candidate,,
+campfire,Campfire,https://once.com/campfire,open-source,Team chat (Slack-style),ok,37signals; open source since August 2025,eliminated,1,C9: The bot API covers messages and reactions in existing rooms; creating rooms and changing members works only through its own web app.
 chatto,Chatto,https://github.com/chattocorp/chatto,open-source,Team chat (Slack-style),ok,,candidate,,
 nextcloud-talk,Nextcloud Talk,https://nextcloud.com/talk,open-source,Team chat (Slack-style),ok,,candidate,,
-twake-chat,Twake Chat,https://twake.app,open-source,Team chat (Slack-style),ok,,candidate,,
+twake-chat,Twake Chat,https://twake.app,open-source,Team chat (Slack-style),ok,,eliminated,1,"C7: Client only: a Flutter app for the Matrix protocol, with no chat server of its own."
 raven,Raven,https://github.com/frappe/raven,open-source,Team chat (Slack-style),ok,,candidate,,
 huly,Huly,https://huly.io,open-source,Team chat (Slack-style),ok,,candidate,,
 intabia-fusion,Intabia Fusion,https://github.com/intabia-fusion/platform,open-source,Team chat (Slack-style),ok,,candidate,,
-tailchat,Tailchat,https://tailchat.msgbyte.com,open-source,Team chat (Slack-style),ok,,candidate,,
-colanode,Colanode,https://colanode.com,open-source,Team chat (Slack-style),ok,,candidate,,
+tailchat,Tailchat,https://tailchat.msgbyte.com,open-source,Team chat (Slack-style),ok,,eliminated,1,"C10: The message service can send, recall and delete messages but has no action to edit one, so F3's server cannot update a posted message."
+colanode,Colanode,https://colanode.com,open-source,Team chat (Slack-style),ok,,eliminated,1,"C7: Slack and Notion alternative with its own web and desktop apps: no messaging API found (site, help and search checked)."
 macro,Macro,https://macro.com,open-source,Team chat (Slack-style),ok,,candidate,,
 buzz,Buzz,https://buzz.xyz,open-source,Team chat (Slack-style),ok,Block; developer preview,candidate,,
-mezon,Mezon,https://mezon.ai,open-source,Team chat (Slack-style),ok,,candidate,,
-hazel,Hazel,https://hazel.sh,open-source,Team chat (Slack-style),ok,custom licence,candidate,,
-tuff,Tuff,https://github.com/usetuff/tuff,open-source,Team chat (Slack-style),ok,,candidate,,
-onecamp,OneCamp,https://github.com/OneMana-Soft/OneCamp-fe,open-source,Team chat (Slack-style),ok,,candidate,,
+mezon,Mezon,https://mezon.ai,open-source,Team chat (Slack-style),ok,,eliminated,1,C8: Every member needs a Mezon account on the vendor's hosted service; the light SDK signs in with a Mezon identity token.
+hazel,Hazel,https://hazel.sh,open-source,Team chat (Slack-style),ok,custom licence,eliminated,1,"C9: The bot API covers messages, threads and reactions, but has no call to create channels or to add or remove members."
+tuff,Tuff,https://github.com/usetuff/tuff,open-source,Team chat (Slack-style),ok,,eliminated,1,C9: The API documentation says channel (project) members cannot be added with an API token.
+onecamp,OneCamp,https://github.com/OneMana-Soft/OneCamp-fe,open-source,Team chat (Slack-style),ok,,eliminated,1,"C9: The public API posts messages and manages tasks, tables and docs, but has no call to create channels or change their members."
 leafen,Leafen,https://github.com/leafen-org/leafen,open-source,Team chat (Slack-style),ok,,candidate,,
 sama,SAMA,https://samacloud.io,open-source,Team chat (Slack-style),ok,,candidate,,
 databag,Databag,https://github.com/balzack/databag,open-source,Team chat (Slack-style),ok,,candidate,,
 tinode,Tinode,https://tinode.co,open-source,Team chat (Slack-style),ok,,candidate,,
-wire,Wire,https://wire.com,open-source,Team chat (Slack-style),ok,paid tiers available,candidate,,
-exo-platform,eXo Platform,https://www.exoplatform.com,open-source,Team chat (Slack-style),ok,,candidate,,
-meeds,Meeds,https://meeds.io,open-source,Team chat (Slack-style),ok,,candidate,,
-onlyoffice-workspace,ONLYOFFICE Workspace,https://github.com/ONLYOFFICE/CommunityServer,open-source,Team chat (Slack-style),ok,,candidate,,
+wire,Wire,https://wire.com,open-source,Team chat (Slack-style),ok,paid tiers available,eliminated,1,"C12: Its conversation permissions have no action for deleting another member's message, and Wire's help says only the sender can delete for everyone, so F3 could not remove a member's message."
+exo-platform,eXo Platform,https://www.exoplatform.com,open-source,Team chat (Slack-style),ok,,eliminated,1,"C7: The published chat API covers only online status, settings, tokens and notifications, not channels or messages."
+meeds,Meeds,https://meeds.io,open-source,Team chat (Slack-style),ok,,eliminated,1,C7: Chat is handed to a separate Matrix server; the documented chat API only links a space to a Matrix room.
+onlyoffice-workspace,ONLYOFFICE Workspace,https://github.com/ONLYOFFICE/CommunityServer,open-source,Team chat (Slack-style),ok,,eliminated,1,"C7: Office suite whose API covers projects, documents and other modules, not its Talk chat: no messaging API found (site, help and search checked)."
 carbonio-ce,Carbonio CE,https://github.com/zextras/carbonio-ws-collaboration-ce,open-source,Team chat (Slack-style),ok,,candidate,,
 grommunio-chat,grommunio Chat,https://github.com/grommunio/grommunio-chat,open-source,Team chat (Slack-style),ok,,candidate,,
-tchap,Tchap,https://github.com/tchapgouv/tchap-web-v4,open-source,Team chat (Slack-style),ok,,candidate,,
+tchap,Tchap,https://github.com/tchapgouv/tchap-web-v4,open-source,Team chat (Slack-style),ok,,eliminated,1,"C7: Client only: a web app for the Matrix protocol built for the French public sector, with no server of its own."
 openim,OpenIM,https://github.com/openimsdk/open-im-server,open-source,Team chat (Slack-style),ok,,candidate,,
-tangsengdaodao,TangSengDaoDao,https://github.com/TangSengDaoDao/TangSengDaoDaoServer,open-source,Team chat (Slack-style),ok,,candidate,,
+tangsengdaodao,TangSengDaoDao,https://github.com/TangSengDaoDao/TangSengDaoDaoServer,open-source,Team chat (Slack-style),ok,,eliminated,1,"C5: The project website, documentation repository and server README are in Chinese only; no English developer documentation was found."
 wukongim,WuKongIM,https://github.com/WuKongIM/WuKongIM,open-source,Team chat (Slack-style),ok,,candidate,,
-wildfire-chat,Wildfire Chat,https://github.com/wildfirechat/im-server,open-source,Team chat (Slack-style),ok,,candidate,,
-lumenim,LumenIM,https://github.com/gzydong/LumenIM,open-source,Team chat (Slack-style),ok,,candidate,,
+wildfire-chat,Wildfire Chat,https://github.com/wildfirechat/im-server,open-source,Team chat (Slack-style),ok,,eliminated,1,C5: The server API documentation and README are in Chinese only; no English files were found in the documentation repository.
+lumenim,LumenIM,https://github.com/gzydong/LumenIM,open-source,Team chat (Slack-style),ok,,eliminated,1,"C1: The last commit was on 2025-10-18 for the web app and 2025-12-19 for its server, both more than 12 months ago."
 teamgram,Teamgram,https://github.com/teamgram/teamgram-server,open-source,Team chat (Slack-style),ok,,candidate,,
-keybase-client,Keybase client,https://github.com/keybase/client,open-source,Team chat (Slack-style),ok,client only; server is closed,candidate,,
-anytype,Anytype,https://anytype.io,open-source,Team chat (Slack-style),ok,"source-available, not strictly open source",candidate,,
-pager,Pager,https://github.com/HeroTools/pager-frontend,open-source,Team chat (Slack-style),ok,stale since 2025,candidate,,
-linen,Linen,https://github.com/Linen-dev/linen.dev,open-source,Team chat (Slack-style),ok,stale since 2024,candidate,,
-twake-workplace,Twake Workplace,https://github.com/linagora/twake-workplace,open-source,Team chat (Slack-style),ok,stale; superseded by Twake Chat,candidate,,
+keybase-client,Keybase client,https://github.com/keybase/client,open-source,Team chat (Slack-style),ok,client only; server is closed,eliminated,1,"C7: The chat API works only through a Keybase app installed and running on the same machine; the web API covers keys, sign-up and login."
+anytype,Anytype,https://anytype.io,open-source,Team chat (Slack-style),ok,"source-available, not strictly open source",eliminated,1,C9: The API can only list and read the members of a space; it has no call to add or remove them.
+pager,Pager,https://github.com/HeroTools/pager-frontend,open-source,Team chat (Slack-style),ok,stale since 2025,eliminated,1,C1: The last human commit in the project repository was on 2025-08-28.
+linen,Linen,https://github.com/Linen-dev/linen.dev,open-source,Team chat (Slack-style),ok,stale since 2024,eliminated,1,C1: The last commit in the project repository was on 2024-12-09.
+twake-workplace,Twake Workplace,https://github.com/linagora/twake-workplace,open-source,Team chat (Slack-style),ok,stale; superseded by Twake Chat,eliminated,1,C1: The last commit in the project repository was on 2024-06-11; its current chat app is listed separately as Twake Chat.
 kandan,Kandan,https://github.com/DamageLabs/kandan,open-source,Team chat (Slack-style),ok,legacy,candidate,,
-campsite,Campsite,https://github.com/campsite/campsite,open-source,Team chat (Slack-style),ok,company closed; code published unmaintained,candidate,,
-gitter-webapp,Gitter webapp,https://gitlab.com/gitterHQ/webapp,open-source,Team chat (Slack-style),ok,legacy; service moved to Matrix,candidate,,
-let-s-chat,Let's Chat,https://github.com/sdelements/lets-chat,open-source,Team chat (Slack-style),ok,archived,candidate,,
-spectrum,Spectrum,https://github.com/withspectrum/spectrum,open-source,Team chat (Slack-style),ok,archived,candidate,,
-the-desk,The Desk,https://github.com/deskhq/the-desk,open-source,Team chat (Slack-style),ok,archived,candidate,,
+campsite,Campsite,https://github.com/campsite/campsite,open-source,Team chat (Slack-style),ok,company closed; code published unmaintained,eliminated,1,C1: The last human commit in the project repository was on 2025-02-04.
+gitter-webapp,Gitter webapp,https://gitlab.com/gitterHQ/webapp,open-source,Team chat (Slack-style),ok,legacy; service moved to Matrix,eliminated,1,C1: The last commit in the web app repository was on 2023-02-15.
+let-s-chat,Let's Chat,https://github.com/sdelements/lets-chat,open-source,Team chat (Slack-style),ok,archived,eliminated,1,"C1: The project repository is archived, with no code changes since 2019."
+spectrum,Spectrum,https://github.com/withspectrum/spectrum,open-source,Team chat (Slack-style),ok,archived,eliminated,1,"C1: The project repository is archived, with no code changes since 2021."
+the-desk,The Desk,https://github.com/deskhq/the-desk,open-source,Team chat (Slack-style),ok,archived,eliminated,1,"C1: The project repository is now archived, although its last release (v1.19.1) was on 2026-10-22."
 stoat,Stoat,https://stoat.chat,open-source,Discord-style community chat,ok,formerly Revolt,candidate,,
 fluxer,Fluxer,https://fluxer.com,open-source,Discord-style community chat,ok,,candidate,,
 spacebar,Spacebar,https://spacebar.chat,open-source,Discord-style community chat,ok,formerly Fosscord,candidate,,
-fermi,Fermi,https://github.com/MathMan05/Fermi,open-source,Discord-style community chat,ok,,candidate,,
-polyphony-polyproto,Polyphony / polyproto,https://codeberg.org/polyphony,open-source,Discord-style community chat,ok,,candidate,,
-valour,Valour,https://valour.gg,open-source,Discord-style community chat,ok,,candidate,,
+fermi,Fermi,https://github.com/MathMan05/Fermi,open-source,Discord-style community chat,ok,,eliminated,1,"C7: Client only: a web app for Spacebar-compatible servers, with no server of its own."
+polyphony-polyproto,Polyphony / polyproto,https://codeberg.org/polyphony,open-source,Discord-style community chat,ok,,eliminated,1,"C7: No usable chat server exists yet: the project says its own server is not ready to be used, and its second server is in early development."
+valour,Valour,https://valour.gg,open-source,Discord-style community chat,ok,,eliminated,1,"C7: Messages must be end-to-end encrypted through its .NET SDK; plain HTTP clients cannot send chat messages, so React Native has no supported route."
 nerimity,Nerimity,https://nerimity.com,open-source,Discord-style community chat,ok,,candidate,,
 sharkord,Sharkord,https://github.com/Sharkord/sharkord,open-source,Discord-style community chat,ok,,candidate,,
 haven,Haven,https://github.com/ancsemi/Haven,open-source,Discord-style community chat,ok,,candidate,,
@@ -404,26 +404,26 @@ strafe,Strafe,https://github.com/StrafeChat/web.strafe.chat,open-source,Discord-
 daccord,Daccord,https://github.com/DaccordProject/daccord,open-source,Discord-style community chat,ok,,candidate,,
 backspace,Backspace,https://github.com/TheZwiss/backspace,open-source,Discord-style community chat,ok,,candidate,,
 gryt,Gryt,https://github.com/Gryt-chat/gryt,open-source,Discord-style community chat,ok,,candidate,,
-atrium,Atrium,https://github.com/atriumchat/atrium,open-source,Discord-style community chat,ok,,candidate,,
-nodyx,Nodyx,https://github.com/Pokled/nodyx,open-source,Discord-style community chat,ok,,candidate,,
+atrium,Atrium,https://github.com/atriumchat/atrium,open-source,Discord-style community chat,ok,,eliminated,1,"C7: Self-hosted community chat with its own apps: no messaging API found (site, help and search checked)."
+nodyx,Nodyx,https://github.com/Pokled/nodyx,open-source,Discord-style community chat,ok,,eliminated,1,"C9: Channels have no privacy or member setting, and every signed-in community member can read them all, so F3 cannot create private channels or choose who reads each one."
 outpost-chat,Outpost Chat,https://github.com/blindrun/outpost-chat,open-source,Discord-style community chat,ok,,candidate,,
 roomy,Roomy,https://roomy.space,open-source,Discord-style community chat,ok,,candidate,,
-concord,Concord,https://github.com/concord-protocol/concord,open-source,Discord-style community chat,ok,,candidate,,
-flotilla,Flotilla,https://github.com/coracle-social/flotilla,open-source,Discord-style community chat,ok,,candidate,,
-mumble,Mumble,https://www.mumble.info,open-source,Discord-style community chat,ok,voice,candidate,,
-jam,Jam,https://github.com/jam-systems/jam,open-source,Discord-style community chat,ok,stale,candidate,,
-valkyrie,Valkyrie,https://github.com/sentrionic/Valkyrie,open-source,Discord-style community chat,ok,stale,candidate,,
-harmony,Harmony,https://github.com/harmony-development,open-source,Discord-style community chat,ok,abandoned,candidate,,
-liphium,Liphium,https://github.com/Liphium/station,open-source,Discord-style community chat,ok,archived,candidate,,
+concord,Concord,https://github.com/concord-protocol/concord,open-source,Discord-style community chat,ok,,eliminated,1,"C7: A protocol specification for encrypted communities over general Nostr relays, with no server or service of its own."
+flotilla,Flotilla,https://github.com/coracle-social/flotilla,open-source,Discord-style community chat,ok,,eliminated,1,"C7: Client only: a Discord-like app for Nostr relays, with no server of its own."
+mumble,Mumble,https://www.mumble.info,open-source,Discord-style community chat,ok,voice,eliminated,1,"C3: Voice chat server whose text messages go only to connected users; its server API has no stored history, threads or reactions."
+jam,Jam,https://github.com/jam-systems/jam,open-source,Discord-style community chat,ok,stale,eliminated,1,C1: The last commit to the main branch was on 2022-12-08.
+valkyrie,Valkyrie,https://github.com/sentrionic/Valkyrie,open-source,Discord-style community chat,ok,stale,eliminated,1,C1: The last commit in the project repository was on 2023-06-26.
+harmony,Harmony,https://github.com/harmony-development,open-source,Discord-style community chat,ok,abandoned,eliminated,1,C1: The most recent code push in any of the project's repositories was on 2024-07-04.
+liphium,Liphium,https://github.com/Liphium/station,open-source,Discord-style community chat,ok,archived,eliminated,1,"C1: The server repository is archived, with its last change on 2025-06-06."
 voltchat,VoltChat,,open-source,Discord-style community chat,not-confirmed,named in 2026 roundups; no official repository found,candidate,,
-armada,Armada,,open-source,Discord-style community chat,not-confirmed,named in 2026 roundups; no official repository found,candidate,,
+armada,Armada,,open-source,Discord-style community chat,not-confirmed,named in 2026 roundups; no official repository found,eliminated,1,"C7: Client only: the repository is a web, Android and desktop app that connects to Nostr relays run separately."
 trycord,Trycord,,open-source,Discord-style community chat,not-confirmed,named in 2026 roundups; no official repository found,candidate,,
 matrix,Matrix,https://matrix.org,open-source,Matrix ecosystem,ok,the protocol,candidate,,
 element,Element,https://element.io,open-source,Matrix ecosystem,ok,paid tiers available,candidate,,
 element-server-suite-community,Element Server Suite Community,https://github.com/element-hq/ess-helm,open-source,Matrix ecosystem,ok,,candidate,,
-element-x-for-ios,Element X for iOS,https://github.com/element-hq/element-x-ios,open-source,Matrix ecosystem,ok,,candidate,,
-element-x-for-android,Element X for Android,https://github.com/element-hq/element-x-android,open-source,Matrix ecosystem,ok,,candidate,,
-element-call,Element Call,https://github.com/element-hq/element-call,open-source,Matrix ecosystem,ok,,candidate,,
+element-x-for-ios,Element X for iOS,https://github.com/element-hq/element-x-ios,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: an iOS Matrix app, with no chat server of its own."
+element-x-for-android,Element X for Android,https://github.com/element-hq/element-x-android,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: an Android Matrix app, with no chat server of its own."
+element-call,Element Call,https://github.com/element-hq/element-call,open-source,Matrix ecosystem,ok,,eliminated,1,C7: Client only: a group video calling app that runs on top of a Matrix server; no messaging server of its own.
 synapse,Synapse,https://github.com/element-hq/synapse,open-source,Matrix ecosystem,ok,,candidate,,
 dendrite,Dendrite,https://github.com/element-hq/dendrite,open-source,Matrix ecosystem,ok,,candidate,,
 conduit,Conduit,https://conduit.rs,open-source,Matrix ecosystem,ok,,candidate,,
@@ -431,21 +431,21 @@ tuwunel,Tuwunel,https://tuwunel.chat,open-source,Matrix ecosystem,ok,,candidate,
 continuwuity,Continuwuity,https://continuwuity.org,open-source,Matrix ecosystem,ok,,candidate,,
 zendrite,Zendrite,https://codefloe.com/pat-s/zendrite,open-source,Matrix ecosystem,ok,,candidate,,
 venator,Venator,https://codeberg.org/matrix-venator/venator,open-source,Matrix ecosystem,ok,,candidate,,
-cinny,Cinny,https://cinny.in,open-source,Matrix ecosystem,ok,,candidate,,
-fluffychat,FluffyChat,https://fluffychat.im,open-source,Matrix ecosystem,ok,,candidate,,
-schildichat,SchildiChat,https://schildi.chat,open-source,Matrix ecosystem,ok,,candidate,,
-commet,Commet,https://commet.chat,open-source,Matrix ecosystem,ok,,candidate,,
-sable,Sable,https://git.sable.moe,open-source,Matrix ecosystem,ok,,candidate,,
-nheko,Nheko,https://github.com/Nheko-Reborn/nheko,open-source,Matrix ecosystem,ok,,candidate,,
-neochat,NeoChat,https://apps.kde.org/neochat/,open-source,Matrix ecosystem,ok,,candidate,,
-fractal,Fractal,https://gitlab.gnome.org/World/fractal,open-source,Matrix ecosystem,ok,,candidate,,
-gomuks,gomuks,https://github.com/gomuks/gomuks,open-source,Matrix ecosystem,ok,,candidate,,
-robrix,Robrix,https://github.com/project-robius/robrix,open-source,Matrix ecosystem,ok,,candidate,,
-acter,Acter,https://acter.global,open-source,Matrix ecosystem,ok,restricted licence,candidate,,
-more-matrix-clients,More Matrix clients,https://matrix.org/ecosystem/clients/,open-source,Matrix ecosystem,ok,directory,candidate,,
-conduwuit,conduwuit,https://github.com/x86pup/conduwuit,open-source,Matrix ecosystem,ok,archived; succeeded by Tuwunel and Continuwuity,candidate,,
-hydrogen,Hydrogen,https://github.com/element-hq/hydrogen-web,open-source,Matrix ecosystem,ok,obsolete,candidate,,
-circles,Circles,https://github.com/circles-project/circles-android,open-source,Matrix ecosystem,ok,archived,candidate,,
+cinny,Cinny,https://cinny.in,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix app, with no chat server of its own."
+fluffychat,FluffyChat,https://fluffychat.im,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix app, with no chat server of its own."
+schildichat,SchildiChat,https://schildi.chat,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a family of Matrix apps, with no chat server of its own."
+commet,Commet,https://commet.chat,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix app, with no chat server of its own."
+sable,Sable,https://git.sable.moe,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix app, with no chat server of its own."
+nheko,Nheko,https://github.com/Nheko-Reborn/nheko,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a desktop Matrix app, with no chat server of its own."
+neochat,NeoChat,https://apps.kde.org/neochat/,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix app, with no chat server of its own."
+fractal,Fractal,https://gitlab.gnome.org/World/fractal,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix desktop app, with no chat server of its own."
+gomuks,gomuks,https://github.com/gomuks/gomuks,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix client with its own backend, with no chat server of its own."
+robrix,Robrix,https://github.com/project-robius/robrix,open-source,Matrix ecosystem,ok,,eliminated,1,"C7: Client only: a Matrix app, with no chat server of its own."
+acter,Acter,https://acter.global,open-source,Matrix ecosystem,ok,restricted licence,eliminated,1,"C1: Last commit on the main branch 16 October 2025 and last release 9 September 2025, both more than 12 months old."
+more-matrix-clients,More Matrix clients,https://matrix.org/ecosystem/clients/,open-source,Matrix ecosystem,ok,directory,eliminated,1,"C7: Client only: a directory of Matrix apps, with no chat server of its own."
+conduwuit,conduwuit,https://github.com/x86pup/conduwuit,open-source,Matrix ecosystem,ok,archived; succeeded by Tuwunel and Continuwuity,eliminated,1,C1: Repository is archived; Tuwunel is its named successor.
+hydrogen,Hydrogen,https://github.com/element-hq/hydrogen-web,open-source,Matrix ecosystem,ok,obsolete,eliminated,1,"C7: Client only: a Matrix web client, with no chat server of its own."
+circles,Circles,https://github.com/circles-project/circles-android,open-source,Matrix ecosystem,ok,archived,eliminated,1,C1: Repository is archived (last commit February 2025).
 xmpp,XMPP,https://xmpp.org,open-source,XMPP ecosystem,ok,the protocol,candidate,,
 ejabberd,ejabberd,https://www.ejabberd.im,open-source,XMPP ecosystem,ok,,candidate,,
 prosody,Prosody,https://prosody.im,open-source,XMPP ecosystem,ok,,candidate,,
@@ -454,123 +454,123 @@ mongooseim,MongooseIM,https://github.com/esl/MongooseIM,open-source,XMPP ecosyst
 tigase,Tigase,https://tigase.net/xmpp-server,open-source,XMPP ecosystem,ok,,candidate,,
 snikket,Snikket,https://snikket.org,open-source,XMPP ecosystem,ok,,candidate,,
 prose,Prose,https://prose.org,open-source,XMPP ecosystem,ok,,candidate,,
-spectrum-2,Spectrum 2,https://spectrum.im,open-source,XMPP ecosystem,ok,,candidate,,
-conversations,Conversations,https://conversations.im,open-source,XMPP ecosystem,ok,,candidate,,
-monal,Monal,https://monal-im.org,open-source,XMPP ecosystem,ok,,candidate,,
-siskin-im,Siskin IM,https://siskin.im,open-source,XMPP ecosystem,ok,,candidate,,
-movim,Movim,https://movim.eu,open-source,XMPP ecosystem,ok,,candidate,,
-converse-js,Converse.js,https://conversejs.org,open-source,XMPP ecosystem,ok,,candidate,,
-dino,Dino,https://dino.im,open-source,XMPP ecosystem,ok,,candidate,,
-gajim,Gajim,https://gajim.org,open-source,XMPP ecosystem,ok,,candidate,,
-kaidan,Kaidan,https://invent.kde.org/network/kaidan,open-source,XMPP ecosystem,ok,,candidate,,
-libervia,Libervia,https://libervia.org,open-source,XMPP ecosystem,ok,,candidate,,
-cheogram,Cheogram,https://cheogram.com,open-source,XMPP ecosystem,ok,,candidate,,
-monocles-chat,monocles chat,https://monocles.eu,open-source,XMPP ecosystem,ok,,candidate,,
-ircv3,IRCv3,https://ircv3.net,open-source,IRC,ok,the specification,candidate,,
-ergo,Ergo,https://ergo.chat,open-source,IRC,ok,,candidate,,
-inspircd,InspIRCd,https://www.inspircd.org,open-source,IRC,ok,,candidate,,
-unrealircd,UnrealIRCd,https://www.unrealircd.org,open-source,IRC,ok,,candidate,,
-solanum,Solanum,https://github.com/solanum-ircd/solanum,open-source,IRC,ok,,candidate,,
-ngircd,ngIRCd,https://ngircd.barton.de,open-source,IRC,ok,,candidate,,
-ircd-hybrid,ircd-hybrid,https://github.com/ircd-hybrid/ircd-hybrid,open-source,IRC,ok,,candidate,,
-robustirc,RobustIRC,https://robustirc.net,open-source,IRC,ok,,candidate,,
-the-lounge,The Lounge,https://thelounge.chat,open-source,IRC,ok,,candidate,,
-kiwi-irc,Kiwi IRC,https://kiwiirc.com,open-source,IRC,ok,,candidate,,
-convos,Convos,https://convos.chat,open-source,IRC,ok,,candidate,,
-obsidianirc,ObsidianIRC,https://github.com/obbyworld/obby,open-source,IRC,ok,,candidate,,
-gamja,gamja,https://codeberg.org/emersion/gamja,open-source,IRC,ok,,candidate,,
-soju,soju,https://soju.im,open-source,IRC,ok,,candidate,,
-znc,ZNC,https://znc.in,open-source,IRC,ok,,candidate,,
-quassel,Quassel,https://quassel-irc.org,open-source,IRC,ok,,candidate,,
-weechat,WeeChat,https://weechat.org,open-source,IRC,ok,,candidate,,
-glowing-bear,Glowing Bear,https://github.com/glowing-bear/glowing-bear,open-source,IRC,ok,,candidate,,
-halloy,Halloy,https://github.com/squidowl/halloy,open-source,IRC,ok,,candidate,,
+spectrum-2,Spectrum 2,https://spectrum.im,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: a transport that bridges users between other messaging networks, with no chat service for an app to sit on."
+conversations,Conversations,https://conversations.im,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an Android XMPP app, with no chat server of its own."
+monal,Monal,https://monal-im.org,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an iOS and macOS XMPP app, with no chat server of its own."
+siskin-im,Siskin IM,https://siskin.im,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an iOS XMPP app, with no chat server of its own."
+movim,Movim,https://movim.eu,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: a web-based XMPP social and chat client, with no chat server of its own."
+converse-js,Converse.js,https://conversejs.org,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: a web XMPP client, with no chat server of its own."
+dino,Dino,https://dino.im,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: a desktop XMPP app, with no chat server of its own."
+gajim,Gajim,https://gajim.org,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an XMPP app, with no chat server of its own."
+kaidan,Kaidan,https://invent.kde.org/network/kaidan,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an XMPP app, with no chat server of its own."
+libervia,Libervia,https://libervia.org,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: a communication client suite for XMPP, with no chat server of its own."
+cheogram,Cheogram,https://cheogram.com,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an XMPP app and phone-network gateway, with no chat server of its own."
+monocles-chat,monocles chat,https://monocles.eu,open-source,XMPP ecosystem,ok,,eliminated,1,"C7: Client only: an Android XMPP app, with no chat server of its own."
+ircv3,IRCv3,https://ircv3.net,open-source,IRC,ok,the specification,eliminated,1,C10: IRC specifications have no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+ergo,Ergo,https://ergo.chat,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+inspircd,InspIRCd,https://www.inspircd.org,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+unrealircd,UnrealIRCd,https://www.unrealircd.org,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+solanum,Solanum,https://github.com/solanum-ircd/solanum,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+ngircd,ngIRCd,https://ngircd.barton.de,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+ircd-hybrid,ircd-hybrid,https://github.com/ircd-hybrid/ircd-hybrid,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+robustirc,RobustIRC,https://robustirc.net,open-source,IRC,ok,,eliminated,1,C10: IRC server: IRC has no ratified way to edit a sent message; editing is still an unfinished IRCv3 proposal.
+the-lounge,The Lounge,https://thelounge.chat,open-source,IRC,ok,,eliminated,1,"C7: Client only: a self-hosted web IRC client, with no chat server of its own."
+kiwi-irc,Kiwi IRC,https://kiwiirc.com,open-source,IRC,ok,,eliminated,1,"C7: Client only: a web IRC client, with no chat server of its own."
+convos,Convos,https://convos.chat,open-source,IRC,ok,,eliminated,1,"C7: Client only: a browser IRC client, with no chat server of its own."
+obsidianirc,ObsidianIRC,https://github.com/obbyworld/obby,open-source,IRC,ok,,eliminated,1,"C7: Client only: an IRC app, with no chat server of its own."
+gamja,gamja,https://codeberg.org/emersion/gamja,open-source,IRC,ok,,eliminated,1,"C7: Client only: a web IRC client, with no chat server of its own."
+soju,soju,https://soju.im,open-source,IRC,ok,,eliminated,1,"C7: Client only: an IRC bouncer that connects to other IRC servers, with no chat server of its own."
+znc,ZNC,https://znc.in,open-source,IRC,ok,,eliminated,1,"C7: Client only: an IRC bouncer that connects to other IRC servers, with no chat server of its own."
+quassel,Quassel,https://quassel-irc.org,open-source,IRC,ok,,eliminated,1,"C7: Client only: an IRC client with its own core that connects to other IRC servers, with no chat server of its own."
+weechat,WeeChat,https://weechat.org,open-source,IRC,ok,,eliminated,1,"C7: Client only: an IRC client, with no chat server of its own."
+glowing-bear,Glowing Bear,https://github.com/glowing-bear/glowing-bear,open-source,IRC,ok,,eliminated,1,"C7: Client only: a web front end for WeeChat, with no chat server of its own."
+halloy,Halloy,https://github.com/squidowl/halloy,open-source,IRC,ok,,eliminated,1,"C7: Client only: a desktop IRC app, with no chat server of its own."
 discourse,Discourse,https://www.discourse.org,open-source,Community and forum platforms,ok,includes chat; hosted option available,candidate,,
 flarum,Flarum,https://flarum.org,open-source,Community and forum platforms,ok,,candidate,,
 nodebb,NodeBB,https://nodebb.org,open-source,Community and forum platforms,ok,,candidate,,
-misago,Misago,https://misago-project.org,open-source,Community and forum platforms,ok,,candidate,,
-talkyard,Talkyard,https://www.talkyard.io,open-source,Community and forum platforms,ok,,candidate,,
-phpbb,phpBB,https://www.phpbb.com,open-source,Community and forum platforms,ok,,candidate,,
-mybb,MyBB,https://mybb.com,open-source,Community and forum platforms,ok,,candidate,,
-simple-machines-forum,Simple Machines Forum,https://www.simplemachines.org,open-source,Community and forum platforms,ok,,candidate,,
-bbpress,bbPress,https://bbpress.org,open-source,Community and forum platforms,ok,,candidate,,
-buddypress,BuddyPress,https://buddypress.org,open-source,Community and forum platforms,ok,,candidate,,
-peepso,PeepSo,https://peepso.com,open-source,Community and forum platforms,ok,,candidate,,
-apache-answer,Apache Answer,https://answer.apache.org,open-source,Community and forum platforms,ok,,candidate,,
-codidact,Codidact,https://codidact.com,open-source,Community and forum platforms,ok,,candidate,,
-scoold,Scoold,https://scoold.com,open-source,Community and forum platforms,ok,,candidate,,
-forem,Forem,https://forem.com,open-source,Community and forum platforms,ok,,candidate,,
+misago,Misago,https://misago-project.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Forum web app; its internal API is not published for outside use: no messaging API found (site, help and search checked)."
+talkyard,Talkyard,https://www.talkyard.io,open-source,Community and forum platforms,ok,,eliminated,1,"C9: Server API actions are limited to types, pages, comments, votes and notification levels; none adds or removes channel members."
+phpbb,phpBB,https://www.phpbb.com,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Forum used through its own web pages: its source routes contain no posting or messaging API, and a web search found only third-party add-ons (its site blocked automated reading)."
+mybb,MyBB,https://mybb.com,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Forum software used through its own web pages: no messaging API found (site, help and search checked)."
+simple-machines-forum,Simple Machines Forum,https://www.simplemachines.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Forum used through its own web pages: the action list in its source has no messaging API, and a web search found only a third-party add-on (its site blocked automated reading)."
+bbpress,bbPress,https://bbpress.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: WordPress forum plugin: no messaging API found (site, help and search checked)."
+buddypress,BuddyPress,https://buddypress.org,open-source,Community and forum platforms,ok,,eliminated,1,"C3: REST API has groups, activity and private messages, but the community plugin has no real-time channels and no emoji reaction endpoints."
+peepso,PeepSo,https://peepso.com,open-source,Community and forum platforms,ok,,eliminated,1,"C7: WordPress social network plugin: no messaging API found (site, help and search checked)."
+apache-answer,Apache Answer,https://answer.apache.org,open-source,Community and forum platforms,ok,,eliminated,1,C9: Q&A platform whose API has tags and questions but no private channels and no way to add or remove channel members.
+codidact,Codidact,https://codidact.com,open-source,Community and forum platforms,ok,,eliminated,1,"C3: Question-and-answer software: its routes offer posts and comment threads, with no chat channels or direct messages."
+scoold,Scoold,https://scoold.com,open-source,Community and forum platforms,ok,,eliminated,1,"C3: Q&A platform whose REST API has posts, comments and spaces, but no direct messages or group direct messages."
+forem,Forem,https://forem.com,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Publishing community platform; its API covers articles, comments, users and organizations, not chat or messaging."
 humhub,HumHub,https://www.humhub.org,open-source,Community and forum platforms,ok,,candidate,,
 hylo,Hylo,https://www.hylo.com,open-source,Community and forum platforms,ok,,candidate,,
-open-social-open-source,Open Social,https://github.com/goalgorilla/open_social,open-source,Community and forum platforms,ok,,candidate,,
-elgg,Elgg,https://elgg.org,open-source,Community and forum platforms,ok,,candidate,,
-ossn,OSSN,https://www.opensource-socialnetwork.org,open-source,Community and forum platforms,ok,,candidate,,
+open-social-open-source,Open Social,https://github.com/goalgorilla/open_social,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Community platform whose GraphQL mutations cover only events, topics and uploads, not messaging."
+elgg,Elgg,https://elgg.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Social network framework; its bundled web services expose only token and method-list calls, no messaging methods."
+ossn,OSSN,https://www.opensource-socialnetwork.org,open-source,Community and forum platforms,ok,,eliminated,1,C3: Private messages are one sender to one recipient; there are no group direct messages.
 bonfire,Bonfire,https://bonfirenetworks.org,open-source,Community and forum platforms,ok,,candidate,,
-mobilizon,Mobilizon,https://mobilizon.org,open-source,Community and forum platforms,ok,,candidate,,
-karrot,Karrot,https://karrot.world,open-source,Community and forum platforms,ok,,candidate,,
-loomio,Loomio,https://www.loomio.com,open-source,Community and forum platforms,ok,,candidate,,
-decidim,Decidim,https://decidim.org,open-source,Community and forum platforms,ok,,candidate,,
-consul-democracy,CONSUL Democracy,https://consuldemocracy.org,open-source,Community and forum platforms,ok,,candidate,,
-citizen-os,Citizen OS,https://citizenos.com,open-source,Community and forum platforms,ok,,candidate,,
-zusam,Zusam,https://github.com/zusam/zusam,open-source,Community and forum platforms,ok,,candidate,,
-habitat,Habitat,https://gethabitat.org,open-source,Community and forum platforms,ok,,candidate,,
-workadventure,WorkAdventure,https://workadventu.re,open-source,Community and forum platforms,ok,,candidate,,
-lemmy,Lemmy,https://join-lemmy.org,open-source,Community and forum platforms,ok,,candidate,,
-piefed,PieFed,https://join.piefed.social,open-source,Community and forum platforms,ok,,candidate,,
-mbin,Mbin,https://github.com/MbinOrg/mbin,open-source,Community and forum platforms,ok,,candidate,,
-mastodon,Mastodon,https://joinmastodon.org,open-source,Community and forum platforms,ok,,candidate,,
-hometown,Hometown,https://github.com/hometown-fork/hometown,open-source,Community and forum platforms,ok,,candidate,,
-friendica,Friendica,https://friendi.ca,open-source,Community and forum platforms,ok,,candidate,,
-hubzilla,Hubzilla,https://hubzilla.org,open-source,Community and forum platforms,ok,,candidate,,
-diasporastar,diaspora*,https://diasporafoundation.org,open-source,Community and forum platforms,ok,,candidate,,
-misskey,Misskey,https://github.com/misskey-dev/misskey,open-source,Community and forum platforms,ok,,candidate,,
-akkoma,Akkoma,https://akkoma.social,open-source,Community and forum platforms,ok,,candidate,,
-pleroma,Pleroma,https://pleroma.social,open-source,Community and forum platforms,ok,,candidate,,
-gotosocial,GoToSocial,https://docs.gotosocial.org/en/latest/,open-source,Community and forum platforms,ok,,candidate,,
-socialhome,Socialhome,https://socialhome.network,open-source,Community and forum platforms,ok,,candidate,,
-oxwall,Oxwall,https://github.com/oxwall/oxwall,open-source,Community and forum platforms,ok,stale,candidate,,
-vanilla-forums-open-source-edition,Vanilla Forums (open source edition),,open-source,Community and forum platforms,not-confirmed,repository no longer available,candidate,,
-signal-open-source,Signal,https://signal.org,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-molly,Molly,https://github.com/mollyim/mollyim-android,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
+mobilizon,Mobilizon,https://mobilizon.org,open-source,Community and forum platforms,ok,,eliminated,1,C3: Events and groups platform; its GraphQL schema has groups and conversations but no emoji reactions.
+karrot,Karrot,https://karrot.world,open-source,Community and forum platforms,ok,,eliminated,1,"C10: API can create and edit messages but has no call to delete one, and edits are allowed only by the author within a set number of days."
+loomio,Loomio,https://www.loomio.com,open-source,Community and forum platforms,ok,,eliminated,1,"C9: Server API manages accounts and memberships of existing groups, but neither documented API creates or archives a group."
+decidim,Decidim,https://decidim.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Participation platform; its GraphQL API covers participation content such as proposals, debates, meetings and budgets, not messaging."
+consul-democracy,CONSUL Democracy,https://consuldemocracy.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Civic participation platform; its GraphQL API is read-only, so it is not a messaging API."
+citizen-os,Citizen OS,https://citizenos.com,open-source,Community and forum platforms,ok,,eliminated,1,"C3: Participation platform; API has groups, topics and comments but no direct messages."
+zusam,Zusam,https://github.com/zusam/zusam,open-source,Community and forum platforms,ok,,eliminated,1,"C3: Private forum software: its API has groups, posts, comments and reactions, but no direct messages and no live channel updates."
+habitat,Habitat,https://gethabitat.org,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Local community posting site: no messaging API found (site, help and search checked)."
+workadventure,WorkAdventure,https://workadventu.re,open-source,Community and forum platforms,ok,,eliminated,1,"C7: Virtual office web app; members use chat inside its own client, and its APIs serve maps, rooms and access control."
+lemmy,Lemmy,https://join-lemmy.org,open-source,Community and forum platforms,ok,,eliminated,1,"C3: Link and discussion aggregator; private messages take a single recipient, so there are no group direct messages."
+piefed,PieFed,https://join.piefed.social,open-source,Community and forum platforms,ok,,eliminated,1,C3: Federated forum; API private messages take a single recipient and communities have no private setting.
+mbin,Mbin,https://github.com/MbinOrg/mbin,open-source,Community and forum platforms,ok,,eliminated,1,"C3: Federated aggregator; API message threads are started with one other user, so there are no group direct messages."
+mastodon,Mastodon,https://joinmastodon.org,open-source,Community and forum platforms,ok,,eliminated,1,"C9: Microblogging server; its lists only organize followed accounts, and the API has no channels whose members a server can manage."
+hometown,Hometown,https://github.com/hometown-fork/hometown,open-source,Community and forum platforms,ok,,eliminated,1,C9: Fork of Mastodon adding local posting; it is a microblogging server with no channels whose members a server can manage.
+friendica,Friendica,https://friendi.ca,open-source,Community and forum platforms,ok,,eliminated,1,C9: API has circles (per-user contact lists) but documents no way to create group channels and manage their members.
+hubzilla,Hubzilla,https://hubzilla.org,open-source,Community and forum platforms,ok,,eliminated,1,C9: Native API lists privacy groups and their members but has no call to create groups or add or remove members.
+diasporastar,diaspora*,https://diasporafoundation.org,open-source,Community and forum platforms,ok,,eliminated,1,C9: Social network API has aspects (personal contact lists) but no group channels or channel membership.
+misskey,Misskey,https://github.com/misskey-dev/misskey,open-source,Community and forum platforms,ok,,eliminated,1,"C10: Chat room API can create, delete and react to messages but has no endpoint to edit one."
+akkoma,Akkoma,https://akkoma.social,open-source,Community and forum platforms,ok,,eliminated,1,C9: Microblogging server; its API extensions document no group channels or channel membership.
+pleroma,Pleroma,https://pleroma.social,open-source,Community and forum platforms,ok,,eliminated,1,"C9: Microblogging server; its Chats API is one-to-one only, with no group channels to create or manage."
+gotosocial,GoToSocial,https://docs.gotosocial.org/en/latest/,open-source,Community and forum platforms,ok,,eliminated,1,C9: Microblogging server; its API reference has lists and conversations but no group channels or channel membership.
+socialhome,Socialhome,https://socialhome.network,open-source,Community and forum platforms,ok,,eliminated,1,C9: Federated profile and posting server; its REST API has no channels or channel membership.
+oxwall,Oxwall,https://github.com/oxwall/oxwall,open-source,Community and forum platforms,ok,stale,eliminated,1,"C1: Last release (1.9.1) and last commit are from October 2023, more than 12 months ago."
+vanilla-forums-open-source-edition,Vanilla Forums (open source edition),,open-source,Community and forum platforms,not-confirmed,repository no longer available,eliminated,1,"C1: Open source edition is abandoned: main repository is gone and the addons repository is archived, last commit May 2025."
+signal-open-source,Signal,https://signal.org,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C9: Group membership is encrypted so the server cannot read it, and only a member's own client can add people, so F3's server could not manage channels."
+molly,Molly,https://github.com/mollyim/mollyim-android,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a fork of the Signal Android app, with no chat server of its own."
 session,Session,https://getsession.org,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
 simplex-chat,SimpleX Chat,https://simplex.chat,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-briar,Briar,https://briarproject.org,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-delta-chat,Delta Chat,https://delta.chat,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-threema-clients,Threema clients,https://github.com/threema-ch/threema-android,open-source,Peer-to-peer and privacy messengers,ok,clients only,candidate,,
-olvid-clients,Olvid clients,https://github.com/olvid-io/olvid-android,open-source,Peer-to-peer and privacy messengers,ok,clients only,candidate,,
-quiet,Quiet,https://tryquiet.org,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-cwtch,Cwtch,https://cwtch.im,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-berty,Berty,https://berty.tech,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-jami,Jami,https://jami.net,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-tox,Tox,https://tox.chat,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-qtox,qTox,https://github.com/TokTok/qTox,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-status,Status,https://status.app,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-retroshare,RetroShare,https://retroshare.cc,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-ricochet-refresh,Ricochet Refresh,https://github.com/blueprint-freespeech/ricochet-refresh,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-peersuite,Peersuite,https://github.com/openconstruct/Peersuite,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-chitchatter,Chitchatter,https://chitchatter.im,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-bitchat,bitchat,https://github.com/permissionlesstech/bitchat,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-0xchat,0xchat,https://github.com/0xchat-app/0xchat-app-main,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-gnunet,GNUnet,https://gnunet.org,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-hyphanet,Hyphanet,https://hyphanet.org,open-source,Peer-to-peer and privacy messengers,ok,,candidate,,
-white-noise,White Noise,https://github.com/marmot-protocol/whitenoise,open-source,Peer-to-peer and privacy messengers,ok,repositories archived in 2026,candidate,,
-manyverse,Manyverse,https://gitlab.com/staltz/manyverse,open-source,Peer-to-peer and privacy messengers,ok,stale,candidate,,
-cabal,Cabal,https://cabal.chat,open-source,Peer-to-peer and privacy messengers,ok,stale,candidate,,
-atox,aTox,https://github.com/evilcorpltd/aTox,open-source,Peer-to-peer and privacy messengers,ok,archived,candidate,,
-jitsi-meet,Jitsi Meet,https://jitsi.org,open-source,Open source voice and video companions,ok,,candidate,,
-bigbluebutton,BigBlueButton,https://bigbluebutton.org,open-source,Open source voice and video companions,ok,,candidate,,
-gal-ne,Galène,https://galene.org,open-source,Open source voice and video companions,ok,,candidate,,
-livekit,LiveKit,https://livekit.io,open-source,Open source voice and video companions,ok,,candidate,,
-la-suite-meet,La Suite Meet,https://github.com/suitenumerique/meet,open-source,Open source voice and video companions,ok,,candidate,,
-opentalk,OpenTalk,https://opentalk.eu,open-source,Open source voice and video companions,ok,,candidate,,
-mirotalk,MiroTalk,https://sfu.mirotalk.com,open-source,Open source voice and video companions,ok,,candidate,,
-plugnmeet,plugNmeet,https://www.plugnmeet.org,open-source,Open source voice and video companions,ok,,candidate,,
+briar,Briar,https://briarproject.org,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a peer-to-peer messaging app, with no chat server of its own."
+delta-chat,Delta Chat,https://delta.chat,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,C9: All group members have the same rights and anyone can add or remove members; a relay server does not control membership.
+threema-clients,Threema clients,https://github.com/threema-ch/threema-android,open-source,Peer-to-peer and privacy messengers,ok,clients only,eliminated,1,"C7: Client only: source of the Threema apps, with no chat server of its own."
+olvid-clients,Olvid clients,https://github.com/olvid-io/olvid-android,open-source,Peer-to-peer and privacy messengers,ok,clients only,eliminated,1,"C7: Client only: source of the Olvid apps, with no chat server of its own."
+quiet,Quiet,https://tryquiet.org,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a peer-to-peer team chat app that uses no servers, with no chat server of its own."
+cwtch,Cwtch,https://cwtch.im,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C9: Decentralized messenger with no Cwtch service; groups are held by peers and untrusted servers, so no server controls membership."
+berty,Berty,https://berty.tech,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,C9: Peer-to-peer protocol with no central authority to manage identity or permissions.
+jami,Jami,https://jami.net,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,C9: Group conversations are synchronized between members' devices with no central authority or server to control membership.
+tox,Tox,https://tox.chat,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C9: Serverless peer-to-peer messenger, so no F3 server can control membership."
+qtox,qTox,https://github.com/TokTok/qTox,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a Tox app, with no chat server of its own."
+status,Status,https://status.app,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,C9: Each community is run by a control node in the owner's Status desktop app; there is no server API for F3 to manage membership.
+retroshare,RetroShare,https://retroshare.cc,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a friend-to-friend desktop app, with no chat server of its own."
+ricochet-refresh,Ricochet Refresh,https://github.com/blueprint-freespeech/ricochet-refresh,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a peer-to-peer messaging app, with no chat server of its own."
+peersuite,Peersuite,https://github.com/openconstruct/Peersuite,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a serverless peer-to-peer workspace app, with no chat server of its own."
+chitchatter,Chitchatter,https://chitchatter.im,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a serverless peer-to-peer web chat app, with no chat server of its own."
+bitchat,bitchat,https://github.com/permissionlesstech/bitchat,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a Bluetooth mesh and Nostr chat app, with no chat server of its own."
+0xchat,0xchat,https://github.com/0xchat-app/0xchat-app-main,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a Nostr chat app, with no chat server of its own."
+gnunet,GNUnet,https://gnunet.org,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,C9: Peer-to-peer network stack whose chat rooms are hosted by their members; no F3 server controls membership.
+hyphanet,Hyphanet,https://hyphanet.org,open-source,Peer-to-peer and privacy messengers,ok,,eliminated,1,"C7: Client only: a peer-to-peer network application, with no chat server of its own."
+white-noise,White Noise,https://github.com/marmot-protocol/whitenoise,open-source,Peer-to-peer and privacy messengers,ok,repositories archived in 2026,eliminated,1,"C7: Client only: a Nostr-based messaging app (now continued in separate iOS and Android repositories), with no chat server of its own."
+manyverse,Manyverse,https://gitlab.com/staltz/manyverse,open-source,Peer-to-peer and privacy messengers,ok,stale,eliminated,1,C1: Last commit and release tag were in mid-2024 and the last blog post is July 2024.
+cabal,Cabal,https://cabal.chat,open-source,Peer-to-peer and privacy messengers,ok,stale,eliminated,1,"C7: Client only: a peer-to-peer chat app, with no chat server of its own."
+atox,aTox,https://github.com/evilcorpltd/aTox,open-source,Peer-to-peer and privacy messengers,ok,archived,eliminated,1,C1: Repository is archived and marked unmaintained.
+jitsi-meet,Jitsi Meet,https://jitsi.org,open-source,Open source voice and video companions,ok,,eliminated,1,"C7: Video conferencing whose chat is sent by participants in a meeting; no server messaging API found (site, help and search checked)"
+bigbluebutton,BigBlueButton,https://bigbluebutton.org,open-source,Open source voice and video companions,ok,,eliminated,1,C7: Virtual classroom used through its own web client; the API manages meetings and can only send a public chat message into one.
+gal-ne,Galène,https://galene.org,open-source,Open source voice and video companions,ok,,eliminated,1,C10: The protocol sends live chat messages but has no way to edit one; the admin API manages only groups and users.
+livekit,LiveKit,https://livekit.io,open-source,Open source voice and video companions,ok,,eliminated,1,C10: Realtime rooms with a server SendData call for transient packets; there are no stored messages for the server to edit or delete.
+la-suite-meet,La Suite Meet,https://github.com/suitenumerique/meet,open-source,Open source voice and video companions,ok,,eliminated,1,"C7: Video conferencing app; its external API creates and manages meeting rooms, not messages."
+opentalk,OpenTalk,https://opentalk.eu,open-source,Open source voice and video companions,ok,,eliminated,1,"C10: Meeting chat can be sent and its history cleared, but there is no documented command to edit or delete a single message."
+mirotalk,MiroTalk,https://sfu.mirotalk.com,open-source,Open source voice and video companions,ok,,eliminated,1,"C7: Video conferencing; its REST API lists, creates and ends meetings and issues join links and tokens, not messages."
+plugnmeet,plugNmeet,https://www.plugnmeet.org,open-source,Open source voice and video companions,ok,,eliminated,1,"C7: Web conferencing used through its own client; the server API manages rooms, tokens and recordings, not messages."
 stream-chat,Stream Chat,https://getstream.io/chat/,build,Commercial chat SDKs and APIs,ok,,candidate,,
 sendbird-chat,Sendbird Chat,https://sendbird.com/products/chat,build,Commercial chat SDKs and APIs,ok,,candidate,,
 cometchat,CometChat,https://www.cometchat.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
 pubnub-chat,PubNub Chat,https://www.pubnub.com/products/chat/,build,Commercial chat SDKs and APIs,ok,,candidate,,
 talkjs,TalkJS,https://talkjs.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
-twilio-conversations,Twilio Conversations,https://www.twilio.com/en-us/messaging/apis/conversations-api,build,Commercial chat SDKs and APIs,ok,,candidate,,
+twilio-conversations,Twilio Conversations,https://www.twilio.com/en-us/messaging/apis/conversations-api,build,Commercial chat SDKs and APIs,ok,,eliminated,1,"C17: One conversation holds at most 1,000 members, with no way to raise it."
 agora-chat,Agora Chat,https://www.agora.io/en/products/chat/,build,Commercial chat SDKs and APIs,ok,,candidate,,
 social-plus-build,social.plus,https://www.social.plus,build,Commercial chat SDKs and APIs,ok,formerly Amity,candidate,,
 weavy,Weavy,https://www.weavy.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
@@ -578,24 +578,24 @@ mirrorfly,MirrorFly,https://www.mirrorfly.com,build,Commercial chat SDKs and API
 quickblox,QuickBlox,https://quickblox.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
 connectycube,ConnectyCube,https://connectycube.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
 rocket-chat-embedded,Rocket.Chat embedded,https://www.rocket.chat,build,Commercial chat SDKs and APIs,ok,,candidate,,
-vonage-conversation-api,Vonage Conversation API,https://developer.vonage.com/en/conversation/overview,build,Commercial chat SDKs and APIs,ok,,candidate,,
+vonage-conversation-api,Vonage Conversation API,https://developer.vonage.com/en/conversation/overview,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C1: Vonage discontinued In-App Messaging for all customers on 2026-04-30.
 zegocloud-in-app-chat,ZEGOCLOUD In-app Chat,https://www.zegocloud.com/product/in-app-chat,build,Commercial chat SDKs and APIs,ok,,candidate,,
 tencent-cloud-chat,Tencent Cloud Chat,https://trtc.io/products/chat,build,Commercial chat SDKs and APIs,ok,,candidate,,
 nexconn,Nexconn,https://www.nexconn.ai,build,Commercial chat SDKs and APIs,ok,formerly RongCloud,candidate,,
-easemob,Easemob,https://www.easemob.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
+easemob,Easemob,https://www.easemob.com,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C5: Current developer docs are in Chinese only; the English address serves the same Chinese pages.
 mesibo,Mesibo,https://mesibo.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
-photon-chat,Photon Chat,https://www.photonengine.com/chat,build,Commercial chat SDKs and APIs,ok,,candidate,,
+photon-chat,Photon Chat,https://www.photonengine.com/chat,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C9: Channels are created when clients subscribe; docs show outgoing webhooks but no server API to create channels or manage members.
 openim-build,OpenIM,https://github.com/openimsdk,build,Commercial chat SDKs and APIs,ok,,candidate,,
 sceyt,Sceyt,https://sceyt.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
 ably-chat,Ably Chat,https://ably.com/chat,build,Commercial chat SDKs and APIs,ok,,candidate,,
 ethora,Ethora,https://ethora.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
-minchat,MinChat,https://www.minchat.io,build,Commercial chat SDKs and APIs,ok,,candidate,,
+minchat,MinChat,https://www.minchat.io,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C1: The domain now shows a registrar parking page and the docs are offline; last SDK release was 2025-09-12.
 chatkitty,ChatKitty,https://www.chatkitty.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
-liveblocks,Liveblocks,https://liveblocks.io,build,Commercial chat SDKs and APIs,ok,,candidate,,
-velt,Velt,https://velt.dev,build,Commercial chat SDKs and APIs,ok,,candidate,,
-superviz,SuperViz,https://www.superviz.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
-infobip,Infobip,https://www.infobip.com,build,Commercial chat SDKs and APIs,ok,,candidate,,
-applozic,Applozic,https://www.applozic.com,build,Commercial chat SDKs and APIs,not-confirmed,,candidate,,
+liveblocks,Liveblocks,https://liveblocks.io,build,Commercial chat SDKs and APIs,ok,,eliminated,1,"C17: One room allows at most 100 people connected at once on its top plan; F3 expects up to 4,000."
+velt,Velt,https://velt.dev,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C7: Commenting and review SDK for documents on the web; its full docs describe no React Native or mobile client.
+superviz,SuperViz,https://www.superviz.com,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C1: The company's site says SuperViz is closing; last release and commit were on 2025-03-10.
+infobip,Infobip,https://www.infobip.com,build,Commercial chat SDKs and APIs,ok,,eliminated,1,C9: Live Chat connects customers with support agents; no API to create member channels or add and remove members.
+applozic,Applozic,https://www.applozic.com,build,Commercial chat SDKs and APIs,not-confirmed,,eliminated,1,"C1: The chat product was shut down in 2022, according to a competitor's migration page; its own site could not be read."
 netease-yunxin-im,NetEase Yunxin IM,https://www.netease.im,build,Commercial chat SDKs and APIs,not-confirmed,,candidate,,
 apphitect,Apphitect,https://www.apphitect.ae,build,Commercial chat SDKs and APIs,not-confirmed,,candidate,,
 matrix-js-sdk,matrix-js-sdk,https://github.com/matrix-org/matrix-js-sdk,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
@@ -607,7 +607,7 @@ smack,Smack,https://github.com/igniterealtime/Smack,build,"Open source backends,
 tinode-build,Tinode,https://github.com/tinode/chat,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 cord,Cord,https://github.com/getcord/cord,build,"Open source backends, SDKs and UI kits",ok,hosted service closed; code is open source,candidate,,
 centrifugo,Centrifugo,https://centrifugal.dev,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
-soketi,Soketi,https://soketi.app,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
+soketi,Soketi,https://soketi.app,build,"Open source backends, SDKs and UI kits",ok,,eliminated,1,C1: Last release (1.6.1) and last commit were in March 2024.
 socket-io,Socket.IO,https://socket.io,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 socketcluster,SocketCluster,https://socketcluster.io,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 phoenix-channels-liveview,Phoenix Channels / LiveView,https://www.phoenixframework.org,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
@@ -634,7 +634,7 @@ rocket-chat-developer-platform,Rocket.Chat developer platform,https://developers
 rocket-chat-embeddedchat,Rocket.Chat EmbeddedChat,https://github.com/RocketChat/EmbeddedChat,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 react-native-gifted-chat,react-native-gifted-chat,https://github.com/FaridSafi/react-native-gifted-chat,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 flyer-chat,Flyer Chat,https://flyer.chat,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
-chatscope,chatscope,https://chatscope.io,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
+chatscope,chatscope,https://chatscope.io,build,"Open source backends, SDKs and UI kits",ok,,eliminated,1,C1: Last release of the UI kit (2.1.1) and last commit were on 2025-05-15.
 stream-chat-react,Stream Chat React,https://github.com/GetStream/stream-chat-react,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 stream-chat-react-native,Stream Chat React Native,https://github.com/GetStream/stream-chat-react-native,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
 stream-chat-flutter,Stream Chat Flutter,https://github.com/GetStream/stream-chat-flutter,build,"Open source backends, SDKs and UI kits",ok,,candidate,,
@@ -668,7 +668,7 @@ aws-amplify,AWS Amplify,https://docs.amplify.aws,build,Real-time and backend pla
 aws-appsync,AWS AppSync,https://aws.amazon.com/appsync/,build,Real-time and backend platforms,ok,,candidate,,
 azure-web-pubsub,Azure Web PubSub,https://azure.microsoft.com/en-us/products/web-pubsub,build,Real-time and backend platforms,ok,,candidate,,
 azure-signalr-service,Azure SignalR Service,https://azure.microsoft.com/en-us/products/signalr-service,build,Real-time and backend platforms,ok,,candidate,,
-azure-communication-services,Azure Communication Services,https://azure.microsoft.com/en-us/products/communication-services,build,Real-time and backend platforms,ok,,candidate,,
+azure-communication-services,Azure Communication Services,https://azure.microsoft.com/en-us/products/communication-services,build,Real-time and backend platforms,ok,,eliminated,1,"C1: Chat is being retired: closed to new customers since 2026-10-23, with shutdown on 2028-09-30."
 ably,Ably,https://ably.com,build,Real-time and backend platforms,ok,,candidate,,
 pusher-channels,Pusher Channels,https://pusher.com/channels/,build,Real-time and backend platforms,ok,,candidate,,
 pubnub,PubNub,https://www.pubnub.com,build,Real-time and backend platforms,ok,,candidate,,
@@ -687,7 +687,7 @@ instantdb,InstantDB,https://www.instantdb.com,build,Real-time and backend platfo
 zero,Zero,https://zero.rocicorp.dev,build,Real-time and backend platforms,ok,,candidate,,
 electricsql,ElectricSQL,https://electric-sql.com,build,Real-time and backend platforms,ok,,candidate,,
 powersync,PowerSync,https://www.powersync.com,build,Real-time and backend platforms,ok,,candidate,,
-triplit,Triplit,https://github.com/aspen-cloud/triplit,build,Real-time and backend platforms,ok,hosted service closed; code remains,candidate,,
+triplit,Triplit,https://github.com/aspen-cloud/triplit,build,Real-time and backend platforms,ok,hosted service closed; code remains,eliminated,1,"C1: Main branch last changed 2025-09-11 and last npm release was 2025-07-31; only unmerged AI-authored branch commits are newer, and triplit.dev returns 410 Gone."
 jazz,Jazz,https://jazz.tools,build,Real-time and backend platforms,ok,,candidate,,
 livestore,LiveStore,https://livestore.dev,build,Real-time and backend platforms,ok,,candidate,,
 rxdb,RxDB,https://rxdb.info,build,Real-time and backend platforms,ok,,candidate,,
@@ -714,7 +714,7 @@ airship,Airship,https://www.airship.com,build,Supporting services: Push and noti
 azure-notification-hubs,Azure Notification Hubs,https://learn.microsoft.com/en-us/azure/notification-hubs/,build,Supporting services: Push and notifications,ok,,candidate,,
 amazon-sns,Amazon SNS,https://aws.amazon.com/sns/,build,Supporting services: Push and notifications,ok,,candidate,,
 ntfy,ntfy,https://ntfy.sh,build,Supporting services: Push and notifications,ok,,candidate,,
-engagespot,Engagespot,https://engagespot.co,build,Supporting services: Push and notifications,not-confirmed,,candidate,,
+engagespot,Engagespot,https://engagespot.co,build,Supporting services: Push and notifications,not-confirmed,,eliminated,1,"C1: Main website returns 'Site not found', the newest blog post is January 2025 and the newest SDK release May 2025; a directory lists it as discontinued around October 2026."
 clerk,Clerk,https://clerk.com,build,Supporting services: Sign-in and identity,ok,,candidate,,
 auth0,Auth0,https://auth0.com,build,Supporting services: Sign-in and identity,ok,,candidate,,
 workos,WorkOS,https://workos.com,build,Supporting services: Sign-in and identity,ok,,candidate,,
@@ -755,7 +755,7 @@ uploadthing,UploadThing,https://uploadthing.com,build,Supporting services: Media
 uploadcare,Uploadcare,https://uploadcare.com,build,Supporting services: Media and moderation,ok,,candidate,,
 hive-moderation,Hive Moderation,https://thehive.ai,build,Supporting services: Media and moderation,ok,,candidate,,
 openai-moderation-api,OpenAI Moderation API,https://platform.openai.com/docs/guides/moderation,build,Supporting services: Media and moderation,ok,,candidate,,
-perspective-api,Perspective API,https://perspectiveapi.com,build,Supporting services: Media and moderation,ok,,candidate,,
+perspective-api,Perspective API,https://perspectiveapi.com,build,Supporting services: Media and moderation,ok,,eliminated,1,C1: Sunsetting: no new requests accepted after February 2026 and the service ends after 2026.
 sightengine,Sightengine,https://www.sightengine.com,build,Supporting services: Media and moderation,ok,,candidate,,
 stream-moderation,Stream Moderation,https://getstream.io/moderation/,build,Supporting services: Media and moderation,ok,,candidate,,
 checkstep,Checkstep,https://www.checkstep.com,build,Supporting services: Media and moderation,ok,,candidate,,
@@ -767,31 +767,31 @@ opensearch,OpenSearch,https://opensearch.org,build,Supporting services: Search,o
 orama,Orama,https://orama.com,build,Supporting services: Search,ok,,candidate,,
 react-native,React Native,https://reactnative.dev,build,App frameworks,ok,,candidate,,
 expo,Expo,https://expo.dev,build,App frameworks,ok,,candidate,,
-flutter,Flutter,https://flutter.dev,build,App frameworks,ok,,candidate,,
-kotlin-multiplatform,Kotlin Multiplatform,https://kotlinlang.org/multiplatform/,build,App frameworks,ok,,candidate,,
-compose-multiplatform,Compose Multiplatform,https://kotlinlang.org/compose-multiplatform/,build,App frameworks,ok,,candidate,,
-net-maui,.NET MAUI,https://dotnet.microsoft.com/en-us/apps/maui,build,App frameworks,ok,,candidate,,
-uno-platform,Uno Platform,https://platform.uno,build,App frameworks,ok,,candidate,,
-avalonia,Avalonia,https://avaloniaui.net,build,App frameworks,ok,,candidate,,
-ionic,Ionic,https://ionicframework.com,build,App frameworks,ok,,candidate,,
-capacitor,Capacitor,https://capacitorjs.com,build,App frameworks,ok,,candidate,,
-apache-cordova,Apache Cordova,https://cordova.apache.org,build,App frameworks,ok,,candidate,,
-nativescript,NativeScript,https://nativescript.org,build,App frameworks,ok,,candidate,,
+flutter,Flutter,https://flutter.dev,build,App frameworks,ok,,eliminated,1,C16: Flutter is a Dart app framework used instead of Expo.
+kotlin-multiplatform,Kotlin Multiplatform,https://kotlinlang.org/multiplatform/,build,App frameworks,ok,,eliminated,1,C16: Kotlin Multiplatform is a Kotlin code-sharing stack used instead of Expo.
+compose-multiplatform,Compose Multiplatform,https://kotlinlang.org/compose-multiplatform/,build,App frameworks,ok,,eliminated,1,C16: Compose Multiplatform is a Kotlin UI framework used instead of Expo.
+net-maui,.NET MAUI,https://dotnet.microsoft.com/en-us/apps/maui,build,App frameworks,ok,,eliminated,1,C16: .NET MAUI is a C# app framework used instead of Expo.
+uno-platform,Uno Platform,https://platform.uno,build,App frameworks,ok,,eliminated,1,C16: Uno Platform is a .NET app platform used instead of Expo.
+avalonia,Avalonia,https://avaloniaui.net,build,App frameworks,ok,,eliminated,1,C16: Avalonia is a .NET UI framework used instead of Expo.
+ionic,Ionic,https://ionicframework.com,build,App frameworks,ok,,eliminated,1,C16: Ionic is a web-based mobile UI framework used instead of Expo.
+capacitor,Capacitor,https://capacitorjs.com,build,App frameworks,ok,,eliminated,1,"C16: A native runtime that wraps web apps for iOS and Android, so an alternative to Expo; no documentation for using it with an Expo app was found."
+apache-cordova,Apache Cordova,https://cordova.apache.org,build,App frameworks,ok,,eliminated,1,C16: Apache Cordova is a web-view app runtime used instead of Expo.
+nativescript,NativeScript,https://nativescript.org,build,App frameworks,ok,,eliminated,1,C16: NativeScript is a separate native app framework used instead of Expo.
 tauri,Tauri,https://tauri.app,build,App frameworks,ok,,candidate,,
-lynx,Lynx,https://lynxjs.org,build,App frameworks,ok,,candidate,,
-skip,Skip,https://skip.dev,build,App frameworks,ok,,candidate,,
+lynx,Lynx,https://lynxjs.org,build,App frameworks,ok,,eliminated,1,C16: Lynx is a separate cross-platform UI framework used instead of Expo.
+skip,Skip,https://skip.dev,build,App frameworks,ok,,eliminated,1,"C16: Skip builds iOS and Android apps from Swift and SwiftUI, instead of Expo."
 next-js,Next.js,https://nextjs.org,build,App frameworks,ok,,candidate,,
-react-router,React Router,https://reactrouter.com,build,App frameworks,ok,successor to Remix,candidate,,
-tanstack-start,TanStack Start,https://tanstack.com/start,build,App frameworks,ok,,candidate,,
-sveltekit,SvelteKit,https://svelte.dev,build,App frameworks,ok,,candidate,,
-nuxt,Nuxt,https://nuxt.com,build,App frameworks,ok,,candidate,,
+react-router,React Router,https://reactrouter.com,build,App frameworks,ok,successor to Remix,eliminated,1,C16: React Router is a web routing framework; Expo apps use Expo Router instead.
+tanstack-start,TanStack Start,https://tanstack.com/start,build,App frameworks,ok,,eliminated,1,"C16: TanStack Start is a web full-stack framework, not part of an Expo app."
+sveltekit,SvelteKit,https://svelte.dev,build,App frameworks,ok,,eliminated,1,C16: SvelteKit is a Svelte web framework that an Expo (React) app cannot use.
+nuxt,Nuxt,https://nuxt.com,build,App frameworks,ok,,eliminated,1,C16: Nuxt is a Vue web framework that an Expo (React) app cannot use.
 electron,Electron,https://www.electronjs.org,build,App frameworks,ok,,candidate,,
 tamagui,Tamagui,https://tamagui.dev,build,App frameworks,ok,,candidate,,
-one,One,https://onestack.dev,build,App frameworks,ok,,candidate,,
+one,One,https://onestack.dev,build,App frameworks,ok,,eliminated,1,"C16: One runs React on its own engine as a separate cross-platform framework, instead of Expo."
 solito,Solito,https://solito.dev,build,App frameworks,ok,,candidate,,
-quasar,Quasar,https://quasar.dev,build,App frameworks,ok,,candidate,,
-framework7,Framework7,https://framework7.io,build,App frameworks,ok,,candidate,,
-flet,Flet,https://flet.dev,build,App frameworks,ok,,candidate,,
+quasar,Quasar,https://quasar.dev,build,App frameworks,ok,,eliminated,1,C16: Quasar is a Vue app framework that an Expo app cannot use.
+framework7,Framework7,https://framework7.io,build,App frameworks,ok,,eliminated,1,C16: Framework7 is a separate web-based app framework used instead of Expo.
+flet,Flet,https://flet.dev,build,App frameworks,ok,,eliminated,1,C16: Flet is a Python app framework used instead of Expo.
 progressive-web-app,Progressive Web App,,build,App frameworks,,plain web app plus Web Push; no vendor,candidate,,
 flutterflow,FlutterFlow,https://flutterflow.io,build,Low-code and AI app builders,ok,,candidate,,
 dreamflow,Dreamflow,https://dreamflow.app,build,Low-code and AI app builders,ok,,candidate,,
@@ -805,14 +805,14 @@ softr,Softr,https://www.softr.io,build,Low-code and AI app builders,ok,,candidat
 weweb,WeWeb,https://www.weweb.io,build,Low-code and AI app builders,ok,,candidate,,
 appsheet,AppSheet,https://about.appsheet.com/home/,build,Low-code and AI app builders,ok,,candidate,,
 kodular,Kodular,https://www.kodular.io,build,Low-code and AI app builders,ok,,candidate,,
-sap-build-apps,SAP Build Apps,https://www.appgyver.com,build,Low-code and AI app builders,ok,formerly AppGyver,candidate,,
+sap-build-apps,SAP Build Apps,https://www.appgyver.com,build,Low-code and AI app builders,ok,formerly AppGyver,eliminated,1,C1: SAP announced that SAP Build Apps is retired as a standalone product as of 2026-03-23.
 lovable,Lovable,https://lovable.dev,build,Low-code and AI app builders,ok,,candidate,,
 bolt,Bolt,https://bolt.new,build,Low-code and AI app builders,ok,,candidate,,
 v0,v0,https://v0.app,build,Low-code and AI app builders,ok,,candidate,,
 replit,Replit,https://replit.com,build,Low-code and AI app builders,ok,,candidate,,
 rork,Rork,https://rork.com,build,Low-code and AI app builders,ok,,candidate,,
 a0-dev,a0.dev,https://a0.dev,build,Low-code and AI app builders,ok,,candidate,,
-anything,Anything,https://www.anything.com,build,Low-code and AI app builders,ok,formerly Create,candidate,,
+anything,Anything,https://www.anything.com,build,Low-code and AI app builders,ok,formerly Create,eliminated,1,C1: AI app builder is shutting down: editor turned off 2026-12-11 and hosting ends 2027-01-04.
 base44,Base44,https://base44.com,build,Low-code and AI app builders,ok,,candidate,,
 emergent,Emergent,https://emergent.sh,build,Low-code and AI app builders,ok,,candidate,,
 claude-code,Claude Code,https://claude.com/product/claude-code,build,Low-code and AI app builders,ok,,candidate,,
@@ -821,11 +821,11 @@ supabase-slack-clone-example,Supabase Slack clone example,https://github.com/sup
 supabase-realtime-chat-component,Supabase Realtime Chat component,https://supabase.com/ui/docs/nextjs/realtime-chat,build,Starter kits and reference apps to fork,ok,,candidate,,
 convex-templates,Convex templates,https://www.convex.dev/templates,build,Starter kits and reference apps to fork,ok,,candidate,,
 convex-demos,Convex demos,https://github.com/get-convex/convex-demos,build,Starter kits and reference apps to fork,ok,,candidate,,
-openteam,OpenTeam,https://github.com/NoQuarterTeam/openteam,build,Starter kits and reference apps to fork,ok,,candidate,,
-hofa1997-chat-app,HoFa1997 chat-app,https://github.com/HoFa1997/chat-app,build,Starter kits and reference apps to fork,ok,,candidate,,
-stream-slack-clone-for-react-native,Stream Slack clone for React Native,https://github.com/GetStream/slack-clone-react-native,build,Starter kits and reference apps to fork,ok,,candidate,,
+openteam,OpenTeam,https://github.com/NoQuarterTeam/openteam,build,Starter kits and reference apps to fork,ok,,eliminated,1,"C1: No releases, and the last human commit on any working branch was in July 2025, over 12 months ago."
+hofa1997-chat-app,HoFa1997 chat-app,https://github.com/HoFa1997/chat-app,build,Starter kits and reference apps to fork,ok,,eliminated,1,C1: Last commit was on 2024-05-02 and there are no releases.
+stream-slack-clone-for-react-native,Stream Slack clone for React Native,https://github.com/GetStream/slack-clone-react-native,build,Starter kits and reference apps to fork,ok,,eliminated,1,C1: Repository is archived; last commit was in May 2021.
 stream-slack-clone-tutorial,Stream Slack clone tutorial,https://getstream.io/blog/slack-clone-with-stream-chat-part-1/,build,Starter kits and reference apps to fork,ok,,candidate,,
-campfire-source,Campfire source,https://github.com/basecamp/once-campfire,build,Starter kits and reference apps to fork,ok,,candidate,,
+campfire-source,Campfire source,https://github.com/basecamp/once-campfire,build,Starter kits and reference apps to fork,ok,,eliminated,1,"C9: The API lets bots post, edit, delete and react to messages in rooms; it has no calls to create rooms or manage members."
 zulip-server,Zulip server,https://github.com/zulip/zulip,build,Starter kits and reference apps to fork,ok,,candidate,,
 zulip-flutter-mobile-app,Zulip Flutter mobile app,https://github.com/zulip/zulip-flutter,build,Starter kits and reference apps to fork,ok,,candidate,,
 mattermost-server,Mattermost server,https://github.com/mattermost/mattermost,build,Starter kits and reference apps to fork,ok,,candidate,,
@@ -836,7 +836,7 @@ element-web,Element Web,https://github.com/element-hq/element-web,build,Starter 
 stoat-source,Stoat source,https://github.com/stoatchat,build,Starter kits and reference apps to fork,ok,,candidate,,
 spacebar-source,Spacebar source,https://github.com/spacebarchat,build,Starter kits and reference apps to fork,ok,,candidate,,
 huly-platform-source,Huly Platform source,https://github.com/hcengineering/platform,build,Starter kits and reference apps to fork,ok,,candidate,,
-chatwoot,Chatwoot,https://github.com/chatwoot/chatwoot,build,Starter kits and reference apps to fork,ok,customer-support chat codebase,candidate,,
+chatwoot,Chatwoot,https://github.com/chatwoot/chatwoot,build,Starter kits and reference apps to fork,ok,customer-support chat codebase,eliminated,1,"C9: Customer support desk; its APIs manage contact-to-agent conversations, not channels with member lists."
 workplace-from-meta,Workplace from Meta,,discontinued,Discontinued or pivoted,,,eliminated,0,Discontinued or pivoted before research: shut down June 2026
 guilded,Guilded,,discontinued,Discontinued or pivoted,,,eliminated,0,Discontinued or pivoted before research: shut down December 2025
 typetalk,Typetalk,,discontinued,Discontinued or pivoted,,,eliminated,0,Discontinued or pivoted before research: ended December 2025
