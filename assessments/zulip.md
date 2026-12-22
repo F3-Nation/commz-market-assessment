@@ -286,7 +286,7 @@ Levels: E = the engine has it, B = F3 builds on what the engine offers, F = F3 b
 | P46 | Public, private, invite-only channels | E |  | Yes. | [source](https://zulip.com/help/channel-permissions) |
 | P47 | Read without joining | E |  | Public web channels. Turning them on also exposes all users' names and channel names on the internet, so F3 may prefer to serve this content itself. | [source](https://zulip.com/help/public-access-option) |
 | P48 | One account, many regions | E |  | Yes, in one organization. | [source](https://raw.githubusercontent.com/zulip/zulip/HEAD/zerver/openapi/zulip.yaml) |
-| P49 | No history time limit | E |  | Kept unless F3 sets a limit. | [source](https://zulip.com/help/message-retention-policy) |
+| P49 | Message history kept with no time limit | E |  | Kept unless F3 sets a limit. | [source](https://zulip.com/help/message-retention-policy) |
 | P51 | Client library or documented protocol | E |  | Passes on the documented API. **Evidence corrected:** the JavaScript library is not a real chat client library (see Chat screens). | [source](https://zulip.com/api/register-queue) |
 | P54 | Channels at any org level | E |  | Yes. Channels are not tied to a team. | [source](https://raw.githubusercontent.com/zulip/zulip/HEAD/zerver/openapi/zulip.yaml) |
 | P55 | All, mentions, direct mentions or none | B | M | Zulip holds these settings and decides who to alert. F3 builds delivery. Work counted once, under "Phone alerts". | [source](https://raw.githubusercontent.com/zulip/zulip/HEAD/zerver/lib/notification_data.py) |

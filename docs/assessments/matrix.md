@@ -362,7 +362,7 @@ servers had the same levels in round 2; the differences are in "Which Matrix ser
 | P37 | Control who can post in a channel | E |  | Set the power level needed to post. It applies to the whole room, not to one thread. | [source](https://spec.matrix.org/latest/client-server-api/) |
 | P47 | Visitors can see some content before joining | B | S | Works for signed-in non-members when a room is world-readable; F3's server would fetch it for anonymous visitors. | [source](https://raw.githubusercontent.com/element-hq/synapse/HEAD/synapse/api/auth/base.py) |
 | P48 | Belong to and follow several groups | E |  | Rooms do not belong to a region, so one account can be in any of them. | [source](https://spec.matrix.org/latest/client-server-api/) |
-| P49 | Full history kept | E |  | Kept forever by default; deletion happens only if F3 turns on a retention policy. | [source](https://raw.githubusercontent.com/element-hq/synapse/HEAD/docs/message_retention_policies.md) |
+| P49 | Message history kept with no time limit | E |  | Kept forever by default; deletion happens only if F3 turns on a retention policy. | [source](https://raw.githubusercontent.com/element-hq/synapse/HEAD/docs/message_retention_policies.md) |
 | P11 | Pinned posts | E |  | Stored in the room. F3's app shows them. | [source](https://spec.matrix.org/latest/client-server-api/) |
 | P32 | Short video clips | E |  | Stored and served as uploaded; no transcoding, so the app should send playable formats. | [source](https://raw.githubusercontent.com/element-hq/synapse/HEAD/synapse/rest/client/media.py) |
 | P53 | More rich text: bulleted and numbered lists, block quotes | E |  | Lists and block quotes are in the standard's allowed HTML. | [source](https://spec.matrix.org/latest/client-server-api/) |
