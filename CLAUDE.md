@@ -162,6 +162,7 @@ maintained" requirement with evidence.
   "Reinstatement requests" and ask the user. Do not quietly reverse it.
 - **Do not cut on missing information.** If you cannot find out whether an option meets a
   criterion, keep it and say "could not verify" in `reason`. Cut only on evidence.
+  The one exception is C19 in round 2, agreed by the user.
 - **Verify against the vendor's or project's own site**, not memory. Products in this market are
   renamed, acquired and shut down often.
 - **Run `python3 scripts/assess.py build` before finishing.** It validates everything and stops

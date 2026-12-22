@@ -1,8 +1,8 @@
 # Requirements and criteria
 
 **Status: hard requirements agreed by the user on 2026-12-21.** They can be used to cut options,
-except C14, which is flagged for the user and never cut on. The weighted criteria are
-still a draft.
+except C14, which is flagged for the user and never cut on. How the
+survivors are ranked was agreed the same day ("Round 2 rules").
 
 ## Scope: what this assessment chooses
 
@@ -221,6 +221,8 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C16 | **Fits Convergence's choice of Expo.** Applies only to the "App frameworks" category: the framework must be Expo, something Expo is built on, or usable with an Expo app (including as its later desktop wrapper). | Convergence has already chosen Expo, so competing frameworks are not needed. | yes, 2026-12-21 |
 | C17 | **One channel can hold all of F3's members.** A single channel can have every F3 member in it, with its normal features. "All" means 30,000 monthly active members, with 4,000 connected at once (user, 2026-12-21). | F3 needs to reach everyone in one place. | yes, 2026-12-21 |
 | C18 | **Members can search message history.** Full-text search across the channels and direct messages a member can see. The engine provides it, or lets F3 build it by giving F3's server the message text (through an API, webhook, event stream or its database). Cut only an engine that allows neither. | The user moved search to 1.0 and made it a reason to eliminate an option. Added after round 1, so round 2 checks it first. | yes, 2026-12-21 |
+| C19 | **Enough public information to judge.** Applies in round 2, only to options round 1 kept as "could not verify". Cut one if, after a second try, public sources still do not show whether it meets the hard requirement in doubt, or most Must features in `parity.md` cannot be scored. | An option nobody can read about cannot be scored or recommended fairly. The user made this exception to the rule against cutting on missing information. | yes, 2026-12-21 |
+| C20 | **Every Must feature is possible.** Applies from round 2. Cut an option if a feature marked Must in `parity.md` could never work with it, even with work from F3 (level X). Features planned elsewhere in Convergence do not count. | Regions are unlikely to move without the Must features. Having to build one is not a reason to cut. | yes, 2026-12-21 |
 
 ### Channel access rules belong to Convergence
 
@@ -256,17 +258,35 @@ Collected 2026-12-20 and 2026-12-21. This shows where each request landed.
 | Text search | Later; moved to 1.0 by the user on 2026-12-21 | P18, C18 |
 | Link previews and link safety | Later | P14 |
 
+## Round 2 rules
+
+Agreed by the user on 2026-12-21. Goal: narrow the 148 products and chat engines to about 8 to 12.
+
+1. Check message search (C18) first.
+2. Try again to verify the 50 options kept as "could not verify"; cut those that fail C19.
+3. Score the rest on every Must and Important feature in `parity.md` (W1).
+4. Cut an option if a Must feature is impossible (C20).
+5. Rank by how much F3 would have to build for 1.0; less is better. There are no weights.
+6. Record cost (W2) and effort to run (W3) for each option. Never cut or rank on them.
+7. Check data ownership (C14) and flag problems. Never cut on it.
+8. Score building chat on F3's own systems the same way, for comparison. It has no row in
+   `data/options.csv`; write it up as `assessments/build-f3-native.md`.
+9. Score a product with two ids once and give both the same result.
+10. The user chooses which options go to round 3 from the ranked table.
+
+Building blocks and app frameworks stay in, unscored: they are judged as part of a build approach.
+
 ## Weighted criteria (used to rank the survivors)
 
-To be defined and weighted before round 2. Ids are permanent, like the C ids.
+Ids are permanent, like the C ids. The user agreed on 2026-12-21 to rank without weights.
 
 | Id | Criterion | How it is scored | Weight | Agreed? |
 |---|---|---|---|---|
-| W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). More E and B on Must features scores higher; an X on a Must feature scores very low. Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | not set | no |
-| W2 | **Cost.** Purchase price plus every ongoing cost. | Fill in the cost table in `assessments/README.md`. **For the user to review; do not cut or score an option on cost until they have.** | not set | approach agreed 2026-12-21 |
-| W3 | **Effort to run.** People's time to set up and maintain the engine. | Fill in the effort table in `assessments/README.md`. **For the user to review; do not cut or score an option on effort until they have.** | not set | approach agreed 2026-12-21 |
+| W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). Rank by the total work F3 would have to do for 1.0. An X on a Must feature is a cut (C20). Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | none; sets the ranking | yes, 2026-12-21 |
+| W2 | **Cost.** Purchase price plus every ongoing cost. | Fill in the cost table in `assessments/README.md`. **For the user to review; do not cut or score an option on cost until they have.** | none; shown only | yes, 2026-12-21 |
+| W3 | **Effort to run.** People's time to set up and maintain the engine. | Fill in the effort table in `assessments/README.md`. **For the user to review; do not cut or score an option on effort until they have.** | none; shown only | yes, 2026-12-21 |
 
-Other candidates from the Convergence plan and the Slackbot:
+Other points worth noting for finalists, from the Convergence plan and the Slackbot (not scored):
 
 - Fit with F3's hosting: works with stateless Cloud Run, or is fully managed.
 - Control over unread counts (for example announcements, mentions and DMs count; event chatter does not).
