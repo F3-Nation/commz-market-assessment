@@ -47,7 +47,7 @@ In progress.
 
 | Entry | Write-up | Waiting on the vendor? |
 |---|---|---|
-| Zulip | In progress | No |
+| Zulip | [Written](../../assessments/zulip.md) | No |
 | Discourse | In progress | No |
 | Matrix | In progress | No |
 | Stream Chat | Not started | Yes |
