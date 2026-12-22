@@ -10,12 +10,15 @@ Last updated: 2026-12-21
 - **Round 1 (hard requirements) is complete.** The user approved it on 2026-12-21, including the six
   rule readings in its `README.md`. 496 options cut, 342 kept: 148 products and chat engines, and
   194 building blocks and app frameworks. Applied to `data/options.csv`.
+- **Round 2 (fit) is in progress** on branch `round-02-fit`, with a draft pull request. Step 1 (message
+  search and the second look at unverified options) is done: 38 cut, 110 left to score. Nothing has been
+  applied to `data/options.csv`.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
 - **The hard requirements are agreed (2026-12-21):** C1 to C20 in `criteria.md`, with C2 and C6
   withdrawn. C14 (data ownership) is flagged for the user, never cut on. C18 (message search) was
-  added after round 1, so **no option has been checked against it yet**. C19 and C20 are the agreed round 2
+  added after round 1 and checked in round 2, step 1. C19 and C20 are the agreed round 2
   cutoffs.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
@@ -24,10 +27,10 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Create round 2 (`python3 scripts/assess.py new-round fit`) on a new branch and follow "Round 2 rules" in
-`criteria.md`, which the user agreed on 2026-12-21. Its first check is C18
-(message search) on all 148 products and chat engines; score only those that pass. Start from "Notes
-for the next round" in `rounds/01-hard-requirements/README.md`.
+Score the 110 options with a blank `decision` in `rounds/02-fit/results.csv` against every Must and
+Important feature in `parity.md`, following "Round 2 rules" in `criteria.md`. Score each product with
+two ids once. Then add building on F3's own systems, cost (W2), effort (W3) and data ownership (C14), and
+bring the user the ranked table.
 
 The plan (round 2 is agreed; the later steps are not yet) is:
 
@@ -78,3 +81,4 @@ None.
 - 2026-12-21: The user approved round 1. Applied it to the master list.
 - 2026-12-21: The user moved message search to 1.0 as a hard requirement (C18; search built by F3 counts), set custom emoji to Later, and dropped collecting dues (P28), no-code workflows (P43), AI summaries (P44) and Slack history import (P52). They then agreed the rest of `parity.md`. No assessment work.
 - 2026-12-21: The user agreed the round 2 rules, recorded in `criteria.md` with C19 and C20. Round 2 not created yet.
+- 2026-12-21: Created round 2 and finished step 1. Message search cut nothing; the second look cut 38 of 49 unverified options.

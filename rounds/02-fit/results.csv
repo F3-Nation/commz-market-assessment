@@ -1,0 +1,343 @@
+id,name,decision,criterion,reason,evidence_url,checked_on
+google-chat,Google Chat,,,,,
+zoom-team-chat,Zoom Team Chat,,,,,
+troop-messenger,Troop Messenger,,,,,
+fleep,Fleep,cut,C19,"Not enough public information. F3 would need Fleep's restricted platform accounts, open to special customers only; whether F3 would be accepted is not public. The rest of the API is documented, but no reply threads were found in it.",https://fleep.io/fleepapi/platform-tutorial.html,2026-12-21
+convo,Convo,cut,C19,"Not enough public information. Website, FAQ, API addresses and web search show no API reference. The API found in round 1 belongs to another company, itsconvo.com.",https://www.convo.com/faqs/,2026-12-21
+clickup-chat,ClickUp Chat,,,,,
+nifty,Nifty,,,,,
+cisco-jabber,Cisco Jabber,cut,C19,"Not enough public information. Cisco's guides give 1,000 people per chat room (a maximum in version 11, the default in version 14); no public source shows room for 30,000.",https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/srnd/collab11/collab11/presence.pdf,2026-12-21
+carbon-voice,Carbon Voice,,,,,
+ando,Ando,,,,,
+symphony,Symphony,,,,,
+armortext,ArmorText,cut,C19,"Not enough public information. Only marketing pages describe the integration gateway; no API reference, help site or code library was found.",https://armortext.com/secure-gateway/,2026-12-21
+olvid,Olvid,cut,C19,"Not enough public information. The API is well documented and one service can hold several profiles, but it is sold as a paid bot option. No page says whether it may, or can, host 30,000 members.",https://olvid.io/faq/olvid-bots/,2026-12-21
+citadel-team,Citadel Team,cut,C19,"Not enough public information. The help center says outside services can connect through its APIs but gives no details, only a support address. Its server answers standard Matrix requests, but permitted use is not stated.",https://support.citadel.team/kb/guide/en/is-it-possible-to-connect-an-external-application-to-citadel-WY0kpHVJu4/Steps/33781,2026-12-21
+rainbow,Rainbow,,,,,
+infomaniak-kchat,Infomaniak kChat,,,,,
+beekeeper,Beekeeper,,,,,
+microsoft-viva-engage,Microsoft Viva Engage,cut,C10,"Microsoft's list of all supported calls can post and delete messages but has no way to edit one, and says calls not listed are unsupported.",https://learn.microsoft.com/en-us/rest/api/yammer/yammer-core-apis,2026-12-21
+mangoapps,MangoApps,,,,,
+jostle,Jostle,cut,C10,"The full published API can create a discussion and post to it, but cannot edit or delete a message. It also has no call to change who is in an existing discussion.",https://api.jostle.me/llms.txt,2026-12-21
+unily,Unily,cut,C19,"Not enough public information. Unily's documentation and support need a login. Partner guides show only a content API, with nothing on chat.",https://help.moveworks.com/docs/unily-access-setup-guide,2026-12-21
+appspace,Appspace,cut,C7,None of the 11 services in its published API covers chat.,https://api.cloud.appspace.com/api/v3/docs/,2026-12-21
+haiilo,Haiilo,cut,C19,"Not enough public information. The published API can create chat channels, manage members, and post and delete messages. It shows no call to edit or read messages, but may be incomplete, and the help center refused access.",https://docs.haiilo.com/external/restdoc/45.0.1239-RELEASE/tree.json,2026-12-21
+workjam,WorkJam,cut,C19,"Not enough public information. Its website and documentation could not be read, support needs a login, and no public source shows what its API covers.",https://www.workjam.com,2026-12-21
+itacit,iTacit,cut,C19,"Not enough public information. The site offers an API in its top package but publishes no reference, and the help site could not be read. Nothing says it covers messages.",https://itacit.com/pricing/,2026-12-21
+keephub,Keephub,cut,C19,"Not enough public information. The site claims full API access and webhooks but has no reference. The published n8n connector covers users, content, tasks and forms, not chat.",https://www.keephub.io/en/oplossingen/integraties,2026-12-21
+lark,Lark,,,,,
+feishu,Feishu,,,,,
+wecom,WeCom,cut,C17,"Groups that F3's server can create through the API hold at most 2,000 members.",http://web.archive.org/web/20260713160646/https://developer.work.weixin.qq.com/document/path/90245,2026-12-21
+swit,Swit,,,,,
+wimi,Wimi,,,,,
+whaller,Whaller,,,,,
+pachca,Pachca,,,,,
+circle,Circle,,,,,
+khoros-communities,Khoros Communities,cut,C3,"The vendor lists forums, blogs, knowledge bases, groups, ideas and events as its content types; there are no chat channels.",https://khoros.ai/aurora/benefits/,2026-12-21
+invision-community,Invision Community,cut,C3,"The full API list (archived February 2026) has forums, clubs and private conversations, but no chat channels.",http://web.archive.org/web/20260218175709/https://invisioncommunity.com/developers/rest-api/,2026-12-21
+vbulletin,vBulletin,cut,C19,"Not enough public information. No current API documentation is public, and the newest source on group chat is from 2016.",http://web.archive.org/web/20161115190111/http://www.vbulletin.com/forum/forum/vbulletin-announcements/vbulletin-announcements_aa/4349848-introducing-vbulletin-messenger,2026-12-21
+whop,Whop,,,,,
+circle-plus,Circle Plus,,,,,
+social-plus,social.plus,,,,,
+appy-pie,Appy Pie,cut,C7,"It builds whole apps with chat inside them; no messaging API for another app was found (site, public help articles and search checked).",https://www.appypie.com/instant-messaging-app-builder,2026-12-21
+memberclicks-community,MemberClicks Community,cut,C19,Not enough public information. The documented API (archived 2025) covers profiles and groups only; nothing public describes an API for CommUnity messages.,http://web.archive.org/web/20250917235624/https://help.memberclicks.com/hc/en-us/articles/15442876413197-API-Resources,2026-12-21
+growthzone,GrowthZone,cut,C19,"Not enough public information. The newest readable API index (2025) lists no chat, but its forum section and the live reference could not be read.",http://web.archive.org/web/20250419001924/https://documentation.growthzoneapp.com/,2026-12-21
+starchapter,StarChapter,cut,C19,"Not enough public information. The only readable API page is from 2021 and covers member records, not messages.",http://web.archive.org/web/20210125214148/https://kb.starchapter.com/APIs,2026-12-21
+memberplanet,memberplanet,cut,C19,Not enough public information. The site blocks automated reading and the archived help index mentions no API.,http://web.archive.org/web/20260110181012/https://support.memberplanet.com/hc/en-us,2026-12-21
+dacdb,DACdb,cut,C19,"Not enough public information. Help articles need a sign-in, and search found guides to its internal email but no API.",https://www.dacdbsupport.com/,2026-12-21
+peoplegrove,PeopleGrove,cut,C19,"Not enough public information. A 2019 copy of its site advertises an open API, but no reference says if it covers messages.",http://web.archive.org/web/20191114162109/https://www.peoplegrove.com/integrations,2026-12-21
+klubraum,Klubraum,cut,C8,"Members join by emailed invitation to a Klubraum account, and only administrators can create access tokens, so F3 cannot sign members in.",https://klubraum.com/support/admins/api-tokens/,2026-12-21
+teamplus,TeamPlus,cut,C19,"Not enough public information. The app has team chat, but its help articles block automated reading and no API was found.",https://www.spielerplus.de/llms.txt,2026-12-21
+clubee,Clubee,cut,C19,"Not enough public information. It advertises an open API and webhooks but publishes no reference, and its pages describe no member chat.",https://get.clubee.com/solutions/communication,2026-12-21
+opensports,OpenSports,cut,C19,"Not enough public information. It has channels and event chat, and API keys since August 2026, but its help center does not list what the API covers.",https://docs.opensports.net/llms.txt,2026-12-21
+mattermost,Mattermost,,,,,
+mostlymatter,Mostlymatter,,,,,
+rocket-chat,Rocket.Chat,,,,,
+zulip,Zulip,,,,,
+chatto,Chatto,,,,,
+nextcloud-talk,Nextcloud Talk,,,,,
+raven,Raven,,,,,
+huly,Huly,,,,,
+intabia-fusion,Intabia Fusion,,,,,
+macro,Macro,,,,,
+buzz,Buzz,,,,,
+leafen,Leafen,,,,,
+sama,SAMA,,,,,
+databag,Databag,,,,,
+tinode,Tinode,,,,,
+carbonio-ce,Carbonio CE,,,,,
+grommunio-chat,grommunio Chat,,,,,
+openim,OpenIM,,,,,
+wukongim,WuKongIM,,,,,
+teamgram,Teamgram,cut,C19,"Not enough public information. Channels, reactions, bots and push are still enterprise only; no price, terms or documentation is public beyond a Telegram contact, and teamgram.net did not load.",https://github.com/teamgram/teamgram-server/blob/HEAD/README.md,2026-12-21
+kandan,Kandan,cut,C9,"Channels have no member list or private setting: any signed-in user can list and read every channel, so F3's server cannot control membership.",https://github.com/DamageLabs/kandan/blob/HEAD/server/src/routes/channels.ts,2026-12-21
+stoat,Stoat,,,,,
+fluxer,Fluxer,,,,,
+spacebar,Spacebar,,,,,
+nerimity,Nerimity,,,,,
+sharkord,Sharkord,,,,,
+haven,Haven,,,,,
+dcts,DCTS,,,,,
+strafe,Strafe,,,,,
+daccord,Daccord,,,,,
+backspace,Backspace,,,,,
+gryt,Gryt,,,,,
+outpost-chat,Outpost Chat,,,,,
+roomy,Roomy,,,,,
+voltchat,VoltChat,,,,,
+trycord,Trycord,,,,,
+matrix,Matrix,,,,,
+element,Element,,,,,
+element-server-suite-community,Element Server Suite Community,,,,,
+synapse,Synapse,,,,,
+dendrite,Dendrite,,,,,
+conduit,Conduit,,,,,
+tuwunel,Tuwunel,,,,,
+continuwuity,Continuwuity,,,,,
+zendrite,Zendrite,,,,,
+venator,Venator,,,,,
+xmpp,XMPP,,,,,
+ejabberd,ejabberd,,,,,
+prosody,Prosody,,,,,
+openfire,Openfire,,,,,
+mongooseim,MongooseIM,,,,,
+tigase,Tigase,,,,,
+snikket,Snikket,,,,,
+prose,Prose,,,,,
+discourse,Discourse,,,,,
+flarum,Flarum,,,,,
+nodebb,NodeBB,,,,,
+humhub,HumHub,cut,C3,"Messages have no emoji reactions: the request has been open since 2020 and was put off again in June 2026, and a message holds only text, with no field for reactions.",https://github.com/humhub/mail/issues/188,2026-12-21
+hylo,Hylo,,,,,
+bonfire,Bonfire,cut,C19,"Not enough public information. The API offers a plain like with no choice of emoji; emoji reactions were found only in Bonfire's own web pages, and no API route for them was confirmed.",https://github.com/bonfire-networks/bonfire_social/blob/HEAD/lib/api/social_api_graphql.ex,2026-12-21
+session,Session,cut,C19,"Not enough public information. The server source shows no threads and no working new-message alert, so apps and F3's server must keep checking for messages; nothing shows it working at F3's size.",https://github.com/session-foundation/session-pysogs/blob/HEAD/sogs/mule.py,2026-12-21
+simplex-chat,SimpleX Chat,cut,C19,"Not enough public information. The command list has no threaded replies, and no public evidence was found of one server running thousands of member profiles.",https://github.com/simplex-chat/simplex-chat/blob/HEAD/bots/api/COMMANDS.md,2026-12-21
+stream-chat,Stream Chat,,,,,
+sendbird-chat,Sendbird Chat,,,,,
+cometchat,CometChat,,,,,
+pubnub-chat,PubNub Chat,,,,,
+talkjs,TalkJS,,,,,
+agora-chat,Agora Chat,,,,,
+social-plus-build,social.plus,,,,,
+weavy,Weavy,,,,,
+mirrorfly,MirrorFly,,,,,
+quickblox,QuickBlox,,,,,
+connectycube,ConnectyCube,,,,,
+rocket-chat-embedded,Rocket.Chat embedded,,,,,
+zegocloud-in-app-chat,ZEGOCLOUD In-app Chat,,,,,
+tencent-cloud-chat,Tencent Cloud Chat,,,,,
+nexconn,Nexconn,,,,,
+mesibo,Mesibo,cut,C19,Not enough public information. The docs still show edits and recalls only from the sender's own app session; whether F3's server can run that session alongside the member's phone is not documented.,https://docs.mesibo.com/api/messaging/message-retraction/,2026-12-21
+openim-build,OpenIM,,,,,
+sceyt,Sceyt,,,,,
+ably-chat,Ably Chat,,,,,
+ethora,Ethora,,,,,
+chatkitty,ChatKitty,cut,C19,"Not enough public information. Current API documentation is gone from its site; only 2022 archived copies were readable, and they show no server call to edit a message.",https://www.chatkitty.com,2026-12-21
+netease-yunxin-im,NetEase Yunxin IM,,,,,
+apphitect,Apphitect,cut,C19,Not enough public information. No public API documentation was found on its site or by web search; most Must features in parity.md could not be scored.,https://www.apphitect.ae/chat-features.php,2026-12-21
+matrix-js-sdk,matrix-js-sdk,keep,,building block; judged as part of a build approach,,2026-12-21
+matrix-rust-sdk,matrix-rust-sdk,keep,,building block; judged as part of a build approach,,2026-12-21
+matrix-nio,matrix-nio,keep,,building block; judged as part of a build approach,,2026-12-21
+trixnity,Trixnity,keep,,building block; judged as part of a build approach,,2026-12-21
+xmpp-js,xmpp.js,keep,,building block; judged as part of a build approach,,2026-12-21
+smack,Smack,keep,,building block; judged as part of a build approach,,2026-12-21
+tinode-build,Tinode,,,,,
+cord,Cord,,,,,
+centrifugo,Centrifugo,keep,,building block; judged as part of a build approach,,2026-12-21
+socket-io,Socket.IO,keep,,building block; judged as part of a build approach,,2026-12-21
+socketcluster,SocketCluster,keep,,building block; judged as part of a build approach,,2026-12-21
+phoenix-channels-liveview,Phoenix Channels / LiveView,keep,,building block; judged as part of a build approach,,2026-12-21
+mercure,Mercure,keep,,building block; judged as part of a build approach,,2026-12-21
+asp-net-core-signalr,ASP.NET Core SignalR,keep,,building block; judged as part of a build approach,,2026-12-21
+anycable,AnyCable,keep,,building block; judged as part of a build approach,,2026-12-21
+hotwire,Hotwire,keep,,building block; judged as part of a build approach,,2026-12-21
+laravel-reverb,Laravel Reverb,keep,,building block; judged as part of a build approach,,2026-12-21
+django-channels,Django Channels,keep,,building block; judged as part of a build approach,,2026-12-21
+feathers,Feathers,keep,,building block; judged as part of a build approach,,2026-12-21
+colyseus,Colyseus,keep,,building block; judged as part of a build approach,,2026-12-21
+nakama,Nakama,,,,,
+nats,NATS,keep,,building block; judged as part of a build approach,,2026-12-21
+emqx,EMQX,keep,,building block; judged as part of a build approach,,2026-12-21
+openmls,OpenMLS,keep,,building block; judged as part of a build approach,,2026-12-21
+libsignal,libsignal,keep,,building block; judged as part of a build approach,,2026-12-21
+chatmail-core,Chatmail core,keep,,building block; judged as part of a build approach,,2026-12-21
+fedify,Fedify,keep,,building block; judged as part of a build approach,,2026-12-21
+yjs,Yjs,keep,,building block; judged as part of a build approach,,2026-12-21
+automerge,Automerge,keep,,building block; judged as part of a build approach,,2026-12-21
+zulip-api,Zulip API,,,,,
+mattermost-developer-platform,Mattermost developer platform,,,,,
+rocket-chat-developer-platform,Rocket.Chat developer platform,,,,,
+rocket-chat-embeddedchat,Rocket.Chat EmbeddedChat,keep,,building block; judged as part of a build approach,,2026-12-21
+react-native-gifted-chat,react-native-gifted-chat,keep,,building block; judged as part of a build approach,,2026-12-21
+flyer-chat,Flyer Chat,keep,,building block; judged as part of a build approach,,2026-12-21
+stream-chat-react,Stream Chat React,keep,,building block; judged as part of a build approach,,2026-12-21
+stream-chat-react-native,Stream Chat React Native,keep,,building block; judged as part of a build approach,,2026-12-21
+stream-chat-flutter,Stream Chat Flutter,keep,,building block; judged as part of a build approach,,2026-12-21
+sendbird-uikit-for-react,Sendbird UIKit for React,keep,,building block; judged as part of a build approach,,2026-12-21
+cometchat-ui-kit-for-react,CometChat UI Kit for React,keep,,building block; judged as part of a build approach,,2026-12-21
+chat-sdk,Chat SDK,keep,,building block; judged as part of a build approach,,2026-12-21
+matrix-build,Matrix,keep,,building block; judged as part of a build approach,,2026-12-21
+xmpp-build,XMPP,keep,,building block; judged as part of a build approach,,2026-12-21
+ircv3-build,IRCv3,keep,,building block; judged as part of a build approach,,2026-12-21
+mls-rfc-9420,MLS (RFC 9420),keep,,building block; judged as part of a build approach,,2026-12-21
+mimi,MIMI,keep,,building block; judged as part of a build approach,,2026-12-21
+nostr,Nostr,keep,,building block; judged as part of a build approach,,2026-12-21
+activitypub,ActivityPub,keep,,building block; judged as part of a build approach,,2026-12-21
+at-protocol,AT Protocol,keep,,building block; judged as part of a build approach,,2026-12-21
+xmtp,XMTP,keep,,building block; judged as part of a build approach,,2026-12-21
+waku,Waku,keep,,building block; judged as part of a build approach,,2026-12-21
+simplex-messaging-protocol,SimpleX Messaging Protocol,keep,,building block; judged as part of a build approach,,2026-12-21
+jmap,JMAP,keep,,building block; judged as part of a build approach,,2026-12-21
+webrtc,WebRTC,keep,,building block; judged as part of a build approach,,2026-12-21
+mqtt,MQTT,keep,,building block; judged as part of a build approach,,2026-12-21
+websocket-rfc-6455,WebSocket (RFC 6455),keep,,building block; judged as part of a build approach,,2026-12-21
+webtransport,WebTransport,keep,,building block; judged as part of a build approach,,2026-12-21
+web-push,Web Push,keep,,building block; judged as part of a build approach,,2026-12-21
+unifiedpush,UnifiedPush,keep,,building block; judged as part of a build approach,,2026-12-21
+rcs,RCS,keep,,building block; judged as part of a build approach,,2026-12-21
+firebase,Firebase,keep,,building block; judged as part of a build approach,,2026-12-21
+supabase,Supabase,keep,,building block; judged as part of a build approach,,2026-12-21
+convex,Convex,keep,,building block; judged as part of a build approach,,2026-12-21
+appwrite,Appwrite,keep,,building block; judged as part of a build approach,,2026-12-21
+aws-amplify,AWS Amplify,keep,,building block; judged as part of a build approach,,2026-12-21
+aws-appsync,AWS AppSync,keep,,building block; judged as part of a build approach,,2026-12-21
+azure-web-pubsub,Azure Web PubSub,keep,,building block; judged as part of a build approach,,2026-12-21
+azure-signalr-service,Azure SignalR Service,keep,,building block; judged as part of a build approach,,2026-12-21
+ably,Ably,keep,,building block; judged as part of a build approach,,2026-12-21
+pusher-channels,Pusher Channels,keep,,building block; judged as part of a build approach,,2026-12-21
+pubnub,PubNub,keep,,building block; judged as part of a build approach,,2026-12-21
+cloudflare-durable-objects,Cloudflare Durable Objects,keep,,building block; judged as part of a build approach,,2026-12-21
+partykit-partyserver,PartyKit / PartyServer,keep,,building block; judged as part of a build approach,,2026-12-21
+nhost,Nhost,keep,,building block; judged as part of a build approach,,2026-12-21
+pocketbase,PocketBase,keep,,building block; judged as part of a build approach,,2026-12-21
+trailbase,TrailBase,keep,,building block; judged as part of a build approach,,2026-12-21
+parse-platform,Parse Platform,keep,,building block; judged as part of a build approach,,2026-12-21
+back4app,Back4App,keep,,building block; judged as part of a build approach,,2026-12-21
+backendless,Backendless,keep,,building block; judged as part of a build approach,,2026-12-21
+xano,Xano,keep,,building block; judged as part of a build approach,,2026-12-21
+directus,Directus,keep,,building block; judged as part of a build approach,,2026-12-21
+hasura,Hasura,keep,,building block; judged as part of a build approach,,2026-12-21
+instantdb,InstantDB,keep,,building block; judged as part of a build approach,,2026-12-21
+zero,Zero,keep,,building block; judged as part of a build approach,,2026-12-21
+electricsql,ElectricSQL,keep,,building block; judged as part of a build approach,,2026-12-21
+powersync,PowerSync,keep,,building block; judged as part of a build approach,,2026-12-21
+jazz,Jazz,keep,,building block; judged as part of a build approach,,2026-12-21
+livestore,LiveStore,keep,,building block; judged as part of a build approach,,2026-12-21
+rxdb,RxDB,keep,,building block; judged as part of a build approach,,2026-12-21
+momento,Momento,keep,,building block; judged as part of a build approach,,2026-12-21
+couchbase-mobile,Couchbase Mobile,keep,,building block; judged as part of a build approach,,2026-12-21
+ditto,Ditto,keep,,building block; judged as part of a build approach,,2026-12-21
+spacetimedb,SpacetimeDB,keep,,building block; judged as part of a build approach,,2026-12-21
+rivet,Rivet,keep,,building block; judged as part of a build approach,,2026-12-21
+encore,Encore,keep,,building block; judged as part of a build approach,,2026-12-21
+scaledrone,Scaledrone,keep,,building block; judged as part of a build approach,,2026-12-21
+piesocket,PieSocket,keep,,building block; judged as part of a build approach,,2026-12-21
+hivemq,HiveMQ,keep,,building block; judged as part of a build approach,,2026-12-21
+firebase-cloud-messaging,Firebase Cloud Messaging,keep,,building block; judged as part of a build approach,,2026-12-21
+apple-push-notification-service,Apple Push Notification service,keep,,building block; judged as part of a build approach,,2026-12-21
+onesignal,OneSignal,keep,,building block; judged as part of a build approach,,2026-12-21
+expo-push-notifications,Expo Push Notifications,keep,,building block; judged as part of a build approach,,2026-12-21
+knock,Knock,keep,,building block; judged as part of a build approach,,2026-12-21
+novu,Novu,keep,,building block; judged as part of a build approach,,2026-12-21
+courier,Courier,keep,,building block; judged as part of a build approach,,2026-12-21
+pusher-beams,Pusher Beams,keep,,building block; judged as part of a build approach,,2026-12-21
+magicbell,MagicBell,keep,,building block; judged as part of a build approach,,2026-12-21
+suprsend,SuprSend,keep,,building block; judged as part of a build approach,,2026-12-21
+airship,Airship,keep,,building block; judged as part of a build approach,,2026-12-21
+azure-notification-hubs,Azure Notification Hubs,keep,,building block; judged as part of a build approach,,2026-12-21
+amazon-sns,Amazon SNS,keep,,building block; judged as part of a build approach,,2026-12-21
+ntfy,ntfy,keep,,building block; judged as part of a build approach,,2026-12-21
+clerk,Clerk,keep,,building block; judged as part of a build approach,,2026-12-21
+auth0,Auth0,keep,,building block; judged as part of a build approach,,2026-12-21
+workos,WorkOS,keep,,building block; judged as part of a build approach,,2026-12-21
+better-auth,Better Auth,keep,,building block; judged as part of a build approach,,2026-12-21
+supabase-auth,Supabase Auth,keep,,building block; judged as part of a build approach,,2026-12-21
+firebase-authentication,Firebase Authentication,keep,,building block; judged as part of a build approach,,2026-12-21
+stytch,Stytch,keep,,building block; judged as part of a build approach,,2026-12-21
+keycloak,Keycloak,keep,,building block; judged as part of a build approach,,2026-12-21
+supertokens,SuperTokens,keep,,building block; judged as part of a build approach,,2026-12-21
+ory,Ory,keep,,building block; judged as part of a build approach,,2026-12-21
+zitadel,ZITADEL,keep,,building block; judged as part of a build approach,,2026-12-21
+authentik,authentik,keep,,building block; judged as part of a build approach,,2026-12-21
+logto,Logto,keep,,building block; judged as part of a build approach,,2026-12-21
+amazon-cognito,Amazon Cognito,keep,,building block; judged as part of a build approach,,2026-12-21
+descope,Descope,keep,,building block; judged as part of a build approach,,2026-12-21
+kinde,Kinde,keep,,building block; judged as part of a build approach,,2026-12-21
+stack-auth,Stack Auth,keep,,building block; judged as part of a build approach,,2026-12-21
+fusionauth,FusionAuth,keep,,building block; judged as part of a build approach,,2026-12-21
+livekit-build,LiveKit,keep,,building block; judged as part of a build approach,,2026-12-21
+daily,Daily,keep,,building block; judged as part of a build approach,,2026-12-21
+agora,Agora,keep,,building block; judged as part of a build approach,,2026-12-21
+twilio-video,Twilio Video,keep,,building block; judged as part of a build approach,,2026-12-21
+100ms,100ms,keep,,building block; judged as part of a build approach,,2026-12-21
+jitsi,Jitsi,keep,,building block; judged as part of a build approach,,2026-12-21
+cloudflare-realtimekit,Cloudflare RealtimeKit,keep,,building block; judged as part of a build approach,,2026-12-21
+stream-video,Stream Video,keep,,building block; judged as part of a build approach,,2026-12-21
+videosdk,VideoSDK,keep,,building block; judged as part of a build approach,,2026-12-21
+whereby-embedded,Whereby Embedded,keep,,building block; judged as part of a build approach,,2026-12-21
+vonage-video-api,Vonage Video API,keep,,building block; judged as part of a build approach,,2026-12-21
+amazon-chime-sdk,Amazon Chime SDK,keep,,building block; judged as part of a build approach,,2026-12-21
+enablex,EnableX,keep,,building block; judged as part of a build approach,,2026-12-21
+mediasoup,mediasoup,keep,,building block; judged as part of a build approach,,2026-12-21
+bigbluebutton-build,BigBlueButton,keep,,building block; judged as part of a build approach,,2026-12-21
+cloudinary,Cloudinary,keep,,building block; judged as part of a build approach,,2026-12-21
+mux,Mux,keep,,building block; judged as part of a build approach,,2026-12-21
+imagekit,ImageKit,keep,,building block; judged as part of a build approach,,2026-12-21
+uploadthing,UploadThing,keep,,building block; judged as part of a build approach,,2026-12-21
+uploadcare,Uploadcare,keep,,building block; judged as part of a build approach,,2026-12-21
+hive-moderation,Hive Moderation,keep,,building block; judged as part of a build approach,,2026-12-21
+openai-moderation-api,OpenAI Moderation API,keep,,building block; judged as part of a build approach,,2026-12-21
+sightengine,Sightengine,keep,,building block; judged as part of a build approach,,2026-12-21
+stream-moderation,Stream Moderation,keep,,building block; judged as part of a build approach,,2026-12-21
+checkstep,Checkstep,keep,,building block; judged as part of a build approach,,2026-12-21
+algolia,Algolia,keep,,building block; judged as part of a build approach,,2026-12-21
+meilisearch,Meilisearch,keep,,building block; judged as part of a build approach,,2026-12-21
+typesense,Typesense,keep,,building block; judged as part of a build approach,,2026-12-21
+elasticsearch,Elasticsearch,keep,,building block; judged as part of a build approach,,2026-12-21
+opensearch,OpenSearch,keep,,building block; judged as part of a build approach,,2026-12-21
+orama,Orama,keep,,building block; judged as part of a build approach,,2026-12-21
+react-native,React Native,keep,,building block; judged as part of a build approach,,2026-12-21
+expo,Expo,keep,,building block; judged as part of a build approach,,2026-12-21
+tauri,Tauri,keep,,building block; judged as part of a build approach,,2026-12-21
+next-js,Next.js,keep,,building block; judged as part of a build approach,,2026-12-21
+electron,Electron,keep,,building block; judged as part of a build approach,,2026-12-21
+tamagui,Tamagui,keep,,building block; judged as part of a build approach,,2026-12-21
+solito,Solito,keep,,building block; judged as part of a build approach,,2026-12-21
+progressive-web-app,Progressive Web App,keep,,building block; judged as part of a build approach,,2026-12-21
+flutterflow,FlutterFlow,keep,,building block; judged as part of a build approach,,2026-12-21
+dreamflow,Dreamflow,keep,,building block; judged as part of a build approach,,2026-12-21
+bubble,Bubble,keep,,building block; judged as part of a build approach,,2026-12-21
+adalo,Adalo,keep,,building block; judged as part of a build approach,,2026-12-21
+glide,Glide,keep,,building block; judged as part of a build approach,,2026-12-21
+draftbit,Draftbit,keep,,building block; judged as part of a build approach,,2026-12-21
+bravo-studio,Bravo Studio,keep,,building block; judged as part of a build approach,,2026-12-21
+thunkable,Thunkable,keep,,building block; judged as part of a build approach,,2026-12-21
+softr,Softr,keep,,building block; judged as part of a build approach,,2026-12-21
+weweb,WeWeb,keep,,building block; judged as part of a build approach,,2026-12-21
+appsheet,AppSheet,keep,,building block; judged as part of a build approach,,2026-12-21
+kodular,Kodular,keep,,building block; judged as part of a build approach,,2026-12-21
+lovable,Lovable,keep,,building block; judged as part of a build approach,,2026-12-21
+bolt,Bolt,keep,,building block; judged as part of a build approach,,2026-12-21
+v0,v0,keep,,building block; judged as part of a build approach,,2026-12-21
+replit,Replit,keep,,building block; judged as part of a build approach,,2026-12-21
+rork,Rork,keep,,building block; judged as part of a build approach,,2026-12-21
+a0-dev,a0.dev,keep,,building block; judged as part of a build approach,,2026-12-21
+base44,Base44,keep,,building block; judged as part of a build approach,,2026-12-21
+emergent,Emergent,keep,,building block; judged as part of a build approach,,2026-12-21
+claude-code,Claude Code,keep,,building block; judged as part of a build approach,,2026-12-21
+cursor,Cursor,keep,,building block; judged as part of a build approach,,2026-12-21
+supabase-slack-clone-example,Supabase Slack clone example,keep,,building block; judged as part of a build approach,,2026-12-21
+supabase-realtime-chat-component,Supabase Realtime Chat component,keep,,building block; judged as part of a build approach,,2026-12-21
+convex-templates,Convex templates,keep,,building block; judged as part of a build approach,,2026-12-21
+convex-demos,Convex demos,keep,,building block; judged as part of a build approach,,2026-12-21
+stream-slack-clone-tutorial,Stream Slack clone tutorial,keep,,building block; judged as part of a build approach,,2026-12-21
+zulip-server,Zulip server,,,,,
+zulip-flutter-mobile-app,Zulip Flutter mobile app,keep,,building block; judged as part of a build approach,,2026-12-21
+mattermost-server,Mattermost server,,,,,
+mattermost-mobile,Mattermost Mobile,keep,,building block; judged as part of a build approach,,2026-12-21
+rocket-chat-server,Rocket.Chat server,,,,,
+rocket-chat-react-native,Rocket.Chat React Native,keep,,building block; judged as part of a build approach,,2026-12-21
+element-web,Element Web,keep,,building block; judged as part of a build approach,,2026-12-21
+stoat-source,Stoat source,,,,,
+spacebar-source,Spacebar source,,,,,
+huly-platform-source,Huly Platform source,,,,,
