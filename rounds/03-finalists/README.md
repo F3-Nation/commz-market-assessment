@@ -49,7 +49,7 @@ In progress.
 |---|---|---|
 | Zulip | [Written](../../assessments/zulip.md) | No |
 | Discourse | In progress | No |
-| Matrix | In progress | No |
+| Matrix (Synapse suggested) | [Written](../../assessments/matrix.md) | No |
 | Stream Chat | Not started | Yes |
 | CometChat | Not started | Yes |
 | Sendbird Chat | Not started | Yes |
