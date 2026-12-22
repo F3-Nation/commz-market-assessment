@@ -20,11 +20,31 @@ Read from Discourse's website, forum and source code (links go to the exact vers
 | Biggest strength | F3's server can act as any member, including setting that member's alerts for each channel. Moderation is strong. |
 | Biggest risk | The chat connection is not documented, and the makers say their API changes over time. |
 
-**Hard requirement to review: C7.** It asks for a server API plus "a client SDK or documented protocol". Discourse has no
-chat kit for apps. Its [published API description](https://docs.discourse.org/openapi.json) lists 81 addresses and none is for chat. A staff member
-[confirmed in February 2024](https://meta.discourse.org/t/296218) that there was no official chat API documentation. The live-update part
-([MessageBus](https://github.com/discourse/message_bus)) is documented. The chat calls can be read in the open source code, and they work for outside
-programs. This is not clear proof of a failure, but it is the closest thing to one. The user should decide how to read C7.
+**Decision (2026-12-22): not a finalist.** The user chose this because of fit and work, not because Discourse fails a
+hard requirement.
+
+**Discourse has two separate systems, and only one is documented.**
+
+- **Chat** works like Slack, and is what this write-up assesses. The [published API description](https://docs.discourse.org/openapi.json) has no chat calls. A staff
+  member [confirmed in February 2024](https://meta.discourse.org/t/296218) that there was no official chat API documentation. The calls can be read in the open
+  source code.
+- **The forum** (categories, topics, posts and private messages) is [documented](https://docs.discourse.org/). See "The forum route" below.
+
+Because the forum route is documented, C7 is not used as a reason against Discourse.
+
+### The forum route
+
+F3 could build on the forum instead of the chat. This was looked at briefly, not assessed in full.
+
+- **For it:** the calls are documented, and the forum is proven far beyond F3's size. A backblast with replies fits a
+  forum topic well.
+- **Against it:**
+  - It is not built for quick chat. By [default](https://github.com/discourse/discourse/blob/2a49113860a18f456538df9b41ffa5f4cfdbfecb/config/site_settings.yml) a topic title needs 15 characters, a post needs 20, and a member
+    waits 5 seconds between posts. F3 could change these.
+  - The natural setup is one category for each AO, about 5,900. Discourse was ["not designed to handle thousands of
+    categories"](https://meta.discourse.org/t/353920/2).
+  - Private messages are titled topics with invited people, closer to email than to direct messages.
+  - F3 would still build every screen, and the published description does not cover live updates.
 
 ## What F3 would have to build
 
@@ -280,7 +300,7 @@ would pass 1,000 quickly.
 
 ## Open questions
 
-1. Does the user accept an open but undocumented chat API as meeting C7?
+1. Settled: C7 is not used against Discourse, because the forum API is documented (2026-12-22).
 2. Can F3's server create a member's key silently? A small copy of the server could answer this.
 3. How many private channels does F3 need? This decides whether the category limit matters.
 4. Would Discourse, if it hosted F3, set the alert address and raise the limits, and what would Enterprise cost?

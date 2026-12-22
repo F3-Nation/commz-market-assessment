@@ -48,7 +48,7 @@ In progress.
 | Entry | Write-up | Waiting on the vendor? |
 |---|---|---|
 | Zulip | [Written](../../assessments/zulip.md) | No |
-| Discourse | [Written](../../assessments/discourse.md) | No |
+| Discourse | [Written](../../assessments/discourse.md). Not a finalist. | No |
 | Matrix (Synapse suggested) | [Written](../../assessments/matrix.md) | No |
 | Stream Chat | Not started | Yes |
 | CometChat | Not started | Yes |
@@ -70,18 +70,17 @@ Work days and costs are planning estimates for comparing options. Nothing was in
 | F3's server can set each member's alerts (P59) | Yes, from the code | Yes | Yes |
 | F3 holds all its data (C14) | Yes | Yes | Yes |
 | Evidence for 30,000 members in one channel | Not found. A test with 5,000 took half a second a message. | Not found. The project's own figure suggests about 15 seconds a message. | Not found |
-| Hard requirement in doubt | None proven | None proven; C10, C11, C12 and C17 are weak | **C7:** the chat calls are not documented |
+| Hard requirement in doubt | None proven | None proven; C10, C11, C12 and C17 are weak | None proven; the chat calls are not documented (C7), though the forum's are |
 | Biggest risk | The React Native library, and a maker that steers organizations to a paid version | Slow posts in a channel holding everyone, and phone alerts through an unofficial route | An internal chat API that can change without notice |
 
 The hosting figures come from different cloud price lists and server choices, so small differences mean little.
 
-### Decision needed from the user
+### Decisions so far
 
-**Does Discourse meet C7?** C7 asks for a server API plus "a client SDK or documented protocol". Discourse's
-[published API list](https://docs.discourse.org/openapi.json) has no chat calls, staff
-[said in 2024](https://meta.discourse.org/t/296218) that chat had no official API documentation, and the co-founder
-[said in 2025](https://meta.discourse.org/t/362648/12) that the API is an internal one whose shape changes. The calls can still be
-read in the open source code and used. Round 1 kept Discourse on the strength of that code.
+**Discourse will not be a finalist** (user, 2026-12-22). The reason is fit and work, not a failed hard requirement: it needs
+the most work of the three, and no evidence was found of its chat being used near F3's size. Its chat API is not
+documented. Its forum API [is](https://docs.discourse.org/), but a forum is a poor match for quick chat and for about 5,900 AOs. See
+"The forum route" in its write-up. The cut takes effect when the user approves the round.
 
 ### Facts checked a second time (2026-12-22)
 

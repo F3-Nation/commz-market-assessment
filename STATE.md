@@ -34,8 +34,8 @@ Last updated: 2026-12-22
 
 **Finish the round 3 write-ups.** `rounds/03-finalists/README.md` shows which entries are done. Write each one from
 `assessments/_template.md`, estimate work from `rounds/03-finalists/work-guide.csv`, and have a second reviewer
-check the key facts. Zulip, Discourse and Matrix are written. The user must decide whether Discourse meets C7 (see "Decision
-needed" in the round's README). The other six wait for vendor replies, which the user passes on.
+check the key facts. Zulip, Discourse and Matrix are written. The user decided on 2026-12-22 that Discourse
+will not be a finalist, for fit and work (W1), not for a failed requirement. The other six wait for vendor replies, which the user passes on.
 
 Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
 Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
@@ -113,3 +113,4 @@ None.
 - 2026-12-22: Recorded the agreed round 3 rules, W4 (sudden growth) and P59 (notification defaults set by F3). The user agreed not to re-run rounds 1 or 2.
 - 2026-12-22: Created round 3 with its rules, work guide and write-up template. Started Zulip, Discourse and Matrix.
 - 2026-12-22: Wrote the detailed looks at Zulip, Matrix (Synapse suggested) and Discourse, with a side-by-side table. Asked the user whether Discourse meets C7.
+- 2026-12-22: The user pointed out that Discourse's forum API is documented. C7 is no longer used against Discourse. The user chose not to make it a finalist.
