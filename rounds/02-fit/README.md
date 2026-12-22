@@ -50,7 +50,7 @@ second look covers the other 49.
 ## Results summary
 
 Scoring is finished. **148 products and chat engines entered; 45 listings are cut and 85 products (103 listings, because some are
-listed twice) remain.** The user now chooses about 8 to 12 for round 3. Nothing is final until the user approves the round.
+listed twice) remain.** The user then chose nine entries (12 products) for round 3. Nothing is final until the user approves the round.
 
 ### Step 1: message search and second look
 
@@ -241,7 +241,10 @@ Plain readings of public terms, not legal advice. Exact notes and links are in `
 
 Terms could not be read or do not say: NetEase Yunxin IM, PubNub Chat, Sceyt, Zoom Team Chat, Weavy, Tencent Cloud Chat, social.plus, Nexconn, Lark, ZEGOCLOUD In-app Chat, Symphony, Whaller, Nifty, Wimi, Beekeeper.
 
-### Suggested for round 3 (the user decides)
+### Step 3: chosen for round 3
+
+On 2026-12-21 the user chose the suggested nine, with the reasonable Matrix servers compared as one entry.
+That is **nine entries covering 12 products**.
 
 | Option | Why look closer | What round 3 must settle |
 |---|---|---|
@@ -255,8 +258,22 @@ Terms could not be read or do not say: NetEase Yunxin IM, PubNub Chat, Sceyt, Zo
 | Zulip | Free with every feature, moderate upkeep | Topics instead of threads; no custom data on messages |
 | Discourse | Free, moderate upkeep, forum included | Chat API is not in the published docs |
 
-Others in group 1 are left out of the suggestion because they are new, tiny or unproven at F3's size, or are
-smaller variants of an option above.
+**The Matrix comparison** covers four servers that all speak the same open chat standard:
+
+| Server | Why it is in |
+|---|---|
+| Synapse | The most complete and proven, but the heaviest to run |
+| Tuwunel | Lighter to run; its project page says the Swiss government sponsors it and uses it for citizens |
+| Continuwuity | Lighter to run; scored the same as Tuwunel |
+| Zendrite | The active continuation of Dendrite; young, and kept up by one person |
+
+Three Matrix servers are left out: Conduit (calls itself beta and does not enforce blocking), Dendrite
+(security fixes only, meant for tens or hundreds of users) and Venator (says it is not ready for use).
+
+**The other 73 products are cut,** each with its own reason under "Results" and in `results.csv`. They are
+recorded under W1 because the user chose from the W1 ranking (round 2, rule 10). No product was cut on
+cost, upkeep or data ownership. Fifteen products that ranked level with or above the lowest-ranked choices were passed
+over mainly because they are new, unproven at F3's size, or variants of a chosen option.
 
 ### How the scores were checked
 
@@ -272,4 +289,5 @@ smaller variants of an option above.
 - Written quotes are needed from Sendbird, TalkJS, Mattermost and Rocket.Chat. The user must approve any vendor contact.
 - Mattermost's and Rocket.Chat's nonprofit programs list 1,000 users ($250 and $300 for three years) and require no
   religious affiliation. Mattermost reviews larger groups case by case.
+- Mostlymatter is a build of Mattermost with the user limit raised. Mattermost's write-up should mention it.
 - No self-hosted option publishes proof of one 30,000-member channel, so each needs a load test.

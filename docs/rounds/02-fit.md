@@ -52,7 +52,7 @@ second look covers the other 49.
 ## Results summary
 
 Scoring is finished. **148 products and chat engines entered; 45 listings are cut and 85 products (103 listings, because some are
-listed twice) remain.** The user now chooses about 8 to 12 for round 3. Nothing is final until the user approves the round.
+listed twice) remain.** The user then chose nine entries (12 products) for round 3. Nothing is final until the user approves the round.
 
 ### Step 1: message search and second look
 
@@ -243,7 +243,10 @@ Plain readings of public terms, not legal advice. Exact notes and links are in `
 
 Terms could not be read or do not say: NetEase Yunxin IM, PubNub Chat, Sceyt, Zoom Team Chat, Weavy, Tencent Cloud Chat, social.plus, Nexconn, Lark, ZEGOCLOUD In-app Chat, Symphony, Whaller, Nifty, Wimi, Beekeeper.
 
-### Suggested for round 3 (the user decides)
+### Step 3: chosen for round 3
+
+On 2026-12-21 the user chose the suggested nine, with the reasonable Matrix servers compared as one entry.
+That is **nine entries covering 12 products**.
 
 | Option | Why look closer | What round 3 must settle |
 |---|---|---|
@@ -257,8 +260,22 @@ Terms could not be read or do not say: NetEase Yunxin IM, PubNub Chat, Sceyt, Zo
 | Zulip | Free with every feature, moderate upkeep | Topics instead of threads; no custom data on messages |
 | Discourse | Free, moderate upkeep, forum included | Chat API is not in the published docs |
 
-Others in group 1 are left out of the suggestion because they are new, tiny or unproven at F3's size, or are
-smaller variants of an option above.
+**The Matrix comparison** covers four servers that all speak the same open chat standard:
+
+| Server | Why it is in |
+|---|---|
+| Synapse | The most complete and proven, but the heaviest to run |
+| Tuwunel | Lighter to run; its project page says the Swiss government sponsors it and uses it for citizens |
+| Continuwuity | Lighter to run; scored the same as Tuwunel |
+| Zendrite | The active continuation of Dendrite; young, and kept up by one person |
+
+Three Matrix servers are left out: Conduit (calls itself beta and does not enforce blocking), Dendrite
+(security fixes only, meant for tens or hundreds of users) and Venator (says it is not ready for use).
+
+**The other 73 products are cut,** each with its own reason under "Results" and in `results.csv`. They are
+recorded under W1 because the user chose from the W1 ranking (round 2, rule 10). No product was cut on
+cost, upkeep or data ownership. Fifteen products that ranked level with or above the lowest-ranked choices were passed
+over mainly because they are new, unproven at F3's size, or variants of a chosen option.
 
 ### How the scores were checked
 
@@ -274,18 +291,20 @@ smaller variants of an option above.
 - Written quotes are needed from Sendbird, TalkJS, Mattermost and Rocket.Chat. The user must approve any vendor contact.
 - Mattermost's and Rocket.Chat's nonprofit programs list 1,000 users ($250 and $300 for three years) and require no
   religious affiliation. Mattermost reviews larger groups case by case.
+- Mostlymatter is a build of Mattermost with the user limit raised. Mattermost's write-up should mention it.
 - No self-hosted option publishes proof of one 30,000-member channel, so each needs a load test.
 
 ## Results
 
 | Entered | Cut | Kept | Kept because it could not be verified | Undecided |
 |---|---|---|---|---|
-| 342 | 45 | 194 | 0 | 103 |
+| 342 | 126 | 216 | 0 | 0 |
 
 ### Cut, by criterion
 
 | Criterion | Options cut |
 |---|---|
+| W1 | 81 |
 | C19 | 28 |
 | C10 | 3 |
 | C3 | 3 |
@@ -298,19 +317,29 @@ smaller variants of an option above.
 | C15 | 1 |
 | C5 | 1 |
 
-### Options cut (45)
+### Options cut (126)
 
 | Option | Track | Criterion | Reason | Evidence | Checked |
 |---|---|---|---|---|---|
+| [Google Chat](https://workspace.google.com/products/chat/) | Commercial | W1 | Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Report content; Block or hide a person; Web and desktop as well as mobile. | [source](https://chat.googleapis.com/$discovery/rest?version=v1) | 2026-12-21 |
+| [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | Commercial | W1 | Not chosen for round 3. Every member would need a Zoom account, and F3 would have to build its own live message delivery. | [source](https://developers.zoom.us/docs/api/chat/) | 2026-12-21 |
+| [Troop Messenger](https://www.troopmessenger.com) | Commercial | W1 | Not chosen for round 3. Ranked 81 of 85: about 195 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Report content; Block or hide a person; Web and desktop as well as mobile. 4 features could not be confirmed. | [source](https://www.troopmessenger.com/chat-api) | 2026-12-21 |
 | [Fleep](https://fleep.io) | Commercial | C19 | Not enough public information. F3 would need Fleep's restricted platform accounts, open to special customers only; whether F3 would be accepted is not public. The rest of the API is documented, but no reply threads were found in it. | [source](https://fleep.io/fleepapi/platform-tutorial.html) | 2026-12-21 |
 | [Convo](https://www.convo.com) | Commercial | C19 | Not enough public information. Website, FAQ, API addresses and web search show no API reference. The API found in round 1 belongs to another company, itsconvo.com. | [source](https://www.convo.com/faqs/) | 2026-12-21 |
+| [ClickUp Chat](https://clickup.com/features/chat) | Commercial | W1 | Not chosen for round 3. Ranked 85 of 85: about 219 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: App-wide notification choice; Full-text search of message history; Posts from F3's systems with buttons; Report content. 1 feature could not be confirmed. | [source](https://developer.clickup.com/docs/chat.md) | 2026-12-21 |
+| [Nifty](https://niftypm.com) | Commercial | W1 | Not chosen for round 3. Ranked 82 of 85: about 201 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Emoji reactions; Alert everyone; Posts from F3's systems with buttons; Report content. 2 features could not be confirmed. | [source](https://developers.niftypm.com/docs/api/v3/0.214.0/nifty-v3-openapi.json) | 2026-12-21 |
 | [Cisco Jabber](https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html) | Commercial | C19 | Not enough public information. Cisco's guides give 1,000 people per chat room (a maximum in version 11, the default in version 14); no public source shows room for 30,000. | [source](https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/srnd/collab11/collab11/presence.pdf) | 2026-12-21 |
+| [Carbon Voice](https://getcarbon.app) | Commercial | W1 | Not chosen for round 3. Ranked 53 of 85: about 96 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Report content; Block or hide a person; Web and desktop as well as mobile. | [source](https://api.carbonvoice.app/docs-json) | 2026-12-21 |
+| [Ando](https://ando.so) | Commercial | W1 | Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; App-wide notification choice; Control who can post in a channel. | [source](https://docs.ando.so/docs/ando-mcp/tools.md) | 2026-12-21 |
+| [Symphony](https://symphony.com) | Commercial | W1 | Not chosen for round 3. Ranked 77 of 85: about 162 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Emoji reactions; Report content; Block or hide a person. 1 feature could not be confirmed. | [source](https://rest-api.symphony.com/llms.txt) | 2026-12-21 |
 | [ArmorText](https://armortext.com) | Commercial | C19 | Not enough public information. Only marketing pages describe the integration gateway; no API reference, help site or code library was found. | [source](https://armortext.com/secure-gateway/) | 2026-12-21 |
 | [Olvid](https://olvid.io) | Commercial | C19 | Not enough public information. The API is well documented and one service can hold several profiles, but it is sold as a paid bot option. No page says whether it may, or can, host 30,000 members. | [source](https://olvid.io/faq/olvid-bots/) | 2026-12-21 |
 | [Citadel Team](https://www.citadel.team) | Commercial | C19 | Not enough public information. The help center says outside services can connect through its APIs but gives no details, only a support address. Its server answers standard Matrix requests, but permitted use is not stated. | [source](https://support.citadel.team/kb/guide/en/is-it-possible-to-connect-an-external-application-to-citadel-WY0kpHVJu4/Steps/33781) | 2026-12-21 |
 | [Rainbow](https://www.openrainbow.com) | Commercial | C17 | Rainbow's current feature list (October 2026) caps a group chat at 300 people on its largest plans. F3 needs one channel that can hold 30,000. | [source](https://help.openrainbow.com/hc/en-us/articles/20572471983506-Browse-the-Features-List) | 2026-12-21 |
 | [Infomaniak kChat](https://www.infomaniak.com/en/ksuite/kchat) | Commercial | C20 | The largest plan allows at most 1,000 public and 1,000 private channels. F3 needs about 5,900, one for each AO and region, and no way to raise the limit is described. | [source](https://www.infomaniak.com/en/support/faq/2732/create-and-manage-chat-channels-in-kchat) | 2026-12-21 |
+| [Beekeeper](https://www.beekeeper.io) | Commercial | W1 | Not chosen for round 3. Ranked 84 of 85: about 204 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Emoji reactions; Posts from F3's systems with buttons; Report content. 1 feature could not be confirmed. | [source](https://api.lumapps.com/docs/beekeeper-api/e090759e4b67a-register-a-new-webhook) | 2026-12-21 |
 | [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | Commercial | C10 | Microsoft's list of all supported calls can post and delete messages but has no way to edit one, and says calls not listed are unsupported. | [source](https://learn.microsoft.com/en-us/rest/api/yammer/yammer-core-apis) | 2026-12-21 |
+| [MangoApps](https://www.mangoapps.com) | Commercial | W1 | Not chosen for round 3. Messages can be edited for only 15 minutes, no new-message webhook is documented, and there are no ready-made chat screens for F3's app. | [source](https://www.mangoapps.com/api-docs/openapi.yaml) | 2026-12-21 |
 | [Jostle](https://jostle.me) | Commercial | C10 | The full published API can create a discussion and post to it, but cannot edit or delete a message. It also has no call to change who is in an existing discussion. | [source](https://api.jostle.me/llms.txt) | 2026-12-21 |
 | [Unily](https://www.unily.com) | Commercial | C19 | Not enough public information. Unily's documentation and support need a login. Partner guides show only a content API, with nothing on chat. | [source](https://help.moveworks.com/docs/unily-access-setup-guide) | 2026-12-21 |
 | [Appspace](https://www.appspace.com) | Commercial | C7 | None of the 11 services in its published API covers chat. | [source](https://api.cloud.appspace.com/api/v3/docs/) | 2026-12-21 |
@@ -318,11 +347,20 @@ smaller variants of an option above.
 | [WorkJam](https://www.workjam.com) | Commercial | C19 | Not enough public information. Its website and documentation could not be read, support needs a login, and no public source shows what its API covers. | [source](https://www.workjam.com) | 2026-12-21 |
 | [iTacit](https://www.itacit.com) | Commercial | C19 | Not enough public information. The site offers an API in its top package but publishes no reference, and the help site could not be read. Nothing says it covers messages. | [source](https://itacit.com/pricing/) | 2026-12-21 |
 | [Keephub](https://www.keephub.io) | Commercial | C19 | Not enough public information. The site claims full API access and webhooks but has no reference. The published n8n connector covers users, content, tasks and forms, not chat. | [source](https://www.keephub.io/en/oplossingen/integraties) | 2026-12-21 |
+| [Lark](https://www.larksuite.com) | Commercial | W1 | Not chosen for round 3. Ranked 70 of 85: about 129 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. 1 feature could not be confirmed. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) | 2026-12-21 |
+| [Feishu](https://www.feishu.cn) | Commercial | W1 | Not chosen for round 3. Ranked 70 of 85: about 129 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. 1 feature could not be confirmed. | [source](https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md) | 2026-12-21 |
 | [WeCom](https://work.weixin.qq.com) | Commercial | C17 | Groups that F3's server can create through the API hold at most 2,000 members. | [source](http://web.archive.org/web/20260713160646/https://developer.work.weixin.qq.com/document/path/90245) | 2026-12-21 |
 | [Swit](https://swit.io) | Commercial | C10 | Swit's own API reference lets F3's server create and delete a channel message but has no call to edit one. Only direct and group chats have an edit call, and those cannot stand in for channels: there is no call to remove a member and no new-message notice for them. | [source](https://devdocs.swit.io/docs/core1/ref) | 2026-12-21 |
+| [Wimi](https://www.wimi-teamwork.com) | Commercial | W1 | Not chosen for round 3. Ranked 82 of 85: about 201 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. 2 features could not be confirmed. | [source](https://pegasus.wimi.pro/wapi-doc-api) | 2026-12-21 |
+| [Whaller](https://whaller.com) | Commercial | W1 | Not chosen for round 3. Ranked 77 of 85: about 162 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Block or hide a person; Web and desktop as well as mobile. 2 features could not be confirmed. | [source](https://apidoc.whaller.com/openapi/openapi-public/whaller.json) | 2026-12-21 |
+| [Pachca](https://pachca.com) | Commercial | W1 | Not chosen for round 3. Ranked 72 of 85: about 141 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. 1 feature could not be confirmed. | [source](https://raw.githubusercontent.com/pachca/openapi/HEAD/packages/spec/typespec.tsp) | 2026-12-21 |
+| [Circle](https://circle.so) | Commercial | W1 | Not chosen for round 3. Ranked 80 of 85: about 180 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Web and desktop as well as mobile; App-wide notification choice. 4 features could not be confirmed. | [source](https://api.circle.so/get-started/concepts/messages.md) | 2026-12-21 |
 | [Khoros Communities](https://khoros.ai) | Commercial | C3 | The vendor lists forums, blogs, knowledge bases, groups, ideas and events as its content types; there are no chat channels. | [source](https://khoros.ai/aurora/benefits/) | 2026-12-21 |
 | [Invision Community](https://invisioncommunity.com) | Commercial | C3 | The full API list (archived February 2026) has forums, clubs and private conversations, but no chat channels. | [source](http://web.archive.org/web/20260218175709/https://invisioncommunity.com/developers/rest-api/) | 2026-12-21 |
 | [vBulletin](https://www.vbulletin.com) | Commercial | C19 | Not enough public information. No current API documentation is public, and the newest source on group chat is from 2016. | [source](http://web.archive.org/web/20161115190111/http://www.vbulletin.com/forum/forum/vbulletin-announcements/vbulletin-announcements_aa/4349848-introducing-vbulletin-messenger) | 2026-12-21 |
+| [Whop](https://whop.com) | Commercial | W1 | Not chosen for round 3. Ranked 79 of 85: about 177 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Posts from F3's systems with buttons; Report content; Block or hide a person. 1 feature could not be confirmed. | [source](https://docs.whop.com/llms-full.txt) | 2026-12-21 |
+| [Circle Plus](https://circle.so/plus/branded-app) | Commercial | W1 | Not chosen for round 3. Ranked 80 of 85: about 180 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Web and desktop as well as mobile; App-wide notification choice. 4 features could not be confirmed. | [source](https://api.circle.so/get-started/concepts/messages.md) | 2026-12-21 |
+| [social.plus](https://www.social.plus) | Commercial | W1 | Not chosen for round 3. Ranked 62 of 85: about 108 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Block or hide a person; App-wide notification choice; Alert everyone; Basic rich text. 1 feature could not be confirmed. | [source](https://learn.social.plus/social-plus-sdk/chat/messaging-features/message-creation/text-message.md) | 2026-12-21 |
 | [Appy Pie](https://www.appypie.com) | Commercial | C7 | It builds whole apps with chat inside them; no messaging API for another app was found (site, public help articles and search checked). | [source](https://www.appypie.com/instant-messaging-app-builder) | 2026-12-21 |
 | [MemberClicks Community](https://memberclicks.com/add-ons/community/) | Commercial | C19 | Not enough public information. The documented API (archived 2025) covers profiles and groups only; nothing public describes an API for CommUnity messages. | [source](http://web.archive.org/web/20250917235624/https://help.memberclicks.com/hc/en-us/articles/15442876413197-API-Resources) | 2026-12-21 |
 | [GrowthZone](https://www.growthzone.com) | Commercial | C19 | Not enough public information. The newest readable API index (2025) lists no chat, but its forum section and the live reference could not be read. | [source](http://web.archive.org/web/20250419001924/https://documentation.growthzoneapp.com/) | 2026-12-21 |
@@ -334,24 +372,102 @@ smaller variants of an option above.
 | [TeamPlus](https://player.plus) | Commercial | C19 | Not enough public information. The app has team chat, but its help articles block automated reading and no API was found. | [source](https://www.spielerplus.de/llms.txt) | 2026-12-21 |
 | [Clubee](https://get.clubee.com) | Commercial | C19 | Not enough public information. It advertises an open API and webhooks but publishes no reference, and its pages describe no member chat. | [source](https://get.clubee.com/solutions/communication) | 2026-12-21 |
 | [OpenSports](https://opensports.net) | Commercial | C19 | Not enough public information. It has channels and event chat, and API keys since August 2026, but its help center does not list what the API covers. | [source](https://docs.opensports.net/llms.txt) | 2026-12-21 |
+| [Mostlymatter](https://framagit.org/framasoft/framateam/mostlymatter) | Open source | W1 | Not chosen for round 3. A build of Mattermost with the user limit raised, kept up by a small volunteer team with no paid support. Mattermost is kept; its write-up should mention this build. | [source](https://raw.githubusercontent.com/mattermost/mattermost/HEAD/api/v4/source/teams.yaml) | 2026-12-21 |
+| [Chatto](https://github.com/chattocorp/chatto) | Open source | W1 | Not chosen for round 3. Reports and blocking are only proposals, it has no phone push, and it is young. | [source](https://raw.githubusercontent.com/chattocorp/chatto/HEAD/docs/fdr/FDR-068-message-reports.md) | 2026-12-21 |
+| [Nextcloud Talk](https://nextcloud.com/talk) | Open source | W1 | Not chosen for round 3. Messages cannot be edited after 24 hours, there is no member block, and speed at F3's size is unproven. | [source](https://raw.githubusercontent.com/nextcloud/spreed/HEAD/docs/capabilities.md) | 2026-12-21 |
+| [Raven](https://github.com/frappe/raven) | Open source | W1 | Not chosen for round 3. Ranked 52 of 85: about 93 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. | [source](https://raw.githubusercontent.com/frappe/raven/HEAD/raven/raven_channel_management/doctype/raven_channel/raven_channel.json) | 2026-12-21 |
 | [Huly](https://huly.io) | Open source | C1 | Its own page says the code is frozen and no longer actively maintained, and that the hosted service has shut down. | [source](https://github.com/hcengineering/platform/blob/HEAD/README.md) | 2026-12-21 |
+| [Intabia Fusion](https://github.com/intabia-fusion/platform) | Open source | W1 | Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. | [source](https://raw.githubusercontent.com/intabia-fusion/platform/HEAD/plugins/contact/src/index.ts) | 2026-12-21 |
+| [Macro](https://macro.com) | Open source | W1 | Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Report content; Block or hide a person; Web and desktop as well as mobile. | [source](https://raw.githubusercontent.com/macro-inc/macro/HEAD/apps/docs/concepts/mentions.mdx) | 2026-12-21 |
+| [Buzz](https://buzz.xyz) | Open source | W1 | Not chosen for round 3. Phone push is still experimental, and F3 would have to manage a digital key for every member. | [source](https://raw.githubusercontent.com/block/buzz/HEAD/NOSTR.md) | 2026-12-21 |
+| [Leafen](https://github.com/leafen-org/leafen) | Open source | W1 | Not chosen for round 3. A very new project that runs on one server and is untested for chat at F3's size. | [source](https://github.com/leafen-org/leafen/blob/HEAD/internal/messenger/message_edit.go) | 2026-12-21 |
+| [SAMA](https://samacloud.io) | Open source | W1 | Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice. | [source](https://raw.githubusercontent.com/SAMA-Communications/sama-server/HEAD/app/models/message.js) | 2026-12-21 |
+| [Databag](https://github.com/balzack/databag) | Open source | W1 | Not chosen for round 3. Ranked 66 of 85: about 120 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Roles and co-admins; Block or hide a person. | [source](https://raw.githubusercontent.com/balzack/databag/HEAD/doc/api.oa3) | 2026-12-21 |
+| [Tinode](https://tinode.co) | Open source | W1 | Not chosen for round 3. No emoji reactions, and one group of 30,000 is unproven. | [source](https://github.com/tinode/chat/blob/HEAD/docs/API.md) | 2026-12-21 |
+| [Carbonio CE](https://github.com/zextras/carbonio-ws-collaboration-ce) | Open source | W1 | Not chosen for round 3. Ranked 74 of 85: about 147 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. | [source](https://github.com/zextras/carbonio-ws-collaboration-ce/blob/HEAD/docs/xmpp-messages.md) | 2026-12-21 |
+| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | Open source | W1 | Not chosen for round 3. Based on an old Mattermost version and stops at 50,000 active accounts. Mattermost itself is kept. | [source](https://raw.githubusercontent.com/mattermost/mattermost/HEAD/api/v4/source/teams.yaml) | 2026-12-21 |
+| [OpenIM](https://github.com/openimsdk/open-im-server) | Open source | W1 | Not chosen for round 3. The free edition cannot edit messages and has no emoji reactions or threads of its own. | [source](https://github.com/openimsdk/docs/blob/HEAD/content/docs/chat/platform-api/message/message-content-types.mdx) | 2026-12-21 |
+| [WuKongIM](https://github.com/WuKongIM/WuKongIM) | Open source | W1 | Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Report content; App-wide notification choice; Emoji reactions. | [source](https://github.com/WuKongIM/WuKongIMJSSDK/blob/HEAD/src/model.ts) | 2026-12-21 |
 | [Teamgram](https://github.com/teamgram/teamgram-server) | Open source | C19 | Not enough public information. Channels, reactions, bots and push are still enterprise only; no price, terms or documentation is public beyond a Telegram contact, and teamgram.net did not load. | [source](https://github.com/teamgram/teamgram-server/blob/HEAD/README.md) | 2026-12-21 |
 | [Kandan](https://github.com/DamageLabs/kandan) | Open source | C9 | Channels have no member list or private setting: any signed-in user can list and read every channel, so F3's server cannot control membership. | [source](https://github.com/DamageLabs/kandan/blob/HEAD/server/src/routes/channels.ts) | 2026-12-21 |
+| [Stoat](https://stoat.chat) | Open source | W1 | Not chosen for round 3. No threads or message buttons, and still an early version (0.x). | [source](https://github.com/stoatchat/stoatchat/blob/HEAD/crates/core/models/src/v0/messages.rs) | 2026-12-21 |
+| [Fluxer](https://fluxer.com) | Open source | W1 | Not chosen for round 3. Less than a year old and changing several times a day, runs only as one copy on one machine, and is unproven at F3's size. | [source](https://github.com/fluxerapp/fluxer/blob/HEAD/fluxer_docs/src/content/docs/http-api/messages.mdx) | 2026-12-21 |
+| [Spacebar](https://spacebar.chat) | Open source | W1 | Not chosen for round 3. Push and reporting are unfinished, and there are no numbered releases. | [source](https://github.com/spacebarchat/server/blob/HEAD/src/api/routes/reporting/index.ts) | 2026-12-21 |
+| [Nerimity](https://nerimity.com) | Open source | W1 | Not chosen for round 3. No threads or group direct messages, only stand-ins, and the last release was in April 2025. | [source](https://github.com/Nerimity/nerimity-server/blob/HEAD/prisma/schema.prisma) | 2026-12-21 |
+| [Sharkord](https://github.com/Sharkord/sharkord) | Open source | W1 | Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Report content; Block or hide a person. | [source](https://github.com/Sharkord/sharkord/blob/HEAD/apps/server/src/db/schema.ts) | 2026-12-21 |
+| [Haven](https://github.com/ancsemi/Haven) | Open source | W1 | Not chosen for round 3. Ranked 46 of 85: about 84 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Report content; Block or hide a person; Web and desktop as well as mobile. | [source](https://github.com/ancsemi/Haven/blob/HEAD/src/socketHandlers/moderation.js) | 2026-12-21 |
+| [DCTS](https://github.com/hackthedev/dcts-shipping) | Open source | W1 | Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Block or hide a person. | [source](https://github.com/hackthedev/dcts-shipping/blob/HEAD/modules/sockets/messageSend.mjs) | 2026-12-21 |
 | [Strafe](https://github.com/StrafeChat/web.strafe.chat) | Open source | C15 | Apart from private groups of up to 50 people, every channel sits inside a separate space, and the source code fixes a space at 500 channels. F3 needs about 5,900, so it cannot fit in one space. | [source](https://github.com/StrafeChat/equinox/blob/HEAD/internal/modules/spaces/service_roles.go) | 2026-12-21 |
 | [Daccord](https://github.com/DaccordProject/daccord) | Open source | C5 | The server F3 would have to run has no licence. Its README points to a licence file that does not exist, and the project's own table lists no licence for it, so nothing gives F3 the right to use it. | [source](https://github.com/DaccordProject/accordserver) | 2026-12-21 |
+| [Backspace](https://github.com/TheZwiss/backspace) | Open source | W1 | Not chosen for round 3. Ranked 53 of 85: about 96 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. | [source](https://github.com/TheZwiss/backspace/blob/HEAD/docs/systems/api.md) | 2026-12-21 |
+| [Gryt](https://github.com/Gryt-chat/gryt) | Open source | W1 | Not chosen for round 3. Two contributors, one process on one small database, and unproven at F3's size. | [source](https://github.com/Gryt-chat/server/blob/HEAD/src/socket/handlers/chatSearch.test.ts) | 2026-12-21 |
+| [Outpost Chat](https://github.com/blindrun/outpost-chat) | Open source | W1 | Not chosen for round 3. Ranked 53 of 85: about 96 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Alert everyone; Full-text search of message history; Posts from F3's systems with buttons; Web and desktop as well as mobile. | [source](https://github.com/blindrun/outpost-chat/blob/HEAD/src/util/permissions.ts) | 2026-12-21 |
+| [Roomy](https://roomy.space) | Open source | W1 | Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Report content; Web and desktop as well as mobile; App-wide notification choice. | [source](https://github.com/muni-town/roomy/tree/HEAD/packages/appserver/src/handlers) | 2026-12-21 |
+| VoltChat | Open source | W1 | Not chosen for round 3. Ranked 50 of 85: about 90 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Block or hide a person. | [source](https://github.com/Enclicainteractive/Voltage/blob/HEAD/routes/channelRoutes.js) | 2026-12-21 |
+| Trycord | Open source | W1 | Not chosen for round 3. Only about three months old, and alerting everyone stops at 250 people. | [source](https://github.com/trycord/.trycord/blob/HEAD/backend/src/services/mentions.js) | 2026-12-21 |
+| [Dendrite](https://github.com/element-hq/dendrite) | Open source | W1 | Not chosen for round 3. Matrix server left out of the Matrix comparison: its own README says it is in maintenance mode, gets only security fixes, and is meant for tens or hundreds of users. Zendrite, its active continuation, is kept. | [source](https://raw.githubusercontent.com/element-hq/dendrite/HEAD/syncapi/routing/routing.go) | 2026-12-21 |
+| [Conduit](https://conduit.rs) | Open source | W1 | Not chosen for round 3. Matrix server left out of the Matrix comparison: it calls itself beta, does not enforce blocking on the server, and needs more building than the four Matrix servers kept. | [source](https://gitlab.com/famedly/conduit/-/raw/next/conduit/src/api/client_server/sync.rs) | 2026-12-21 |
+| [Venator](https://codeberg.org/matrix-venator/venator) | Open source | W1 | Not chosen for round 3. Matrix server left out of the Matrix comparison: it says it is alpha software that is not ready for use, and it sends no push. | [source](https://codeberg.org/matrix-venator/venator/raw/branch/dev/internal/venatord/api/client/pushrules/pushrules.go) | 2026-12-21 |
+| [XMPP](https://xmpp.org) | Open source | W1 | Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [ejabberd](https://www.ejabberd.im) | Open source | W1 | Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [Prosody](https://prosody.im) | Open source | W1 | Not chosen for round 3. Ranked 37 of 85: about 78 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; App-wide notification choice; Emoji reactions. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [Openfire](https://www.igniterealtime.org/projects/openfire/) | Open source | W1 | Not chosen for round 3. Ranked 65 of 85: about 117 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. 1 feature could not be confirmed. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [MongooseIM](https://github.com/esl/MongooseIM) | Open source | W1 | Not chosen for round 3. Ranked 50 of 85: about 90 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [Tigase](https://tigase.net/xmpp-server) | Open source | W1 | Not chosen for round 3. F3 would have to write threads, reactions and deletion for its app. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [Snikket](https://snikket.org) | Open source | W1 | Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; App-wide notification choice; Emoji reactions. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [Prose](https://prose.org) | Open source | W1 | Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; App-wide notification choice; Emoji reactions. | [source](https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md) | 2026-12-21 |
+| [Flarum](https://flarum.org) | Open source | W1 | Not chosen for round 3. Ranked 74 of 85: about 147 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Posts from F3's systems with buttons; Block or hide a person; Web and desktop as well as mobile. | [source](https://raw.githubusercontent.com/flarum/framework/HEAD/extensions/messages/src/Api/Resource/DialogResource.php) | 2026-12-21 |
+| [NodeBB](https://nodebb.org) | Open source | W1 | Not chosen for round 3. Ranked 61 of 85: about 105 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Alert everyone; Full-text search of message history; Posts from F3's systems with buttons. | [source](https://raw.githubusercontent.com/NodeBB/NodeBB/HEAD/src/routes/write/chats.js) | 2026-12-21 |
 | [HumHub](https://www.humhub.org) | Open source | C3 | Messages have no emoji reactions: the request has been open since 2020 and was put off again in June 2026, and a message holds only text, with no field for reactions. | [source](https://github.com/humhub/mail/issues/188) | 2026-12-21 |
+| [Hylo](https://www.hylo.com) | Open source | W1 | Not chosen for round 3. Ranked 37 of 85: about 78 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; App-wide notification choice; Admins edit or delete anyone's post. 2 features could not be confirmed. | [source](https://github.com/Hylozoic/hylo/blob/HEAD/apps/backend/api/services/FullTextSearch.js) | 2026-12-21 |
 | [Bonfire](https://bonfirenetworks.org) | Open source | C19 | Not enough public information. The API offers a plain like with no choice of emoji; emoji reactions were found only in Bonfire's own web pages, and no API route for them was confirmed. | [source](https://github.com/bonfire-networks/bonfire_social/blob/HEAD/lib/api/social_api_graphql.ex) | 2026-12-21 |
 | [Session](https://getsession.org) | Open source | C19 | Not enough public information. The server source shows no threads and no working new-message alert, so apps and F3's server must keep checking for messages; nothing shows it working at F3's size. | [source](https://github.com/session-foundation/session-pysogs/blob/HEAD/sogs/mule.py) | 2026-12-21 |
 | [SimpleX Chat](https://simplex.chat) | Open source | C19 | Not enough public information. The command list has no threaded replies, and no public evidence was found of one server running thousands of member profiles. | [source](https://github.com/simplex-chat/simplex-chat/blob/HEAD/bots/api/COMMANDS.md) | 2026-12-21 |
+| [PubNub Chat](https://www.pubnub.com/products/chat/) | Build ourselves | W1 | Not chosen for round 3. Stores a member list of only 5,000 per channel, so F3 would keep the list for larger ones, and F3 would also build search and real blocking. | [source](https://www.pubnub.com/docs/chat/chat-sdk/build/features/users/mentions.md) | 2026-12-21 |
+| [Agora Chat](https://www.agora.io/en/products/chat/) | Build ourselves | W1 | Not chosen for round 3. Same open question as Sendbird and TalkJS (30,000 in one group needs a written answer), with more to build than Sendbird. | [source](https://docs.agora.io/en/realtime-media/im/build/notifications-and-event-handling/offline-push/set-dnd-mode/react-native.md) | 2026-12-21 |
+| [social.plus](https://www.social.plus) | Build ourselves | W1 | Not chosen for round 3. Ranked 62 of 85: about 108 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Block or hide a person; App-wide notification choice; Alert everyone; Basic rich text. 1 feature could not be confirmed. | [source](https://learn.social.plus/social-plus-sdk/chat/messaging-features/message-creation/text-message.md) | 2026-12-21 |
+| [Weavy](https://www.weavy.com) | Build ourselves | W1 | Not chosen for round 3. Its ready-made parts are for the web only, no live-update kit for F3's kind of app was found, and F3 would build threads. | [source](https://docs.weavy.com/reference/api/messages) | 2026-12-21 |
+| [MirrorFly](https://www.mirrorfly.com) | Build ourselves | W1 | Not chosen for round 3. Ranked 56 of 85: about 99 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Emoji reactions; Full-text search of message history; App-wide notification choice. | [source](https://www.mirrorfly.com/docs/chat/overview/) | 2026-12-21 |
+| [QuickBlox](https://quickblox.com) | Build ourselves | W1 | Not chosen for round 3. Ranked 69 of 85: about 126 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; Block or hide a person. | [source](https://docs.quickblox.com/docs/chat-moderation.md) | 2026-12-21 |
+| [ConnectyCube](https://connectycube.com) | Build ourselves | W1 | Not chosen for round 3. Ranked 37 of 85: about 78 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; App-wide notification choice; Full history kept; Group channels or rooms. | [source](https://developers.connectycube.com/server/chat/) | 2026-12-21 |
+| [ZEGOCLOUD In-app Chat](https://www.zegocloud.com/product/in-app-chat) | Build ourselves | W1 | Not chosen for round 3. Ranked 70 of 85: about 129 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. | [source](https://www.zegocloud.com/docs/zim-rn/guides/community/channel-message-management.md) | 2026-12-21 |
+| [Tencent Cloud Chat](https://trtc.io/products/chat) | Build ourselves | W1 | Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; Block or hide a person. | [source](https://trtc.io/document/34355.md) | 2026-12-21 |
+| [Nexconn](https://www.nexconn.ai) | Build ourselves | W1 | Not chosen for round 3. Ranked 64 of 85: about 114 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; Block or hide a person. | [source](https://docs.nexconn.ai/platform-chat-api/community-channel/overview.md) | 2026-12-21 |
 | [Mesibo](https://mesibo.com) | Build ourselves | C19 | Not enough public information. The docs still show edits and recalls only from the sender's own app session; whether F3's server can run that session alongside the member's phone is not documented. | [source](https://docs.mesibo.com/api/messaging/message-retraction/) | 2026-12-21 |
+| [OpenIM](https://github.com/openimsdk) | Build ourselves | W1 | Not chosen for round 3. The free edition cannot edit messages and has no emoji reactions or threads of its own. | [source](https://github.com/openimsdk/docs/blob/HEAD/content/docs/chat/platform-api/message/message-content-types.mdx) | 2026-12-21 |
+| [Sceyt](https://sceyt.com) | Build ourselves | W1 | Not chosen for round 3. Its server documentation pages for channels and messages are empty, and use in F3's kind of app and channel size are unproven. | [source](https://cdn.jsdelivr.net/npm/sceyt-chat@1.7.2/index.d.ts) | 2026-12-21 |
+| [Ably Chat](https://ably.com/chat) | Build ourselves | W1 | Not chosen for round 3. Ranked 72 of 85: about 141 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Approve and remove members; Report content. | [source](https://ably.com/docs/chat/authentication.md) | 2026-12-21 |
+| [Ethora](https://ethora.com) | Build ourselves | W1 | Not chosen for round 3. Ranked 66 of 85: about 120 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Block or hide a person; App-wide notification choice; Alert everyone; Basic rich text. 1 feature could not be confirmed. | [source](https://ethora.com/chat-sdk/features/) | 2026-12-21 |
 | [ChatKitty](https://www.chatkitty.com) | Build ourselves | C19 | Not enough public information. Current API documentation is gone from its site; only 2022 archived copies were readable, and they show no server call to edit a message. | [source](https://www.chatkitty.com) | 2026-12-21 |
+| [NetEase Yunxin IM](https://www.netease.im) | Build ourselves | W1 | Not chosen for round 3. Its English documents could be read only as old archive copies, and its current server API and group size limit could not be checked. | [source](https://cdn.jsdelivr.net/npm/@yxim/nim-rn-sdk-ng@10.11.15/dist/rn/NIM_RN_SDK/V2NIMMessageService.d.ts) | 2026-12-21 |
 | [Apphitect](https://www.apphitect.ae) | Build ourselves | C19 | Not enough public information. No public API documentation was found on its site or by web search; most Must features in parity.md could not be scored. | [source](https://www.apphitect.ae/chat-features.php) | 2026-12-21 |
+| [Tinode](https://github.com/tinode/chat) | Build ourselves | W1 | Not chosen for round 3. No emoji reactions, and one group of 30,000 is unproven. | [source](https://github.com/tinode/chat/blob/HEAD/docs/API.md) | 2026-12-21 |
+| [Cord](https://github.com/getcord/cord) | Build ourselves | W1 | Not chosen for round 3. Ranked 63 of 85: about 111 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Roles and co-admins; Report content; Block or hide a person; Web and desktop as well as mobile. | [source](https://raw.githubusercontent.com/getcord/cord/HEAD/opensource/sdk-js/packages/types/group.ts) | 2026-12-21 |
+| [Nakama](https://heroiclabs.com/nakama/) | Build ourselves | W1 | Not chosen for round 3. Ranked 76 of 85: about 150 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: App-wide notification choice; Threaded replies; Full-text search of message history; Share photos. | [source](https://heroiclabs.com/docs/nakama/concepts/chat/) | 2026-12-21 |
+| [Stoat source](https://github.com/stoatchat) | Build ourselves | W1 | Not chosen for round 3. No threads or message buttons, and still an early version (0.x). | [source](https://github.com/stoatchat/stoatchat/blob/HEAD/crates/core/models/src/v0/messages.rs) | 2026-12-21 |
+| [Spacebar source](https://github.com/spacebarchat) | Build ourselves | W1 | Not chosen for round 3. Push and reporting are unfinished, and there are no numbered releases. | [source](https://github.com/spacebarchat/server/blob/HEAD/src/api/routes/reporting/index.ts) | 2026-12-21 |
 | [Huly Platform source](https://github.com/hcengineering/platform) | Build ourselves | C1 | Its own page says the code is frozen and no longer actively maintained, and that the hosted service has shut down. | [source](https://github.com/hcengineering/platform/blob/HEAD/README.md) | 2026-12-21 |
 
-### Options kept (194)
+### Options kept (216)
 
 | Option | Decision | Track | Category | Reason | Evidence |
 |---|---|---|---|---|---|
+| [Mattermost](https://mattermost.com) | keep | Open source | Team chat (Slack-style) | Chosen by the user for round 3. |  |
+| [Rocket.Chat](https://www.rocket.chat) | keep | Open source | Team chat (Slack-style) | Chosen by the user for round 3. |  |
+| [Zulip](https://zulip.com) | keep | Open source | Team chat (Slack-style) | Chosen by the user for round 3. |  |
+| [Matrix](https://matrix.org) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Element](https://element.io) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Element Server Suite Community](https://github.com/element-hq/ess-helm) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Synapse](https://github.com/element-hq/synapse) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Tuwunel](https://tuwunel.chat) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Continuwuity](https://continuwuity.org) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Zendrite](https://codefloe.com/pat-s/zendrite) | keep | Open source | Matrix ecosystem | Chosen by the user for round 3, as part of the Matrix comparison. |  |
+| [Discourse](https://www.discourse.org) | keep | Open source | Community and forum platforms | Chosen by the user for round 3. |  |
+| [Stream Chat](https://getstream.io/chat/) | keep | Build ourselves | Commercial chat SDKs and APIs | Chosen by the user for round 3. |  |
+| [Sendbird Chat](https://sendbird.com/products/chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Chosen by the user for round 3. |  |
+| [CometChat](https://www.cometchat.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Chosen by the user for round 3. |  |
+| [TalkJS](https://talkjs.com) | keep | Build ourselves | Commercial chat SDKs and APIs | Chosen by the user for round 3. |  |
+| [Rocket.Chat embedded](https://www.rocket.chat) | keep | Build ourselves | Commercial chat SDKs and APIs | Chosen by the user for round 3. |  |
 | [matrix-js-sdk](https://github.com/matrix-org/matrix-js-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
 | [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
 | [matrix-nio](https://github.com/poljar/matrix-nio) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
@@ -378,6 +494,9 @@ smaller variants of an option above.
 | [Fedify](https://fedify.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
 | [Yjs](https://docs.yjs.dev) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
 | [Automerge](https://automerge.org) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
+| [Zulip API](https://zulip.com/api/) | keep | Build ourselves | Open source backends, SDKs and UI kits | Chosen by the user for round 3. |  |
+| [Mattermost developer platform](https://developers.mattermost.com) | keep | Build ourselves | Open source backends, SDKs and UI kits | Chosen by the user for round 3. |  |
+| [Rocket.Chat developer platform](https://developers.rocket.chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | Chosen by the user for round 3. |  |
 | [Rocket.Chat EmbeddedChat](https://github.com/RocketChat/EmbeddedChat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
 | [react-native-gifted-chat](https://github.com/FaridSafi/react-native-gifted-chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
 | [Flyer Chat](https://flyer.chat) | keep | Build ourselves | Open source backends, SDKs and UI kits | building block; judged as part of a build approach |  |
@@ -542,8 +661,11 @@ smaller variants of an option above.
 | [Convex templates](https://www.convex.dev/templates) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
 | [Convex demos](https://github.com/get-convex/convex-demos) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
 | [Stream Slack clone tutorial](https://getstream.io/blog/slack-clone-with-stream-chat-part-1/) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
+| [Zulip server](https://github.com/zulip/zulip) | keep | Build ourselves | Starter kits and reference apps to fork | Chosen by the user for round 3. |  |
 | [Zulip Flutter mobile app](https://github.com/zulip/zulip-flutter) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
+| [Mattermost server](https://github.com/mattermost/mattermost) | keep | Build ourselves | Starter kits and reference apps to fork | Chosen by the user for round 3. |  |
 | [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
+| [Rocket.Chat server](https://github.com/RocketChat/Rocket.Chat) | keep | Build ourselves | Starter kits and reference apps to fork | Chosen by the user for round 3. |  |
 | [Rocket.Chat React Native](https://github.com/RocketChat/Rocket.Chat.ReactNative) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
 | [Element Web](https://github.com/element-hq/element-web) | keep | Build ourselves | Starter kits and reference apps to fork | building block; judged as part of a build approach |  |
 
@@ -551,25 +673,25 @@ smaller variants of an option above.
 
 | Option | Decision |
 |---|---|
-| [Google Chat](https://workspace.google.com/products/chat/) | undecided |
-| [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | undecided |
-| [Troop Messenger](https://www.troopmessenger.com) | undecided |
+| [Google Chat](https://workspace.google.com/products/chat/) | cut |
+| [Zoom Team Chat](https://www.zoom.com/en/products/team-chat/) | cut |
+| [Troop Messenger](https://www.troopmessenger.com) | cut |
 | [Fleep](https://fleep.io) | cut |
 | [Convo](https://www.convo.com) | cut |
-| [ClickUp Chat](https://clickup.com/features/chat) | undecided |
-| [Nifty](https://niftypm.com) | undecided |
+| [ClickUp Chat](https://clickup.com/features/chat) | cut |
+| [Nifty](https://niftypm.com) | cut |
 | [Cisco Jabber](https://www.cisco.com/site/us/en/products/collaboration/jabber/index.html) | cut |
-| [Carbon Voice](https://getcarbon.app) | undecided |
-| [Ando](https://ando.so) | undecided |
-| [Symphony](https://symphony.com) | undecided |
+| [Carbon Voice](https://getcarbon.app) | cut |
+| [Ando](https://ando.so) | cut |
+| [Symphony](https://symphony.com) | cut |
 | [ArmorText](https://armortext.com) | cut |
 | [Olvid](https://olvid.io) | cut |
 | [Citadel Team](https://www.citadel.team) | cut |
 | [Rainbow](https://www.openrainbow.com) | cut |
 | [Infomaniak kChat](https://www.infomaniak.com/en/ksuite/kchat) | cut |
-| [Beekeeper](https://www.beekeeper.io) | undecided |
+| [Beekeeper](https://www.beekeeper.io) | cut |
 | [Microsoft Viva Engage](https://www.microsoft.com/microsoft-viva/engage) | cut |
-| [MangoApps](https://www.mangoapps.com) | undecided |
+| [MangoApps](https://www.mangoapps.com) | cut |
 | [Jostle](https://jostle.me) | cut |
 | [Unily](https://www.unily.com) | cut |
 | [Appspace](https://www.appspace.com) | cut |
@@ -577,20 +699,20 @@ smaller variants of an option above.
 | [WorkJam](https://www.workjam.com) | cut |
 | [iTacit](https://www.itacit.com) | cut |
 | [Keephub](https://www.keephub.io) | cut |
-| [Lark](https://www.larksuite.com) | undecided |
-| [Feishu](https://www.feishu.cn) | undecided |
+| [Lark](https://www.larksuite.com) | cut |
+| [Feishu](https://www.feishu.cn) | cut |
 | [WeCom](https://work.weixin.qq.com) | cut |
 | [Swit](https://swit.io) | cut |
-| [Wimi](https://www.wimi-teamwork.com) | undecided |
-| [Whaller](https://whaller.com) | undecided |
-| [Pachca](https://pachca.com) | undecided |
-| [Circle](https://circle.so) | undecided |
+| [Wimi](https://www.wimi-teamwork.com) | cut |
+| [Whaller](https://whaller.com) | cut |
+| [Pachca](https://pachca.com) | cut |
+| [Circle](https://circle.so) | cut |
 | [Khoros Communities](https://khoros.ai) | cut |
 | [Invision Community](https://invisioncommunity.com) | cut |
 | [vBulletin](https://www.vbulletin.com) | cut |
-| [Whop](https://whop.com) | undecided |
-| [Circle Plus](https://circle.so/plus/branded-app) | undecided |
-| [social.plus](https://www.social.plus) | undecided |
+| [Whop](https://whop.com) | cut |
+| [Circle Plus](https://circle.so/plus/branded-app) | cut |
+| [social.plus](https://www.social.plus) | cut |
 | [Appy Pie](https://www.appypie.com) | cut |
 | [MemberClicks Community](https://memberclicks.com/add-ons/community/) | cut |
 | [GrowthZone](https://www.growthzone.com) | cut |
@@ -602,90 +724,90 @@ smaller variants of an option above.
 | [TeamPlus](https://player.plus) | cut |
 | [Clubee](https://get.clubee.com) | cut |
 | [OpenSports](https://opensports.net) | cut |
-| [Mattermost](https://mattermost.com) | undecided |
-| [Mostlymatter](https://framagit.org/framasoft/framateam/mostlymatter) | undecided |
-| [Rocket.Chat](https://www.rocket.chat) | undecided |
-| [Zulip](https://zulip.com) | undecided |
-| [Chatto](https://github.com/chattocorp/chatto) | undecided |
-| [Nextcloud Talk](https://nextcloud.com/talk) | undecided |
-| [Raven](https://github.com/frappe/raven) | undecided |
+| [Mattermost](https://mattermost.com) | keep |
+| [Mostlymatter](https://framagit.org/framasoft/framateam/mostlymatter) | cut |
+| [Rocket.Chat](https://www.rocket.chat) | keep |
+| [Zulip](https://zulip.com) | keep |
+| [Chatto](https://github.com/chattocorp/chatto) | cut |
+| [Nextcloud Talk](https://nextcloud.com/talk) | cut |
+| [Raven](https://github.com/frappe/raven) | cut |
 | [Huly](https://huly.io) | cut |
-| [Intabia Fusion](https://github.com/intabia-fusion/platform) | undecided |
-| [Macro](https://macro.com) | undecided |
-| [Buzz](https://buzz.xyz) | undecided |
-| [Leafen](https://github.com/leafen-org/leafen) | undecided |
-| [SAMA](https://samacloud.io) | undecided |
-| [Databag](https://github.com/balzack/databag) | undecided |
-| [Tinode](https://tinode.co) | undecided |
-| [Carbonio CE](https://github.com/zextras/carbonio-ws-collaboration-ce) | undecided |
-| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | undecided |
-| [OpenIM](https://github.com/openimsdk/open-im-server) | undecided |
-| [WuKongIM](https://github.com/WuKongIM/WuKongIM) | undecided |
+| [Intabia Fusion](https://github.com/intabia-fusion/platform) | cut |
+| [Macro](https://macro.com) | cut |
+| [Buzz](https://buzz.xyz) | cut |
+| [Leafen](https://github.com/leafen-org/leafen) | cut |
+| [SAMA](https://samacloud.io) | cut |
+| [Databag](https://github.com/balzack/databag) | cut |
+| [Tinode](https://tinode.co) | cut |
+| [Carbonio CE](https://github.com/zextras/carbonio-ws-collaboration-ce) | cut |
+| [grommunio Chat](https://github.com/grommunio/grommunio-chat) | cut |
+| [OpenIM](https://github.com/openimsdk/open-im-server) | cut |
+| [WuKongIM](https://github.com/WuKongIM/WuKongIM) | cut |
 | [Teamgram](https://github.com/teamgram/teamgram-server) | cut |
 | [Kandan](https://github.com/DamageLabs/kandan) | cut |
-| [Stoat](https://stoat.chat) | undecided |
-| [Fluxer](https://fluxer.com) | undecided |
-| [Spacebar](https://spacebar.chat) | undecided |
-| [Nerimity](https://nerimity.com) | undecided |
-| [Sharkord](https://github.com/Sharkord/sharkord) | undecided |
-| [Haven](https://github.com/ancsemi/Haven) | undecided |
-| [DCTS](https://github.com/hackthedev/dcts-shipping) | undecided |
+| [Stoat](https://stoat.chat) | cut |
+| [Fluxer](https://fluxer.com) | cut |
+| [Spacebar](https://spacebar.chat) | cut |
+| [Nerimity](https://nerimity.com) | cut |
+| [Sharkord](https://github.com/Sharkord/sharkord) | cut |
+| [Haven](https://github.com/ancsemi/Haven) | cut |
+| [DCTS](https://github.com/hackthedev/dcts-shipping) | cut |
 | [Strafe](https://github.com/StrafeChat/web.strafe.chat) | cut |
 | [Daccord](https://github.com/DaccordProject/daccord) | cut |
-| [Backspace](https://github.com/TheZwiss/backspace) | undecided |
-| [Gryt](https://github.com/Gryt-chat/gryt) | undecided |
-| [Outpost Chat](https://github.com/blindrun/outpost-chat) | undecided |
-| [Roomy](https://roomy.space) | undecided |
-| VoltChat | undecided |
-| Trycord | undecided |
-| [Matrix](https://matrix.org) | undecided |
-| [Element](https://element.io) | undecided |
-| [Element Server Suite Community](https://github.com/element-hq/ess-helm) | undecided |
-| [Synapse](https://github.com/element-hq/synapse) | undecided |
-| [Dendrite](https://github.com/element-hq/dendrite) | undecided |
-| [Conduit](https://conduit.rs) | undecided |
-| [Tuwunel](https://tuwunel.chat) | undecided |
-| [Continuwuity](https://continuwuity.org) | undecided |
-| [Zendrite](https://codefloe.com/pat-s/zendrite) | undecided |
-| [Venator](https://codeberg.org/matrix-venator/venator) | undecided |
-| [XMPP](https://xmpp.org) | undecided |
-| [ejabberd](https://www.ejabberd.im) | undecided |
-| [Prosody](https://prosody.im) | undecided |
-| [Openfire](https://www.igniterealtime.org/projects/openfire/) | undecided |
-| [MongooseIM](https://github.com/esl/MongooseIM) | undecided |
-| [Tigase](https://tigase.net/xmpp-server) | undecided |
-| [Snikket](https://snikket.org) | undecided |
-| [Prose](https://prose.org) | undecided |
-| [Discourse](https://www.discourse.org) | undecided |
-| [Flarum](https://flarum.org) | undecided |
-| [NodeBB](https://nodebb.org) | undecided |
+| [Backspace](https://github.com/TheZwiss/backspace) | cut |
+| [Gryt](https://github.com/Gryt-chat/gryt) | cut |
+| [Outpost Chat](https://github.com/blindrun/outpost-chat) | cut |
+| [Roomy](https://roomy.space) | cut |
+| VoltChat | cut |
+| Trycord | cut |
+| [Matrix](https://matrix.org) | keep |
+| [Element](https://element.io) | keep |
+| [Element Server Suite Community](https://github.com/element-hq/ess-helm) | keep |
+| [Synapse](https://github.com/element-hq/synapse) | keep |
+| [Dendrite](https://github.com/element-hq/dendrite) | cut |
+| [Conduit](https://conduit.rs) | cut |
+| [Tuwunel](https://tuwunel.chat) | keep |
+| [Continuwuity](https://continuwuity.org) | keep |
+| [Zendrite](https://codefloe.com/pat-s/zendrite) | keep |
+| [Venator](https://codeberg.org/matrix-venator/venator) | cut |
+| [XMPP](https://xmpp.org) | cut |
+| [ejabberd](https://www.ejabberd.im) | cut |
+| [Prosody](https://prosody.im) | cut |
+| [Openfire](https://www.igniterealtime.org/projects/openfire/) | cut |
+| [MongooseIM](https://github.com/esl/MongooseIM) | cut |
+| [Tigase](https://tigase.net/xmpp-server) | cut |
+| [Snikket](https://snikket.org) | cut |
+| [Prose](https://prose.org) | cut |
+| [Discourse](https://www.discourse.org) | keep |
+| [Flarum](https://flarum.org) | cut |
+| [NodeBB](https://nodebb.org) | cut |
 | [HumHub](https://www.humhub.org) | cut |
-| [Hylo](https://www.hylo.com) | undecided |
+| [Hylo](https://www.hylo.com) | cut |
 | [Bonfire](https://bonfirenetworks.org) | cut |
 | [Session](https://getsession.org) | cut |
 | [SimpleX Chat](https://simplex.chat) | cut |
-| [Stream Chat](https://getstream.io/chat/) | undecided |
-| [Sendbird Chat](https://sendbird.com/products/chat) | undecided |
-| [CometChat](https://www.cometchat.com) | undecided |
-| [PubNub Chat](https://www.pubnub.com/products/chat/) | undecided |
-| [TalkJS](https://talkjs.com) | undecided |
-| [Agora Chat](https://www.agora.io/en/products/chat/) | undecided |
-| [social.plus](https://www.social.plus) | undecided |
-| [Weavy](https://www.weavy.com) | undecided |
-| [MirrorFly](https://www.mirrorfly.com) | undecided |
-| [QuickBlox](https://quickblox.com) | undecided |
-| [ConnectyCube](https://connectycube.com) | undecided |
-| [Rocket.Chat embedded](https://www.rocket.chat) | undecided |
-| [ZEGOCLOUD In-app Chat](https://www.zegocloud.com/product/in-app-chat) | undecided |
-| [Tencent Cloud Chat](https://trtc.io/products/chat) | undecided |
-| [Nexconn](https://www.nexconn.ai) | undecided |
+| [Stream Chat](https://getstream.io/chat/) | keep |
+| [Sendbird Chat](https://sendbird.com/products/chat) | keep |
+| [CometChat](https://www.cometchat.com) | keep |
+| [PubNub Chat](https://www.pubnub.com/products/chat/) | cut |
+| [TalkJS](https://talkjs.com) | keep |
+| [Agora Chat](https://www.agora.io/en/products/chat/) | cut |
+| [social.plus](https://www.social.plus) | cut |
+| [Weavy](https://www.weavy.com) | cut |
+| [MirrorFly](https://www.mirrorfly.com) | cut |
+| [QuickBlox](https://quickblox.com) | cut |
+| [ConnectyCube](https://connectycube.com) | cut |
+| [Rocket.Chat embedded](https://www.rocket.chat) | keep |
+| [ZEGOCLOUD In-app Chat](https://www.zegocloud.com/product/in-app-chat) | cut |
+| [Tencent Cloud Chat](https://trtc.io/products/chat) | cut |
+| [Nexconn](https://www.nexconn.ai) | cut |
 | [Mesibo](https://mesibo.com) | cut |
-| [OpenIM](https://github.com/openimsdk) | undecided |
-| [Sceyt](https://sceyt.com) | undecided |
-| [Ably Chat](https://ably.com/chat) | undecided |
-| [Ethora](https://ethora.com) | undecided |
+| [OpenIM](https://github.com/openimsdk) | cut |
+| [Sceyt](https://sceyt.com) | cut |
+| [Ably Chat](https://ably.com/chat) | cut |
+| [Ethora](https://ethora.com) | cut |
 | [ChatKitty](https://www.chatkitty.com) | cut |
-| [NetEase Yunxin IM](https://www.netease.im) | undecided |
+| [NetEase Yunxin IM](https://www.netease.im) | cut |
 | [Apphitect](https://www.apphitect.ae) | cut |
 | [matrix-js-sdk](https://github.com/matrix-org/matrix-js-sdk) | keep |
 | [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) | keep |
@@ -693,8 +815,8 @@ smaller variants of an option above.
 | [Trixnity](https://trixnity.gitlab.io/trixnity/) | keep |
 | [xmpp.js](https://github.com/xmppjs/xmpp.js) | keep |
 | [Smack](https://github.com/igniterealtime/Smack) | keep |
-| [Tinode](https://github.com/tinode/chat) | undecided |
-| [Cord](https://github.com/getcord/cord) | undecided |
+| [Tinode](https://github.com/tinode/chat) | cut |
+| [Cord](https://github.com/getcord/cord) | cut |
 | [Centrifugo](https://centrifugal.dev) | keep |
 | [Socket.IO](https://socket.io) | keep |
 | [SocketCluster](https://socketcluster.io) | keep |
@@ -707,7 +829,7 @@ smaller variants of an option above.
 | [Django Channels](https://channels.readthedocs.io) | keep |
 | [Feathers](https://feathersjs.com) | keep |
 | [Colyseus](https://colyseus.io) | keep |
-| [Nakama](https://heroiclabs.com/nakama/) | undecided |
+| [Nakama](https://heroiclabs.com/nakama/) | cut |
 | [NATS](https://nats.io) | keep |
 | [EMQX](https://emqx.com) | keep |
 | [OpenMLS](https://openmls.tech) | keep |
@@ -716,9 +838,9 @@ smaller variants of an option above.
 | [Fedify](https://fedify.dev) | keep |
 | [Yjs](https://docs.yjs.dev) | keep |
 | [Automerge](https://automerge.org) | keep |
-| [Zulip API](https://zulip.com/api/) | undecided |
-| [Mattermost developer platform](https://developers.mattermost.com) | undecided |
-| [Rocket.Chat developer platform](https://developers.rocket.chat) | undecided |
+| [Zulip API](https://zulip.com/api/) | keep |
+| [Mattermost developer platform](https://developers.mattermost.com) | keep |
+| [Rocket.Chat developer platform](https://developers.rocket.chat) | keep |
 | [Rocket.Chat EmbeddedChat](https://github.com/RocketChat/EmbeddedChat) | keep |
 | [react-native-gifted-chat](https://github.com/FaridSafi/react-native-gifted-chat) | keep |
 | [Flyer Chat](https://flyer.chat) | keep |
@@ -883,13 +1005,13 @@ smaller variants of an option above.
 | [Convex templates](https://www.convex.dev/templates) | keep |
 | [Convex demos](https://github.com/get-convex/convex-demos) | keep |
 | [Stream Slack clone tutorial](https://getstream.io/blog/slack-clone-with-stream-chat-part-1/) | keep |
-| [Zulip server](https://github.com/zulip/zulip) | undecided |
+| [Zulip server](https://github.com/zulip/zulip) | keep |
 | [Zulip Flutter mobile app](https://github.com/zulip/zulip-flutter) | keep |
-| [Mattermost server](https://github.com/mattermost/mattermost) | undecided |
+| [Mattermost server](https://github.com/mattermost/mattermost) | keep |
 | [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) | keep |
-| [Rocket.Chat server](https://github.com/RocketChat/Rocket.Chat) | undecided |
+| [Rocket.Chat server](https://github.com/RocketChat/Rocket.Chat) | keep |
 | [Rocket.Chat React Native](https://github.com/RocketChat/Rocket.Chat.ReactNative) | keep |
 | [Element Web](https://github.com/element-hq/element-web) | keep |
-| [Stoat source](https://github.com/stoatchat) | undecided |
-| [Spacebar source](https://github.com/spacebarchat) | undecided |
+| [Stoat source](https://github.com/stoatchat) | cut |
+| [Spacebar source](https://github.com/spacebarchat) | cut |
 | [Huly Platform source](https://github.com/hcengineering/platform) | cut |

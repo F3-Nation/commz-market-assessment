@@ -1,23 +1,23 @@
 id,name,decision,criterion,reason,evidence_url,checked_on
-google-chat,Google Chat,,,,,
-zoom-team-chat,Zoom Team Chat,,,,,
-troop-messenger,Troop Messenger,,,,,
+google-chat,Google Chat,cut,W1,"Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Report content; Block or hide a person; Web and desktop as well as mobile.",https://chat.googleapis.com/$discovery/rest?version=v1,2026-12-21
+zoom-team-chat,Zoom Team Chat,cut,W1,"Not chosen for round 3. Every member would need a Zoom account, and F3 would have to build its own live message delivery.",https://developers.zoom.us/docs/api/chat/,2026-12-21
+troop-messenger,Troop Messenger,cut,W1,"Not chosen for round 3. Ranked 81 of 85: about 195 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Report content; Block or hide a person; Web and desktop as well as mobile. 4 features could not be confirmed.",https://www.troopmessenger.com/chat-api,2026-12-21
 fleep,Fleep,cut,C19,"Not enough public information. F3 would need Fleep's restricted platform accounts, open to special customers only; whether F3 would be accepted is not public. The rest of the API is documented, but no reply threads were found in it.",https://fleep.io/fleepapi/platform-tutorial.html,2026-12-21
 convo,Convo,cut,C19,"Not enough public information. Website, FAQ, API addresses and web search show no API reference. The API found in round 1 belongs to another company, itsconvo.com.",https://www.convo.com/faqs/,2026-12-21
-clickup-chat,ClickUp Chat,,,,,
-nifty,Nifty,,,,,
+clickup-chat,ClickUp Chat,cut,W1,"Not chosen for round 3. Ranked 85 of 85: about 219 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: App-wide notification choice; Full-text search of message history; Posts from F3's systems with buttons; Report content. 1 feature could not be confirmed.",https://developer.clickup.com/docs/chat.md,2026-12-21
+nifty,Nifty,cut,W1,"Not chosen for round 3. Ranked 82 of 85: about 201 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Emoji reactions; Alert everyone; Posts from F3's systems with buttons; Report content. 2 features could not be confirmed.",https://developers.niftypm.com/docs/api/v3/0.214.0/nifty-v3-openapi.json,2026-12-21
 cisco-jabber,Cisco Jabber,cut,C19,"Not enough public information. Cisco's guides give 1,000 people per chat room (a maximum in version 11, the default in version 14); no public source shows room for 30,000.",https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/srnd/collab11/collab11/presence.pdf,2026-12-21
-carbon-voice,Carbon Voice,,,,,
-ando,Ando,,,,,
-symphony,Symphony,,,,,
+carbon-voice,Carbon Voice,cut,W1,"Not chosen for round 3. Ranked 53 of 85: about 96 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Report content; Block or hide a person; Web and desktop as well as mobile.",https://api.carbonvoice.app/docs-json,2026-12-21
+ando,Ando,cut,W1,"Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; App-wide notification choice; Control who can post in a channel.",https://docs.ando.so/docs/ando-mcp/tools.md,2026-12-21
+symphony,Symphony,cut,W1,"Not chosen for round 3. Ranked 77 of 85: about 162 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Emoji reactions; Report content; Block or hide a person. 1 feature could not be confirmed.",https://rest-api.symphony.com/llms.txt,2026-12-21
 armortext,ArmorText,cut,C19,"Not enough public information. Only marketing pages describe the integration gateway; no API reference, help site or code library was found.",https://armortext.com/secure-gateway/,2026-12-21
 olvid,Olvid,cut,C19,"Not enough public information. The API is well documented and one service can hold several profiles, but it is sold as a paid bot option. No page says whether it may, or can, host 30,000 members.",https://olvid.io/faq/olvid-bots/,2026-12-21
 citadel-team,Citadel Team,cut,C19,"Not enough public information. The help center says outside services can connect through its APIs but gives no details, only a support address. Its server answers standard Matrix requests, but permitted use is not stated.",https://support.citadel.team/kb/guide/en/is-it-possible-to-connect-an-external-application-to-citadel-WY0kpHVJu4/Steps/33781,2026-12-21
 rainbow,Rainbow,cut,C17,"Rainbow's current feature list (October 2026) caps a group chat at 300 people on its largest plans. F3 needs one channel that can hold 30,000.",https://help.openrainbow.com/hc/en-us/articles/20572471983506-Browse-the-Features-List,2026-12-21
 infomaniak-kchat,Infomaniak kChat,cut,C20,"The largest plan allows at most 1,000 public and 1,000 private channels. F3 needs about 5,900, one for each AO and region, and no way to raise the limit is described.",https://www.infomaniak.com/en/support/faq/2732/create-and-manage-chat-channels-in-kchat,2026-12-21
-beekeeper,Beekeeper,,,,,
+beekeeper,Beekeeper,cut,W1,"Not chosen for round 3. Ranked 84 of 85: about 204 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Emoji reactions; Posts from F3's systems with buttons; Report content. 1 feature could not be confirmed.",https://api.lumapps.com/docs/beekeeper-api/e090759e4b67a-register-a-new-webhook,2026-12-21
 microsoft-viva-engage,Microsoft Viva Engage,cut,C10,"Microsoft's list of all supported calls can post and delete messages but has no way to edit one, and says calls not listed are unsupported.",https://learn.microsoft.com/en-us/rest/api/yammer/yammer-core-apis,2026-12-21
-mangoapps,MangoApps,,,,,
+mangoapps,MangoApps,cut,W1,"Not chosen for round 3. Messages can be edited for only 15 minutes, no new-message webhook is documented, and there are no ready-made chat screens for F3's app.",https://www.mangoapps.com/api-docs/openapi.yaml,2026-12-21
 jostle,Jostle,cut,C10,"The full published API can create a discussion and post to it, but cannot edit or delete a message. It also has no call to change who is in an existing discussion.",https://api.jostle.me/llms.txt,2026-12-21
 unily,Unily,cut,C19,"Not enough public information. Unily's documentation and support need a login. Partner guides show only a content API, with nothing on chat.",https://help.moveworks.com/docs/unily-access-setup-guide,2026-12-21
 appspace,Appspace,cut,C7,None of the 11 services in its published API covers chat.,https://api.cloud.appspace.com/api/v3/docs/,2026-12-21
@@ -25,20 +25,20 @@ haiilo,Haiilo,cut,C19,"Not enough public information. The published API can crea
 workjam,WorkJam,cut,C19,"Not enough public information. Its website and documentation could not be read, support needs a login, and no public source shows what its API covers.",https://www.workjam.com,2026-12-21
 itacit,iTacit,cut,C19,"Not enough public information. The site offers an API in its top package but publishes no reference, and the help site could not be read. Nothing says it covers messages.",https://itacit.com/pricing/,2026-12-21
 keephub,Keephub,cut,C19,"Not enough public information. The site claims full API access and webhooks but has no reference. The published n8n connector covers users, content, tasks and forms, not chat.",https://www.keephub.io/en/oplossingen/integraties,2026-12-21
-lark,Lark,,,,,
-feishu,Feishu,,,,,
+lark,Lark,cut,W1,"Not chosen for round 3. Ranked 70 of 85: about 129 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. 1 feature could not be confirmed.",https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md,2026-12-21
+feishu,Feishu,cut,W1,"Not chosen for round 3. Ranked 70 of 85: about 129 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. 1 feature could not be confirmed.",https://open.larksuite.com/.well-known/skills/lark-im/SKILL.md,2026-12-21
 wecom,WeCom,cut,C17,"Groups that F3's server can create through the API hold at most 2,000 members.",http://web.archive.org/web/20260713160646/https://developer.work.weixin.qq.com/document/path/90245,2026-12-21
 swit,Swit,cut,C10,"Swit's own API reference lets F3's server create and delete a channel message but has no call to edit one. Only direct and group chats have an edit call, and those cannot stand in for channels: there is no call to remove a member and no new-message notice for them.",https://devdocs.swit.io/docs/core1/ref,2026-12-21
-wimi,Wimi,,,,,
-whaller,Whaller,,,,,
-pachca,Pachca,,,,,
-circle,Circle,,,,,
+wimi,Wimi,cut,W1,"Not chosen for round 3. Ranked 82 of 85: about 201 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. 2 features could not be confirmed.",https://pegasus.wimi.pro/wapi-doc-api,2026-12-21
+whaller,Whaller,cut,W1,"Not chosen for round 3. Ranked 77 of 85: about 162 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Block or hide a person; Web and desktop as well as mobile. 2 features could not be confirmed.",https://apidoc.whaller.com/openapi/openapi-public/whaller.json,2026-12-21
+pachca,Pachca,cut,W1,"Not chosen for round 3. Ranked 72 of 85: about 141 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice. 1 feature could not be confirmed.",https://raw.githubusercontent.com/pachca/openapi/HEAD/packages/spec/typespec.tsp,2026-12-21
+circle,Circle,cut,W1,"Not chosen for round 3. Ranked 80 of 85: about 180 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Web and desktop as well as mobile; App-wide notification choice. 4 features could not be confirmed.",https://api.circle.so/get-started/concepts/messages.md,2026-12-21
 khoros-communities,Khoros Communities,cut,C3,"The vendor lists forums, blogs, knowledge bases, groups, ideas and events as its content types; there are no chat channels.",https://khoros.ai/aurora/benefits/,2026-12-21
 invision-community,Invision Community,cut,C3,"The full API list (archived February 2026) has forums, clubs and private conversations, but no chat channels.",http://web.archive.org/web/20260218175709/https://invisioncommunity.com/developers/rest-api/,2026-12-21
 vbulletin,vBulletin,cut,C19,"Not enough public information. No current API documentation is public, and the newest source on group chat is from 2016.",http://web.archive.org/web/20161115190111/http://www.vbulletin.com/forum/forum/vbulletin-announcements/vbulletin-announcements_aa/4349848-introducing-vbulletin-messenger,2026-12-21
-whop,Whop,,,,,
-circle-plus,Circle Plus,,,,,
-social-plus,social.plus,,,,,
+whop,Whop,cut,W1,"Not chosen for round 3. Ranked 79 of 85: about 177 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Posts from F3's systems with buttons; Report content; Block or hide a person. 1 feature could not be confirmed.",https://docs.whop.com/llms-full.txt,2026-12-21
+circle-plus,Circle Plus,cut,W1,"Not chosen for round 3. Ranked 80 of 85: about 180 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Web and desktop as well as mobile; App-wide notification choice. 4 features could not be confirmed.",https://api.circle.so/get-started/concepts/messages.md,2026-12-21
+social-plus,social.plus,cut,W1,"Not chosen for round 3. Ranked 62 of 85: about 108 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Block or hide a person; App-wide notification choice; Alert everyone; Basic rich text. 1 feature could not be confirmed.",https://learn.social.plus/social-plus-sdk/chat/messaging-features/message-creation/text-message.md,2026-12-21
 appy-pie,Appy Pie,cut,C7,"It builds whole apps with chat inside them; no messaging API for another app was found (site, public help articles and search checked).",https://www.appypie.com/instant-messaging-app-builder,2026-12-21
 memberclicks-community,MemberClicks Community,cut,C19,Not enough public information. The documented API (archived 2025) covers profiles and groups only; nothing public describes an API for CommUnity messages.,http://web.archive.org/web/20250917235624/https://help.memberclicks.com/hc/en-us/articles/15442876413197-API-Resources,2026-12-21
 growthzone,GrowthZone,cut,C19,"Not enough public information. The newest readable API index (2025) lists no chat, but its forum section and the live reference could not be read.",http://web.archive.org/web/20250419001924/https://documentation.growthzoneapp.com/,2026-12-21
@@ -50,90 +50,90 @@ klubraum,Klubraum,cut,C8,"Members join by emailed invitation to a Klubraum accou
 teamplus,TeamPlus,cut,C19,"Not enough public information. The app has team chat, but its help articles block automated reading and no API was found.",https://www.spielerplus.de/llms.txt,2026-12-21
 clubee,Clubee,cut,C19,"Not enough public information. It advertises an open API and webhooks but publishes no reference, and its pages describe no member chat.",https://get.clubee.com/solutions/communication,2026-12-21
 opensports,OpenSports,cut,C19,"Not enough public information. It has channels and event chat, and API keys since August 2026, but its help center does not list what the API covers.",https://docs.opensports.net/llms.txt,2026-12-21
-mattermost,Mattermost,,,,,
-mostlymatter,Mostlymatter,,,,,
-rocket-chat,Rocket.Chat,,,,,
-zulip,Zulip,,,,,
-chatto,Chatto,,,,,
-nextcloud-talk,Nextcloud Talk,,,,,
-raven,Raven,,,,,
+mattermost,Mattermost,keep,,Chosen by the user for round 3.,,2026-12-21
+mostlymatter,Mostlymatter,cut,W1,"Not chosen for round 3. A build of Mattermost with the user limit raised, kept up by a small volunteer team with no paid support. Mattermost is kept; its write-up should mention this build.",https://raw.githubusercontent.com/mattermost/mattermost/HEAD/api/v4/source/teams.yaml,2026-12-21
+rocket-chat,Rocket.Chat,keep,,Chosen by the user for round 3.,,2026-12-21
+zulip,Zulip,keep,,Chosen by the user for round 3.,,2026-12-21
+chatto,Chatto,cut,W1,"Not chosen for round 3. Reports and blocking are only proposals, it has no phone push, and it is young.",https://raw.githubusercontent.com/chattocorp/chatto/HEAD/docs/fdr/FDR-068-message-reports.md,2026-12-21
+nextcloud-talk,Nextcloud Talk,cut,W1,"Not chosen for round 3. Messages cannot be edited after 24 hours, there is no member block, and speed at F3's size is unproven.",https://raw.githubusercontent.com/nextcloud/spreed/HEAD/docs/capabilities.md,2026-12-21
+raven,Raven,cut,W1,"Not chosen for round 3. Ranked 52 of 85: about 93 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Report content; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice.",https://raw.githubusercontent.com/frappe/raven/HEAD/raven/raven_channel_management/doctype/raven_channel/raven_channel.json,2026-12-21
 huly,Huly,cut,C1,"Its own page says the code is frozen and no longer actively maintained, and that the hosted service has shut down.",https://github.com/hcengineering/platform/blob/HEAD/README.md,2026-12-21
-intabia-fusion,Intabia Fusion,,,,,
-macro,Macro,,,,,
-buzz,Buzz,,,,,
-leafen,Leafen,,,,,
-sama,SAMA,,,,,
-databag,Databag,,,,,
-tinode,Tinode,,,,,
-carbonio-ce,Carbonio CE,,,,,
-grommunio-chat,grommunio Chat,,,,,
-openim,OpenIM,,,,,
-wukongim,WuKongIM,,,,,
+intabia-fusion,Intabia Fusion,cut,W1,"Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Block or hide a person; Web and desktop as well as mobile; App-wide notification choice.",https://raw.githubusercontent.com/intabia-fusion/platform/HEAD/plugins/contact/src/index.ts,2026-12-21
+macro,Macro,cut,W1,"Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Report content; Block or hide a person; Web and desktop as well as mobile.",https://raw.githubusercontent.com/macro-inc/macro/HEAD/apps/docs/concepts/mentions.mdx,2026-12-21
+buzz,Buzz,cut,W1,"Not chosen for round 3. Phone push is still experimental, and F3 would have to manage a digital key for every member.",https://raw.githubusercontent.com/block/buzz/HEAD/NOSTR.md,2026-12-21
+leafen,Leafen,cut,W1,Not chosen for round 3. A very new project that runs on one server and is untested for chat at F3's size.,https://github.com/leafen-org/leafen/blob/HEAD/internal/messenger/message_edit.go,2026-12-21
+sama,SAMA,cut,W1,"Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice.",https://raw.githubusercontent.com/SAMA-Communications/sama-server/HEAD/app/models/message.js,2026-12-21
+databag,Databag,cut,W1,"Not chosen for round 3. Ranked 66 of 85: about 120 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Roles and co-admins; Block or hide a person.",https://raw.githubusercontent.com/balzack/databag/HEAD/doc/api.oa3,2026-12-21
+tinode,Tinode,cut,W1,"Not chosen for round 3. No emoji reactions, and one group of 30,000 is unproven.",https://github.com/tinode/chat/blob/HEAD/docs/API.md,2026-12-21
+carbonio-ce,Carbonio CE,cut,W1,"Not chosen for round 3. Ranked 74 of 85: about 147 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content.",https://github.com/zextras/carbonio-ws-collaboration-ce/blob/HEAD/docs/xmpp-messages.md,2026-12-21
+grommunio-chat,grommunio Chat,cut,W1,"Not chosen for round 3. Based on an old Mattermost version and stops at 50,000 active accounts. Mattermost itself is kept.",https://raw.githubusercontent.com/mattermost/mattermost/HEAD/api/v4/source/teams.yaml,2026-12-21
+openim,OpenIM,cut,W1,Not chosen for round 3. The free edition cannot edit messages and has no emoji reactions or threads of its own.,https://github.com/openimsdk/docs/blob/HEAD/content/docs/chat/platform-api/message/message-content-types.mdx,2026-12-21
+wukongim,WuKongIM,cut,W1,"Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Report content; App-wide notification choice; Emoji reactions.",https://github.com/WuKongIM/WuKongIMJSSDK/blob/HEAD/src/model.ts,2026-12-21
 teamgram,Teamgram,cut,C19,"Not enough public information. Channels, reactions, bots and push are still enterprise only; no price, terms or documentation is public beyond a Telegram contact, and teamgram.net did not load.",https://github.com/teamgram/teamgram-server/blob/HEAD/README.md,2026-12-21
 kandan,Kandan,cut,C9,"Channels have no member list or private setting: any signed-in user can list and read every channel, so F3's server cannot control membership.",https://github.com/DamageLabs/kandan/blob/HEAD/server/src/routes/channels.ts,2026-12-21
-stoat,Stoat,,,,,
-fluxer,Fluxer,,,,,
-spacebar,Spacebar,,,,,
-nerimity,Nerimity,,,,,
-sharkord,Sharkord,,,,,
-haven,Haven,,,,,
-dcts,DCTS,,,,,
+stoat,Stoat,cut,W1,"Not chosen for round 3. No threads or message buttons, and still an early version (0.x).",https://github.com/stoatchat/stoatchat/blob/HEAD/crates/core/models/src/v0/messages.rs,2026-12-21
+fluxer,Fluxer,cut,W1,"Not chosen for round 3. Less than a year old and changing several times a day, runs only as one copy on one machine, and is unproven at F3's size.",https://github.com/fluxerapp/fluxer/blob/HEAD/fluxer_docs/src/content/docs/http-api/messages.mdx,2026-12-21
+spacebar,Spacebar,cut,W1,"Not chosen for round 3. Push and reporting are unfinished, and there are no numbered releases.",https://github.com/spacebarchat/server/blob/HEAD/src/api/routes/reporting/index.ts,2026-12-21
+nerimity,Nerimity,cut,W1,"Not chosen for round 3. No threads or group direct messages, only stand-ins, and the last release was in April 2025.",https://github.com/Nerimity/nerimity-server/blob/HEAD/prisma/schema.prisma,2026-12-21
+sharkord,Sharkord,cut,W1,"Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; Report content; Block or hide a person.",https://github.com/Sharkord/sharkord/blob/HEAD/apps/server/src/db/schema.ts,2026-12-21
+haven,Haven,cut,W1,"Not chosen for round 3. Ranked 46 of 85: about 84 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Report content; Block or hide a person; Web and desktop as well as mobile.",https://github.com/ancsemi/Haven/blob/HEAD/src/socketHandlers/moderation.js,2026-12-21
+dcts,DCTS,cut,W1,"Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Block or hide a person.",https://github.com/hackthedev/dcts-shipping/blob/HEAD/modules/sockets/messageSend.mjs,2026-12-21
 strafe,Strafe,cut,C15,"Apart from private groups of up to 50 people, every channel sits inside a separate space, and the source code fixes a space at 500 channels. F3 needs about 5,900, so it cannot fit in one space.",https://github.com/StrafeChat/equinox/blob/HEAD/internal/modules/spaces/service_roles.go,2026-12-21
 daccord,Daccord,cut,C5,"The server F3 would have to run has no licence. Its README points to a licence file that does not exist, and the project's own table lists no licence for it, so nothing gives F3 the right to use it.",https://github.com/DaccordProject/accordserver,2026-12-21
-backspace,Backspace,,,,,
-gryt,Gryt,,,,,
-outpost-chat,Outpost Chat,,,,,
-roomy,Roomy,,,,,
-voltchat,VoltChat,,,,,
-trycord,Trycord,,,,,
-matrix,Matrix,,,,,
-element,Element,,,,,
-element-server-suite-community,Element Server Suite Community,,,,,
-synapse,Synapse,,,,,
-dendrite,Dendrite,,,,,
-conduit,Conduit,,,,,
-tuwunel,Tuwunel,,,,,
-continuwuity,Continuwuity,,,,,
-zendrite,Zendrite,,,,,
-venator,Venator,,,,,
-xmpp,XMPP,,,,,
-ejabberd,ejabberd,,,,,
-prosody,Prosody,,,,,
-openfire,Openfire,,,,,
-mongooseim,MongooseIM,,,,,
-tigase,Tigase,,,,,
-snikket,Snikket,,,,,
-prose,Prose,,,,,
-discourse,Discourse,,,,,
-flarum,Flarum,,,,,
-nodebb,NodeBB,,,,,
+backspace,Backspace,cut,W1,"Not chosen for round 3. Ranked 53 of 85: about 96 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content.",https://github.com/TheZwiss/backspace/blob/HEAD/docs/systems/api.md,2026-12-21
+gryt,Gryt,cut,W1,"Not chosen for round 3. Two contributors, one process on one small database, and unproven at F3's size.",https://github.com/Gryt-chat/server/blob/HEAD/src/socket/handlers/chatSearch.test.ts,2026-12-21
+outpost-chat,Outpost Chat,cut,W1,"Not chosen for round 3. Ranked 53 of 85: about 96 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Alert everyone; Full-text search of message history; Posts from F3's systems with buttons; Web and desktop as well as mobile.",https://github.com/blindrun/outpost-chat/blob/HEAD/src/util/permissions.ts,2026-12-21
+roomy,Roomy,cut,W1,"Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Posts from F3's systems with buttons; Report content; Web and desktop as well as mobile; App-wide notification choice.",https://github.com/muni-town/roomy/tree/HEAD/packages/appserver/src/handlers,2026-12-21
+voltchat,VoltChat,cut,W1,"Not chosen for round 3. Ranked 50 of 85: about 90 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Block or hide a person.",https://github.com/Enclicainteractive/Voltage/blob/HEAD/routes/channelRoutes.js,2026-12-21
+trycord,Trycord,cut,W1,"Not chosen for round 3. Only about three months old, and alerting everyone stops at 250 people.",https://github.com/trycord/.trycord/blob/HEAD/backend/src/services/mentions.js,2026-12-21
+matrix,Matrix,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+element,Element,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+element-server-suite-community,Element Server Suite Community,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+synapse,Synapse,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+dendrite,Dendrite,cut,W1,"Not chosen for round 3. Matrix server left out of the Matrix comparison: its own README says it is in maintenance mode, gets only security fixes, and is meant for tens or hundreds of users. Zendrite, its active continuation, is kept.",https://raw.githubusercontent.com/element-hq/dendrite/HEAD/syncapi/routing/routing.go,2026-12-21
+conduit,Conduit,cut,W1,"Not chosen for round 3. Matrix server left out of the Matrix comparison: it calls itself beta, does not enforce blocking on the server, and needs more building than the four Matrix servers kept.",https://gitlab.com/famedly/conduit/-/raw/next/conduit/src/api/client_server/sync.rs,2026-12-21
+tuwunel,Tuwunel,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+continuwuity,Continuwuity,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+zendrite,Zendrite,keep,,"Chosen by the user for round 3, as part of the Matrix comparison.",,2026-12-21
+venator,Venator,cut,W1,"Not chosen for round 3. Matrix server left out of the Matrix comparison: it says it is alpha software that is not ready for use, and it sends no push.",https://codeberg.org/matrix-venator/venator/raw/branch/dev/internal/venatord/api/client/pushrules/pushrules.go,2026-12-21
+xmpp,XMPP,cut,W1,"Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+ejabberd,ejabberd,cut,W1,"Not chosen for round 3. Ranked 47 of 85: about 87 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+prosody,Prosody,cut,W1,"Not chosen for round 3. Ranked 37 of 85: about 78 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; App-wide notification choice; Emoji reactions.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+openfire,Openfire,cut,W1,"Not chosen for round 3. Ranked 65 of 85: about 117 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content. 1 feature could not be confirmed.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+mongooseim,MongooseIM,cut,W1,"Not chosen for round 3. Ranked 50 of 85: about 90 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; App-wide notification choice.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+tigase,Tigase,cut,W1,"Not chosen for round 3. F3 would have to write threads, reactions and deletion for its app.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+snikket,Snikket,cut,W1,"Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; App-wide notification choice; Emoji reactions.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+prose,Prose,cut,W1,"Not chosen for round 3. Ranked 40 of 85: about 81 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; App-wide notification choice; Emoji reactions.",https://github.com/legastero/stanza/blob/HEAD/docs/Supported_XEP_Formats.md,2026-12-21
+discourse,Discourse,keep,,Chosen by the user for round 3.,,2026-12-21
+flarum,Flarum,cut,W1,"Not chosen for round 3. Ranked 74 of 85: about 147 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Posts from F3's systems with buttons; Block or hide a person; Web and desktop as well as mobile.",https://raw.githubusercontent.com/flarum/framework/HEAD/extensions/messages/src/Api/Resource/DialogResource.php,2026-12-21
+nodebb,NodeBB,cut,W1,"Not chosen for round 3. Ranked 61 of 85: about 105 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Alert everyone; Full-text search of message history; Posts from F3's systems with buttons.",https://raw.githubusercontent.com/NodeBB/NodeBB/HEAD/src/routes/write/chats.js,2026-12-21
 humhub,HumHub,cut,C3,"Messages have no emoji reactions: the request has been open since 2020 and was put off again in June 2026, and a message holds only text, with no field for reactions.",https://github.com/humhub/mail/issues/188,2026-12-21
-hylo,Hylo,,,,,
+hylo,Hylo,cut,W1,"Not chosen for round 3. Ranked 37 of 85: about 78 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Full-text search of message history; Posts from F3's systems with buttons; App-wide notification choice; Admins edit or delete anyone's post. 2 features could not be confirmed.",https://github.com/Hylozoic/hylo/blob/HEAD/apps/backend/api/services/FullTextSearch.js,2026-12-21
 bonfire,Bonfire,cut,C19,"Not enough public information. The API offers a plain like with no choice of emoji; emoji reactions were found only in Bonfire's own web pages, and no API route for them was confirmed.",https://github.com/bonfire-networks/bonfire_social/blob/HEAD/lib/api/social_api_graphql.ex,2026-12-21
 session,Session,cut,C19,"Not enough public information. The server source shows no threads and no working new-message alert, so apps and F3's server must keep checking for messages; nothing shows it working at F3's size.",https://github.com/session-foundation/session-pysogs/blob/HEAD/sogs/mule.py,2026-12-21
 simplex-chat,SimpleX Chat,cut,C19,"Not enough public information. The command list has no threaded replies, and no public evidence was found of one server running thousands of member profiles.",https://github.com/simplex-chat/simplex-chat/blob/HEAD/bots/api/COMMANDS.md,2026-12-21
-stream-chat,Stream Chat,,,,,
-sendbird-chat,Sendbird Chat,,,,,
-cometchat,CometChat,,,,,
-pubnub-chat,PubNub Chat,,,,,
-talkjs,TalkJS,,,,,
-agora-chat,Agora Chat,,,,,
-social-plus-build,social.plus,,,,,
-weavy,Weavy,,,,,
-mirrorfly,MirrorFly,,,,,
-quickblox,QuickBlox,,,,,
-connectycube,ConnectyCube,,,,,
-rocket-chat-embedded,Rocket.Chat embedded,,,,,
-zegocloud-in-app-chat,ZEGOCLOUD In-app Chat,,,,,
-tencent-cloud-chat,Tencent Cloud Chat,,,,,
-nexconn,Nexconn,,,,,
+stream-chat,Stream Chat,keep,,Chosen by the user for round 3.,,2026-12-21
+sendbird-chat,Sendbird Chat,keep,,Chosen by the user for round 3.,,2026-12-21
+cometchat,CometChat,keep,,Chosen by the user for round 3.,,2026-12-21
+pubnub-chat,PubNub Chat,cut,W1,"Not chosen for round 3. Stores a member list of only 5,000 per channel, so F3 would keep the list for larger ones, and F3 would also build search and real blocking.",https://www.pubnub.com/docs/chat/chat-sdk/build/features/users/mentions.md,2026-12-21
+talkjs,TalkJS,keep,,Chosen by the user for round 3.,,2026-12-21
+agora-chat,Agora Chat,cut,W1,"Not chosen for round 3. Same open question as Sendbird and TalkJS (30,000 in one group needs a written answer), with more to build than Sendbird.",https://docs.agora.io/en/realtime-media/im/build/notifications-and-event-handling/offline-push/set-dnd-mode/react-native.md,2026-12-21
+social-plus-build,social.plus,cut,W1,"Not chosen for round 3. Ranked 62 of 85: about 108 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Block or hide a person; App-wide notification choice; Alert everyone; Basic rich text. 1 feature could not be confirmed.",https://learn.social.plus/social-plus-sdk/chat/messaging-features/message-creation/text-message.md,2026-12-21
+weavy,Weavy,cut,W1,"Not chosen for round 3. Its ready-made parts are for the web only, no live-update kit for F3's kind of app was found, and F3 would build threads.",https://docs.weavy.com/reference/api/messages,2026-12-21
+mirrorfly,MirrorFly,cut,W1,"Not chosen for round 3. Ranked 56 of 85: about 99 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Emoji reactions; Full-text search of message history; App-wide notification choice.",https://www.mirrorfly.com/docs/chat/overview/,2026-12-21
+quickblox,QuickBlox,cut,W1,"Not chosen for round 3. Ranked 69 of 85: about 126 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; Block or hide a person.",https://docs.quickblox.com/docs/chat-moderation.md,2026-12-21
+connectycube,ConnectyCube,cut,W1,"Not chosen for round 3. Ranked 37 of 85: about 78 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; App-wide notification choice; Full history kept; Group channels or rooms.",https://developers.connectycube.com/server/chat/,2026-12-21
+rocket-chat-embedded,Rocket.Chat embedded,keep,,Chosen by the user for round 3.,,2026-12-21
+zegocloud-in-app-chat,ZEGOCLOUD In-app Chat,cut,W1,"Not chosen for round 3. Ranked 70 of 85: about 129 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Posts from F3's systems with buttons; Report content.",https://www.zegocloud.com/docs/zim-rn/guides/community/channel-message-management.md,2026-12-21
+tencent-cloud-chat,Tencent Cloud Chat,cut,W1,"Not chosen for round 3. Ranked 57 of 85: about 102 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; Block or hide a person.",https://trtc.io/document/34355.md,2026-12-21
+nexconn,Nexconn,cut,W1,"Not chosen for round 3. Ranked 64 of 85: about 114 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Report content; Block or hide a person.",https://docs.nexconn.ai/platform-chat-api/community-channel/overview.md,2026-12-21
 mesibo,Mesibo,cut,C19,Not enough public information. The docs still show edits and recalls only from the sender's own app session; whether F3's server can run that session alongside the member's phone is not documented.,https://docs.mesibo.com/api/messaging/message-retraction/,2026-12-21
-openim-build,OpenIM,,,,,
-sceyt,Sceyt,,,,,
-ably-chat,Ably Chat,,,,,
-ethora,Ethora,,,,,
+openim-build,OpenIM,cut,W1,Not chosen for round 3. The free edition cannot edit messages and has no emoji reactions or threads of its own.,https://github.com/openimsdk/docs/blob/HEAD/content/docs/chat/platform-api/message/message-content-types.mdx,2026-12-21
+sceyt,Sceyt,cut,W1,"Not chosen for round 3. Its server documentation pages for channels and messages are empty, and use in F3's kind of app and channel size are unproven.",https://cdn.jsdelivr.net/npm/sceyt-chat@1.7.2/index.d.ts,2026-12-21
+ably-chat,Ably Chat,cut,W1,"Not chosen for round 3. Ranked 72 of 85: about 141 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Threaded replies; Full-text search of message history; Approve and remove members; Report content.",https://ably.com/docs/chat/authentication.md,2026-12-21
+ethora,Ethora,cut,W1,"Not chosen for round 3. Ranked 66 of 85: about 120 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Block or hide a person; App-wide notification choice; Alert everyone; Basic rich text. 1 feature could not be confirmed.",https://ethora.com/chat-sdk/features/,2026-12-21
 chatkitty,ChatKitty,cut,C19,"Not enough public information. Current API documentation is gone from its site; only 2022 archived copies were readable, and they show no server call to edit a message.",https://www.chatkitty.com,2026-12-21
-netease-yunxin-im,NetEase Yunxin IM,,,,,
+netease-yunxin-im,NetEase Yunxin IM,cut,W1,"Not chosen for round 3. Its English documents could be read only as old archive copies, and its current server API and group size limit could not be checked.",https://cdn.jsdelivr.net/npm/@yxim/nim-rn-sdk-ng@10.11.15/dist/rn/NIM_RN_SDK/V2NIMMessageService.d.ts,2026-12-21
 apphitect,Apphitect,cut,C19,Not enough public information. No public API documentation was found on its site or by web search; most Must features in parity.md could not be scored.,https://www.apphitect.ae/chat-features.php,2026-12-21
 matrix-js-sdk,matrix-js-sdk,keep,,building block; judged as part of a build approach,,2026-12-21
 matrix-rust-sdk,matrix-rust-sdk,keep,,building block; judged as part of a build approach,,2026-12-21
@@ -141,8 +141,8 @@ matrix-nio,matrix-nio,keep,,building block; judged as part of a build approach,,
 trixnity,Trixnity,keep,,building block; judged as part of a build approach,,2026-12-21
 xmpp-js,xmpp.js,keep,,building block; judged as part of a build approach,,2026-12-21
 smack,Smack,keep,,building block; judged as part of a build approach,,2026-12-21
-tinode-build,Tinode,,,,,
-cord,Cord,,,,,
+tinode-build,Tinode,cut,W1,"Not chosen for round 3. No emoji reactions, and one group of 30,000 is unproven.",https://github.com/tinode/chat/blob/HEAD/docs/API.md,2026-12-21
+cord,Cord,cut,W1,"Not chosen for round 3. Ranked 63 of 85: about 111 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: Roles and co-admins; Report content; Block or hide a person; Web and desktop as well as mobile.",https://raw.githubusercontent.com/getcord/cord/HEAD/opensource/sdk-js/packages/types/group.ts,2026-12-21
 centrifugo,Centrifugo,keep,,building block; judged as part of a build approach,,2026-12-21
 socket-io,Socket.IO,keep,,building block; judged as part of a build approach,,2026-12-21
 socketcluster,SocketCluster,keep,,building block; judged as part of a build approach,,2026-12-21
@@ -155,7 +155,7 @@ laravel-reverb,Laravel Reverb,keep,,building block; judged as part of a build ap
 django-channels,Django Channels,keep,,building block; judged as part of a build approach,,2026-12-21
 feathers,Feathers,keep,,building block; judged as part of a build approach,,2026-12-21
 colyseus,Colyseus,keep,,building block; judged as part of a build approach,,2026-12-21
-nakama,Nakama,,,,,
+nakama,Nakama,cut,W1,"Not chosen for round 3. Ranked 76 of 85: about 150 estimated days of building for 1.0, against 6 to 66 for the options chosen. Largest pieces: App-wide notification choice; Threaded replies; Full-text search of message history; Share photos.",https://heroiclabs.com/docs/nakama/concepts/chat/,2026-12-21
 nats,NATS,keep,,building block; judged as part of a build approach,,2026-12-21
 emqx,EMQX,keep,,building block; judged as part of a build approach,,2026-12-21
 openmls,OpenMLS,keep,,building block; judged as part of a build approach,,2026-12-21
@@ -164,9 +164,9 @@ chatmail-core,Chatmail core,keep,,building block; judged as part of a build appr
 fedify,Fedify,keep,,building block; judged as part of a build approach,,2026-12-21
 yjs,Yjs,keep,,building block; judged as part of a build approach,,2026-12-21
 automerge,Automerge,keep,,building block; judged as part of a build approach,,2026-12-21
-zulip-api,Zulip API,,,,,
-mattermost-developer-platform,Mattermost developer platform,,,,,
-rocket-chat-developer-platform,Rocket.Chat developer platform,,,,,
+zulip-api,Zulip API,keep,,Chosen by the user for round 3.,,2026-12-21
+mattermost-developer-platform,Mattermost developer platform,keep,,Chosen by the user for round 3.,,2026-12-21
+rocket-chat-developer-platform,Rocket.Chat developer platform,keep,,Chosen by the user for round 3.,,2026-12-21
 rocket-chat-embeddedchat,Rocket.Chat EmbeddedChat,keep,,building block; judged as part of a build approach,,2026-12-21
 react-native-gifted-chat,react-native-gifted-chat,keep,,building block; judged as part of a build approach,,2026-12-21
 flyer-chat,Flyer Chat,keep,,building block; judged as part of a build approach,,2026-12-21
@@ -331,13 +331,13 @@ supabase-realtime-chat-component,Supabase Realtime Chat component,keep,,building
 convex-templates,Convex templates,keep,,building block; judged as part of a build approach,,2026-12-21
 convex-demos,Convex demos,keep,,building block; judged as part of a build approach,,2026-12-21
 stream-slack-clone-tutorial,Stream Slack clone tutorial,keep,,building block; judged as part of a build approach,,2026-12-21
-zulip-server,Zulip server,,,,,
+zulip-server,Zulip server,keep,,Chosen by the user for round 3.,,2026-12-21
 zulip-flutter-mobile-app,Zulip Flutter mobile app,keep,,building block; judged as part of a build approach,,2026-12-21
-mattermost-server,Mattermost server,,,,,
+mattermost-server,Mattermost server,keep,,Chosen by the user for round 3.,,2026-12-21
 mattermost-mobile,Mattermost Mobile,keep,,building block; judged as part of a build approach,,2026-12-21
-rocket-chat-server,Rocket.Chat server,,,,,
+rocket-chat-server,Rocket.Chat server,keep,,Chosen by the user for round 3.,,2026-12-21
 rocket-chat-react-native,Rocket.Chat React Native,keep,,building block; judged as part of a build approach,,2026-12-21
 element-web,Element Web,keep,,building block; judged as part of a build approach,,2026-12-21
-stoat-source,Stoat source,,,,,
-spacebar-source,Spacebar source,,,,,
+stoat-source,Stoat source,cut,W1,"Not chosen for round 3. No threads or message buttons, and still an early version (0.x).",https://github.com/stoatchat/stoatchat/blob/HEAD/crates/core/models/src/v0/messages.rs,2026-12-21
+spacebar-source,Spacebar source,cut,W1,"Not chosen for round 3. Push and reporting are unfinished, and there are no numbered releases.",https://github.com/spacebarchat/server/blob/HEAD/src/api/routes/reporting/index.ts,2026-12-21
 huly-platform-source,Huly Platform source,cut,C1,"Its own page says the code is frozen and no longer actively maintained, and that the hosted service has shut down.",https://github.com/hcengineering/platform/blob/HEAD/README.md,2026-12-21

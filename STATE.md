@@ -11,8 +11,8 @@ Last updated: 2026-12-21
   rule readings in its `README.md`. 496 options cut, 342 kept: 148 products and chat engines, and
   194 building blocks and app frameworks. Applied to `data/options.csv`.
 - **Round 2 (fit) is in progress** on branch `round-02-fit`, with a draft pull request. Both steps are
-  done: 45 listings cut, and 85 products (103 listings) scored and ranked. The user has not yet chosen
-  which go to round 3. Nothing has been applied to `data/options.csv`.
+  done: 45 listings cut, and 85 products (103 listings) scored and ranked. The user chose nine
+  entries (12 products) for round 3 but has not yet approved the round. Nothing has been applied to `data/options.csv`.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
@@ -27,10 +27,14 @@ Last updated: 2026-12-21
 
 ## Next step
 
-**The user chooses which options go to round 3** (about 8 to 12) from the ranked tables in
-`rounds/02-fit/README.md`, "Step 2". A suggested list of nine is there. Then record the choice in
-`rounds/02-fit/results.csv` (every blank `decision`, following the "Round 2 rules" in `criteria.md`), ask the
-user to approve the round, and only then set `Status: approved` and run `apply` and `build`.
+**The user approves round 2.** Every option has a decision in `rounds/02-fit/results.csv`: 216 kept (22
+listings of the 12 chosen products, and 194 building blocks) and 126 cut. After a clear yes, set
+`Status: approved` with who and when in `rounds/02-fit/README.md`, run `python3 scripts/assess.py apply 02`,
+then `build`, and update pull request 7 for the user to merge.
+
+Then plan round 3 with the user. The nine entries are Stream Chat, CometChat, Sendbird Chat, TalkJS,
+Mattermost, Rocket.Chat, Zulip, Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared
+as one entry).
 
 The plan (round 2 is agreed; the later steps are not yet) is:
 
@@ -85,3 +89,4 @@ None.
 - 2026-12-21: The user agreed the round 2 rules, recorded in `criteria.md` with C19 and C20. Round 2 not created yet.
 - 2026-12-21: Created round 2 and finished step 1. Message search cut nothing; the second look cut 38 of 49 unverified options.
 - 2026-12-21: Scored the remaining products on 37 features, cut six more, and added cost, upkeep and data ownership. 85 products are ranked; awaiting the user's choice for round 3.
+- 2026-12-21: The user chose the suggested nine for round 3, with the reasonable Matrix servers compared as one entry. Recorded a decision and reason for every option; awaiting approval of the round.

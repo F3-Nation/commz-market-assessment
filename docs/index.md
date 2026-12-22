@@ -14,7 +14,7 @@ Each round applies written cutoff criteria to every option still in consideratio
 |---|---|---|---|---|
 | [0. Research](rounds/00-research.md) | complete | 871 | 33 | 838 |
 | [1. Hard requirements](rounds/01-hard-requirements.md) | approved | 838 | 496 | 342 |
-| [2. fit with what regions use today](rounds/02-fit.md) | draft | 342 | 45 | 297 |
+| [2. fit with what regions use today](rounds/02-fit.md) | draft | 342 | 126 | 216 |
 
 ## Still in consideration, by track
 
