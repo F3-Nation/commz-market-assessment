@@ -1,7 +1,7 @@
 # Slack and Band parity checklist
 
 **Status: priorities and target releases agreed by the user on 2026-12-21.** On 2026-12-22 the user added
-P59, which applies from round 3. The regional advisory group has not reviewed the
+P59 and raised P49 (full message history) from Important to Must. Both apply from round 3. The regional advisory group has not reviewed the
 list.
 
 Regions choose whether to move to Convergence or keep the Slack or Band setup they have. A region
@@ -170,7 +170,7 @@ Agreed by the user on 2026-12-22, from user feedback. It explains P59.
 | P46 | Public, private and invite-only groups | Must | 1.0 | Commz, M2 | Yes (`#slt`) | Yes | Yes (Secret, Closed, Public, Page) |
 | P47 | Visitors can see some content before joining | Important | 1.0 | Public map, calendar and preblasts, M1 | No | No | Yes (public bands; non-member RSVP) |
 | P48 | Belong to and follow several groups | Important | 1.0 | Following downrange regions, M4 | Yes (downrange cross-posts) | Yes (several workspaces) | Yes |
-| P49 | Full history kept | Important | 1.0 | Kept in F3's system | — | No (visible 90 days, deleted after 1 year) | Chat kept per band setting; up to 1 year saved |
+| P49 | Message history kept with no time limit, and members can scroll back through all of it | Must | 1.0 | Kept in F3's system | — | No (visible 90 days, deleted after 1 year) | Chat kept per band setting; up to 1 year saved |
 | P50 | Export a region's messages | Nice | Later | Not stated | — | Partial (public channels only) | Up to 1 year of chat |
 | P51 | Web and desktop as well as mobile | Must | 1.0 | Web at launch; desktop at M5 | Yes | Yes | Yes |
 
