@@ -2,7 +2,7 @@
 
 **Status: under review by the user (2026-12-21).** Priorities and target releases are proposals until
 the user says the list is final. Decided so far: message search (P18) is a Must for 1.0, custom emoji
-(P6) is Later, and importing Slack history (P52) is not a criterion.
+(P6) is Later, and importing Slack history (P52) and collecting dues (P28) are not criteria.
 
 Regions choose whether to move to Convergence or keep the Slack or Band setup they have. A region
 is more likely to move if Convergence does what its members already rely on. This checklist lists
@@ -72,8 +72,8 @@ feature. For every **Later** feature, whatever its priority, record any engine t
 
 ## The checklist
 
-Ids are permanent and never reused. P52 (import existing Slack history) was withdrawn on 2026-12-21:
-the user decided it is not a criterion, so do not score it.
+Ids are permanent and never reused. The user withdrew two on 2026-12-21, so do not
+score them: P28 (collect dues or payments) and P52 (import existing Slack history).
 
 ### Communication
 
@@ -117,7 +117,6 @@ the user decided it is not a criterion, so do not score it.
 | P25 | Sign-up sheets | Nice | Later | Undecided | Yes (links to Google Forms) | No | Yes |
 | P26 | Group to-do lists | Nice | Later | Not planned | No | No (Lists paid only) | Yes |
 | P27 | Group challenges | Nice | Later | Later (M5 challenge hubs) | Yes (Merkin, Yeti, MABA challenges) | No | Yes |
-| P28 | Collect dues or payments | Nice | Later | Not planned | No | No | Yes (Stripe payment posts) |
 
 ### Photos, files and calls
 
