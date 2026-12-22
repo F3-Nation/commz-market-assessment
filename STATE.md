@@ -18,7 +18,7 @@ Last updated: 2026-12-21
   added after round 1, so **no option has been checked against it yet**.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
-- **The user is still reviewing `parity.md`:** 56 features with proposed priorities and target
+- **The user is still reviewing `parity.md`:** 54 features with proposed priorities and target
   releases, for weighted criterion W1. Do not treat it as agreed until the user says it is final.
 
 ## Next step
@@ -76,4 +76,4 @@ None.
 - 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
 - 2026-12-21: The user required that one channel can hold all of F3's members. Added C17, tested at 30,000 active members (the user's choice), and cut four options on it.
 - 2026-12-21: The user approved round 1. Applied it to the master list.
-- 2026-12-21: The user moved message search to 1.0 as a hard requirement (C18; search built by F3 counts), set custom emoji to Later, and dropped Slack history import (P52) and collecting dues (P28). The rest of `parity.md` is still under review. No assessment work.
+- 2026-12-21: The user moved message search to 1.0 as a hard requirement (C18; search built by F3 counts), set custom emoji to Later, and dropped collecting dues (P28), no-code workflows (P43), AI summaries (P44) and Slack history import (P52). The rest of `parity.md` is still under review. No assessment work.
