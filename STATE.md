@@ -48,7 +48,9 @@ The plan (the later steps are not agreed yet) is:
 
 - Review the 13 data ownership (C14) flags listed in `rounds/02-fit/README.md`, including Stream Chat,
   CometChat and Sendbird, and decide whether C14 becomes a knockout.
-- Decide whether vendors may be contacted for written quotes (Sendbird, TalkJS, Mattermost, Rocket.Chat).
+- Vendor quotes: on 2026-12-21 the user asked for draft requests to Sendbird, TalkJS, Mattermost, Rocket.Chat,
+  Stream and CometChat. The drafts are with the user, outside this public repo. **Nothing has been sent;**
+  the user decides whether and how to send them.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -59,6 +61,10 @@ The plan (the later steps are not agreed yet) is:
 - Parity, cost, upkeep and data ownership are recorded for the 85 products left in round 2
   (`rounds/02-fit/scored-options.csv`). Work days are planning estimates for comparison, not a schedule.
 - Known gaps in the research are listed in `rounds/00-research/README.md`.
+
+- To check in round 3: CometChat's Advanced plan searches only the newest messages, up to 25 per monthly user
+  (50 on the plan above). At F3's size that is about 625,000 messages, or roughly two months.
+  Source: https://www.cometchat.com/pricing, read 2026-12-21.
 
 ## Late additions
 
@@ -92,3 +98,4 @@ None.
 - 2026-12-21: Scored the remaining products on 37 features, cut six more, and added cost, upkeep and data ownership. 85 products are ranked; awaiting the user's choice for round 3.
 - 2026-12-21: The user chose the suggested nine for round 3, with the reasonable Matrix servers compared as one entry. Recorded a decision and reason for every option; awaiting approval of the round.
 - 2026-12-21: The user approved round 2. Applied it to the master list.
+- 2026-12-21: Drafted vendor questions for the user to review. Nothing sent.
