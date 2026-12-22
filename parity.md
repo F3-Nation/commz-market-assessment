@@ -1,7 +1,8 @@
 # Slack and Band parity checklist
 
-**Status: priorities and target releases agreed by the user on 2026-12-21.** The regional advisory
-group has not reviewed them.
+**Status: priorities and target releases agreed by the user on 2026-12-21.** On 2026-12-22 the user added
+P59, which applies from round 3. The regional advisory group has not reviewed the
+list.
 
 Regions choose whether to move to Convergence or keep the Slack or Band setup they have. A region
 is more likely to move if Convergence does what its members already rely on. This checklist lists
@@ -97,13 +98,27 @@ not score them: P28 (collect dues or payments), P43 (no-code workflows), P44 (AI
 | P16 | Scheduled messages | Nice | Later | Not stated | Not visible | Yes | Unconfirmed |
 | P17 | Personal and channel reminders (`/remind`) | Nice | Later | Q and blast reminders planned (M3) | Not visible | Yes | Partial (event reminders) |
 | P18 | Full-text search of message history (hard requirement C18) | Must | 1.0 | Undecided | Not visible | Partial (last 90 days only) | Unconfirmed |
-| P19 | Notification settings per channel | Important | Later | Per type at M2; per channel at M5 | Not visible | Yes | Yes (per band) |
+| P19 | Notification settings per channel, chosen by the member | Important | Later | Per type at M2; per channel at M5 | Not visible | Yes | Yes (per band) |
 | P53 | More rich text: bulleted and numbered lists, block quotes | Important | 1.0 if possible | Undecided | Yes, in blasts | Yes | Unconfirmed |
 | P54 | Channels for an Area, Territory, Sector or the Nation | Must | 1.0 | Commz, M4 | Not visible | No (each region has its own workspace) | Unconfirmed |
 | P55 | App-wide notification choice: all messages, mentions including `@channel`, direct mentions only, or none | Must | 1.0 | Notification settings, M2 | Not visible | Not checked | Unconfirmed |
 | P56 | Animated GIFs play in the conversation | Important | 1.0 if possible | Not stated | Not visible | Not checked | Unconfirmed |
 | P57 | Code blocks and Markdown | Nice | Later | Undecided | Not visible | Not checked | Unconfirmed |
 | P58 | Interest channels tied to no org, and channels shared by several regions | Important | Later | Not stated | Not visible | No (each region has its own workspace) | Unconfirmed |
+| P59 | Default notifications set by F3 for each member: direct messages, direct mentions, and only the AOs they attend often (see "Notification defaults") | Must | 1.0 | Not stated | Not visible | Not checked | Not checked |
+
+#### Notification defaults
+
+Agreed by the user on 2026-12-22, from user feedback. It explains P59.
+
+- Members can talk across AOs, regions, Areas, Sectors, Territories and the Nation, but most do not want
+  alerts from all of them.
+- **By default a member gets alerts only for direct messages, direct mentions, and the AOs they attend often**
+  (usually one or two). Everything else stays quiet until they open it.
+- F3's systems set this for each member, for example from where the member has posted. So F3's server must be
+  able to turn alerts on for one channel and off for another, for each member, from 1.0.
+- **Members changing the setting for each channel themselves (P19) can come later,** at M5 or after, as the
+  Convergence plan already has it. In 1.0 they still have the app-wide choice (P55).
 
 ### Organizing and events
 

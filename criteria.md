@@ -2,7 +2,8 @@
 
 **Status: hard requirements agreed by the user on 2026-12-21.** They can be used to cut options,
 except C14, which is flagged for the user and never cut on. How the
-survivors are ranked was agreed the same day ("Round 2 rules").
+survivors are ranked was agreed the same day ("Round 2 rules"). The rules for the detailed look were agreed on
+2026-12-22 ("Round 3 rules").
 
 ## Scope: what this assessment chooses
 
@@ -276,6 +277,51 @@ Agreed by the user on 2026-12-21. Goal: narrow the 148 products and chat engines
 
 Building blocks and app frameworks stay in, unscored: they are judged as part of a build approach.
 
+## Round 3 rules
+
+Agreed by the user on 2026-12-22. Goal: narrow the nine entries left after round 2 to two or three finalists for
+F3 leadership.
+
+**What is looked at**
+
+1. Every entry gets the same write-up: features, cost, server upkeep, data ownership, support, and the risk of
+   the product shutting down. F3 building its own chat stays in as the comparison point.
+2. The work estimate covers everything F3 would build: missing features, the chat screens, connecting to F3's
+   systems, and setting up servers. Round 2 counted missing features only.
+3. Cost is shown for a 500-person pilot, 25,000 members and 30,000 members, with one-year and three-year totals.
+4. The four Matrix servers are compared first, and one is suggested to represent Matrix.
+5. Every entry is checked for sudden growth (W4) and for notification defaults (P59 in `parity.md`): whether F3's
+   server can set, for each member, which channels send alerts.
+
+**How options are cut**
+
+6. Cut only on proof: evidence, including a vendor's written answer, that an option fails a hard requirement.
+7. No answer is not a no. If a vendor has not replied two weeks after a follow-up, the option is on hold. It
+   cannot be a finalist until the answer arrives.
+8. The user decides on data ownership (C14) before finalists are picked, from a side-by-side view of the terms.
+
+**How finalists are picked**
+
+9. The user chooses from a side-by-side comparison, without scores or weights. The session recommends finalists
+   and explains why.
+10. Finalists are checked from documentation, published results and organizations already using them at a similar
+    size. For finalists F3 would run itself, the session may also try a small copy of the server on one computer,
+    with the user's OK. No app, phone alert or load test is needed in round 3. The recommendation says what is
+    still unproven, and those tests happen after leadership chooses, before regions move over.
+11. Anything that could cut an option or decide a finalist is confirmed at the source by a second reviewer.
+
+**Order of work:** Zulip, Discourse and Matrix first, because they do not depend on vendor replies.
+
+### Later input that did not reopen earlier rounds
+
+On 2026-12-22 the user passed on three suggestions from other users and agreed not to re-run round 1 or 2:
+
+| Suggestion | Decision | Why |
+|---|---|---|
+| Plan for sudden, dramatic growth | Added as W4 | A higher bar cannot bring back an option already cut |
+| Sensible notification defaults | P59 added as a Must for 1.0; members' own per-channel settings (P19) stay Later | All 12 products left have per-channel settings of some kind. Round 3 checks that F3's server can set them |
+| Consider projects idle for 12 to 18 months as a base to fork | C1 stays at 12 months | Only five options were in that range (LumenIM, Pager, Acter, OpenTeam, Triplit), and none is a strong base. F3's small team could not maintain a fork. Tuwunel and Zendrite, which others maintain, already carry on older projects |
+
 ## Weighted criteria (used to rank the survivors)
 
 Ids are permanent, like the C ids. The user agreed on 2026-12-21 to rank without weights.
@@ -285,6 +331,7 @@ Ids are permanent, like the C ids. The user agreed on 2026-12-21 to rank without
 | W1 | **Slack and Band parity.** How much of what regions rely on today the engine provides, and how much F3 would have to build. | Score every feature in `parity.md` with a priority of Must or Important: E (engine provides it), B (building blocks), F (F3 builds it), X (not possible). Rank by the total work F3 would have to do for 1.0. An X on a Must feature is a cut (C20). Record F3's build effort for B and F; it also feeds cost. Features planned elsewhere in Convergence do not count. | none; sets the ranking | yes, 2026-12-21 |
 | W2 | **Cost.** Purchase price plus every ongoing cost. | Fill in the cost table in `assessments/README.md`. **For the user to review; do not cut or score an option on cost until they have.** | none; shown only | yes, 2026-12-21 |
 | W3 | **Effort to run.** People's time to set up and maintain the engine. | Fill in the effort table in `assessments/README.md`. **For the user to review; do not cut or score an option on effort until they have.** | none; shown only | yes, 2026-12-21 |
+| W4 | **Room for sudden growth.** Whether the engine could take F3 doubling in a few months, for example after a social media moment: 60,000 monthly active members with 8,000 connected at once (twice the planning figures). | Engines F3 runs: can servers be added, how quickly, and with what downtime. Vendor engines: hard limits, what happens on passing them, and the price at that size. **Compare options on it; do not cut on it.** | none; shown only | yes, 2026-12-22 |
 
 Other points worth noting for finalists, from the Convergence plan and the Slackbot (not scored):
 
