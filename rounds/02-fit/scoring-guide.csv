@@ -1,0 +1,38 @@
+id,counts_for,effort_if_B,effort_if_F,E_means
+P1,1.0,S,L,Group channels with stored history
+P2,1.0,M,L,Replies grouped under a parent message on the server
+P3,1.0,S,M,One-to-one conversations
+P4,1.0,S,M,Private conversations of three or more people
+P5,1.0,S,M,Several different emoji per message with who reacted
+P7,1.0,S,M,The server knows who was mentioned (for unread counts or push)
+P8,1.0,S,M,An alert-everyone mention plus a permission for who may use it
+P12,1.0,S,M,Authors can edit and delete their own messages
+P13,1.0,S,M,"Bold, italic, underline, links and emoji are stored and returned"
+P18,1.0,M,L,Message search across a member's channels and direct messages
+P20,1.0,M,L,Server-posted messages with structured data and buttons that call F3's server
+P29,1.0,S,M,Image upload and storage with previews
+P35,1.0,S,M,Channel-level or org-level roles F3 can assign through the API
+P36,1.0,S,M,Join requests or approval plus removing a member from everything
+P38,1.0,S,M,Admins can edit or delete any message through the API
+P39,1.0,S,M,Members can report a message into a queue or webhook
+P40,1.0,M,M,A member can block another and the server enforces it
+P41,1.0,S,S,User profiles with name and avatar that can be listed or searched
+P45,1.0,S,M,Invite links or codes that add someone to a channel
+P46,1.0,S,M,"Public, private and invite-only channels"
+P51,1.0,M,L,Maintained client SDKs or a documented protocol for both React Native and web
+P54,1.0,S,L,Channels at any org level with members from many regions
+P55,1.0,M,L,"Per-member choice of all, mentions, direct mentions or none, enforced for push"
+P37,1.0,S,M,Read-only or restricted-posting channels
+P47,1.0,S,M,People who have not joined can read chosen content
+P48,1.0,S,M,One account in channels of several regions
+P49,1.0,M,L,History kept without a time limit on a plan or setting F3 could use
+P11,1.0 if possible,S,M,Pinned messages in a channel
+P32,1.0 if possible,S,M,Video upload with playback
+P53,1.0 if possible,S,M,Lists and block quotes are stored and returned
+P56,1.0 if possible,S,M,Animated GIF messages
+P6,Later,S,M,Custom emoji an admin can add
+P10,Later,M,M,Who has read a given message
+P15,Later,S,M,Links to a message or forwarding
+P19,Later,S,M,Mute or notification level per channel
+P24,Later,M,M,Polls
+P58,Later,S,M,Channels not tied to any one group
