@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MASTER = ROOT / "data" / "options.csv"
 ROUNDS = ROOT / "rounds"
 DOCS = ROOT / "docs"
+ASSESSMENTS = ROOT / "assessments"
 SITE = ROOT / "scripts" / "site"  # hand-written page furniture, copied into docs/ by build
 
 MASTER_FIELDS = ["id", "name", "url", "track", "category", "link_check", "note",
@@ -358,6 +359,12 @@ def cmd_build():
                               (" (link not confirmed)" if r["link_check"] == "not-confirmed" else "")] for r in crow])
     (DOCS / "rounds" / "00-research.md").write_text(page, encoding="utf-8")
 
+    # Detailed write-ups. Skips the instructions and any file starting with "_".
+    (DOCS / "assessments").mkdir(exist_ok=True)
+    for p in sorted(ASSESSMENTS.glob("*.md")):
+        if p.name != "README.md" and not p.name.startswith("_"):
+            (DOCS / "assessments" / p.name).write_text(GENERATED + p.read_text(encoding="utf-8"), encoding="utf-8")
+
     # Later rounds
     funnel = [["[0. Research](rounds/00-research.md)", "complete", str(len(snap)),
                str(sum(1 for r in snap if r["status"] == "eliminated")),
@@ -367,7 +374,9 @@ def cmd_build():
         kept = [x for x in results if x["decision"] in {"keep", "shortlist", "recommend"}]
         unverified = sum(1 for x in kept if x["reason"].lower().startswith("could not verify"))
         cut = [x for x in results if x["decision"] == "cut"]
-        page = GENERATED + (path / "README.md").read_text(encoding="utf-8") + "\n## Results\n\n"
+        # A round's page sits one folder higher on the site than its README does in the repo.
+        readme = (path / "README.md").read_text(encoding="utf-8").replace("](../../assessments/", "](../assessments/")
+        page = GENERATED + readme + "\n## Results\n\n"
         page += table(["Entered", "Cut", "Kept", "Kept because it could not be verified", "Undecided"],
                       [[str(len(results)), str(len(cut)), str(len(kept)), str(unverified), str(r["undecided"])]])
         if cut:
