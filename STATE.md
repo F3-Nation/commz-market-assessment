@@ -13,23 +13,25 @@ Last updated: 2026-12-21
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- **The hard requirements are agreed (2026-12-21):** C1 to C17 in `criteria.md`, with C2 and C6
-  withdrawn. C14 (data ownership) is flagged for the user, never cut on.
+- **The hard requirements are agreed (2026-12-21):** C1 to C20 in `criteria.md`, with C2 and C6
+  withdrawn. C14 (data ownership) is flagged for the user, never cut on. C18 (message search) was
+  added after round 1, so **no option has been checked against it yet**. C19 and C20 are the agreed round 2
+  cutoffs.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
-- `parity.md` (draft) lists 58 features with draft priorities and target releases, for weighted
-  criterion W1. The user is reviewing the priorities. Round 2 needs them.
+- **The parity list is agreed (2026-12-21):** `parity.md` has 54 features with priorities and target
+  releases, for weighted criterion W1.
 
 ## Next step
 
-Get the user's review of the draft priorities and target releases in `parity.md`, then agree round 2's
-weights and cutoff with them before creating the round. Start from "Notes for the next round" in
-`rounds/01-hard-requirements/README.md`.
+Create round 2 (`python3 scripts/assess.py new-round fit`) on a new branch and follow "Round 2 rules" in
+`criteria.md`, which the user agreed on 2026-12-21. Its first check is C18
+(message search) on all 148 products and chat engines; score only those that pass. Start from "Notes
+for the next round" in `rounds/01-hard-requirements/README.md`.
 
-The suggested plan (not yet agreed with the user) is:
+The plan (round 2 is agreed; the later steps are not yet) is:
 
-1. **Round 2, fit.** Score the survivors on parity (W1) and record cost (W2) and effort to run
-   (W3) for the user to review; cut the weak ones.
+1. **Round 2, fit.** Narrow the 148 to about 8 to 12, following the agreed rules.
 2. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
    at F3's scale, and pick the short list for leadership.
 3. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
@@ -74,3 +76,5 @@ None.
 - 2026-12-21: Assessed all 838 options for round 1 in two passes plus a blind sample. Awaiting approval.
 - 2026-12-21: The user required that one channel can hold all of F3's members. Added C17, tested at 30,000 active members (the user's choice), and cut four options on it.
 - 2026-12-21: The user approved round 1. Applied it to the master list.
+- 2026-12-21: The user moved message search to 1.0 as a hard requirement (C18; search built by F3 counts), set custom emoji to Later, and dropped collecting dues (P28), no-code workflows (P43), AI summaries (P44) and Slack history import (P52). They then agreed the rest of `parity.md`. No assessment work.
+- 2026-12-21: The user agreed the round 2 rules, recorded in `criteria.md` with C19 and C20. Round 2 not created yet.
