@@ -71,6 +71,9 @@ The plan is:
   (50 on the plan above). At F3's size that is about 625,000 messages, or roughly two months.
   Source: https://www.cometchat.com/pricing, read 2026-12-21.
 
+- Full message history (P49) is a Must for 1.0 (user, 2026-12-22; pull request 10). Once that is merged, merge `main` into
+  this branch. Every write-up shows the cost of keeping all history. CometChat and Sendbird list only 6 months; the
+  vendor questions already ask both for a price. Matrix and Zulip keep it with no limit on F3's own servers.
 - To check in round 3: whether F3's server can set, for each member, which channels send alerts (P59). All 12
   products left have per-channel settings, but whether F3's server can set them is not confirmed.
 
@@ -114,3 +117,4 @@ None.
 - 2026-12-22: Created round 3 with its rules, work guide and write-up template. Started Zulip, Discourse and Matrix.
 - 2026-12-22: Wrote the detailed looks at Zulip, Matrix (Synapse suggested) and Discourse, with a side-by-side table. Asked the user whether Discourse meets C7.
 - 2026-12-22: The user pointed out that Discourse's forum API is documented. C7 is no longer used against Discourse. The user chose not to make it a finalist.
+- 2026-12-22: The user raised full message history (P49) from Important to Must, in its own pull request (10).
