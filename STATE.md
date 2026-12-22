@@ -10,12 +10,15 @@ Last updated: 2026-12-21
 - **Round 1 (hard requirements) is complete.** The user approved it on 2026-12-21, including the six
   rule readings in its `README.md`. 496 options cut, 342 kept: 148 products and chat engines, and
   194 building blocks and app frameworks. Applied to `data/options.csv`.
+- **Round 2 (fit) is complete.** The user approved it on 2026-12-21. 126 options cut, 216 kept: 12 products
+  (22 listings, because some are listed more than once) and 194 building blocks and app frameworks. Applied
+  to `data/options.csv`.
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
 - **The hard requirements are agreed (2026-12-21):** C1 to C20 in `criteria.md`, with C2 and C6
   withdrawn. C14 (data ownership) is flagged for the user, never cut on. C18 (message search) was
-  added after round 1, so **no option has been checked against it yet**. C19 and C20 are the agreed round 2
+  added after round 1 and checked in round 2, step 1. C19 and C20 are the agreed round 2
   cutoffs.
 - The Facts are filled in. There is no budget ceiling, volunteer-time limit or deadline: the user
   reviews each option's cost (W2) and effort to run (W3) instead.
@@ -24,22 +27,30 @@ Last updated: 2026-12-21
 
 ## Next step
 
-Create round 2 (`python3 scripts/assess.py new-round fit`) on a new branch and follow "Round 2 rules" in
-`criteria.md`, which the user agreed on 2026-12-21. Its first check is C18
-(message search) on all 148 products and chat engines; score only those that pass. Start from "Notes
-for the next round" in `rounds/01-hard-requirements/README.md`.
+**Agree with the user how round 3 (deep assessment) will work, before creating it.** Settle what each
+write-up must answer, whether vendors may be contacted for quotes, whether to run load tests, and how
+the short list for leadership will be picked. Then run `python3 scripts/assess.py new-round <slug>` on a new
+branch from the latest `main`.
 
-The plan (round 2 is agreed; the later steps are not yet) is:
+Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
+Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
+chat (`assessments/build-f3-native.md`) is the comparison point. What round 3 must settle for each is in
+`rounds/02-fit/README.md`, "Step 3".
 
-1. **Round 2, fit.** Narrow the 148 to about 8 to 12, following the agreed rules.
+The plan (the later steps are not agreed yet) is:
+
+1. **Round 2, fit.** Done.
 2. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
    at F3's scale, and pick the short list for leadership.
 3. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
 
 ## Open questions for the user
 
-- Review the data ownership (C14) flags on Stream Chat and CometChat, and decide whether C14 becomes
-  a knockout.
+- Review the 13 data ownership (C14) flags listed in `rounds/02-fit/README.md`, including Stream Chat,
+  CometChat and Sendbird, and decide whether C14 becomes a knockout.
+- Vendor quotes: on 2026-12-21 the user asked for draft requests to Sendbird, TalkJS, Mattermost, Rocket.Chat,
+  Stream and CometChat. The drafts are with the user, outside this public repo. **Nothing has been sent;**
+  the user decides whether and how to send them.
 - Some options appear twice because they belong to two tracks (for example Signal is listed as
   a consumer messenger and as open source). Each has its own id. Decide whether to merge them.
 
@@ -47,8 +58,13 @@ The plan (round 2 is agreed; the later steps are not yet) is:
 
 - 31 options have `link_check` set to `not-confirmed`: the link did not load on 2026-12-19 or
   no official site was found. Confirm these before relying on them.
-- Options have been checked against the hard requirements only, not yet for parity, cost or effort.
+- Parity, cost, upkeep and data ownership are recorded for the 85 products left in round 2
+  (`rounds/02-fit/scored-options.csv`). Work days are planning estimates for comparison, not a schedule.
 - Known gaps in the research are listed in `rounds/00-research/README.md`.
+
+- To check in round 3: CometChat's Advanced plan searches only the newest messages, up to 25 per monthly user
+  (50 on the plan above). At F3's size that is about 625,000 messages, or roughly two months.
+  Source: https://www.cometchat.com/pricing, read 2026-12-21.
 
 ## Late additions
 
@@ -78,3 +94,8 @@ None.
 - 2026-12-21: The user approved round 1. Applied it to the master list.
 - 2026-12-21: The user moved message search to 1.0 as a hard requirement (C18; search built by F3 counts), set custom emoji to Later, and dropped collecting dues (P28), no-code workflows (P43), AI summaries (P44) and Slack history import (P52). They then agreed the rest of `parity.md`. No assessment work.
 - 2026-12-21: The user agreed the round 2 rules, recorded in `criteria.md` with C19 and C20. Round 2 not created yet.
+- 2026-12-21: Created round 2 and finished step 1. Message search cut nothing; the second look cut 38 of 49 unverified options.
+- 2026-12-21: Scored the remaining products on 37 features, cut six more, and added cost, upkeep and data ownership. 85 products are ranked; awaiting the user's choice for round 3.
+- 2026-12-21: The user chose the suggested nine for round 3, with the reasonable Matrix servers compared as one entry. Recorded a decision and reason for every option; awaiting approval of the round.
+- 2026-12-21: The user approved round 2. Applied it to the master list.
+- 2026-12-21: Drafted vendor questions for the user to review. Nothing sent.
