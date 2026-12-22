@@ -291,7 +291,9 @@ F3 leadership.
 3. Cost is shown for a 500-person pilot, 25,000 members and 30,000 members, with one-year and three-year totals.
 4. The four Matrix servers are compared first, and one is suggested to represent Matrix.
 5. Every entry is checked for sudden growth (W4) and for notification defaults (P59 in `parity.md`): whether F3's
-   server can set, for each member, which channels send alerts.
+   server can set, for each member, which channels send alerts. Every write-up also shows what it costs to keep
+   all message history with no time limit (P49). A paid add-on is acceptable. If an engine cannot do it at any
+   price, the estimate includes F3 storing and showing older messages itself.
 
 **How options are cut**
 
@@ -321,6 +323,10 @@ On 2026-12-22 the user passed on three suggestions from other users and agreed n
 | Plan for sudden, dramatic growth | Added as W4 | A higher bar cannot bring back an option already cut |
 | Sensible notification defaults | P59 added as a Must for 1.0; members' own per-channel settings (P19) stay Later | All 12 products left have per-channel settings of some kind. Round 3 checks that F3's server can set them |
 | Consider projects idle for 12 to 18 months as a base to fork | C1 stays at 12 months | Only five options were in that range (LumenIM, Pager, Acter, OpenTeam, Triplit), and none is a strong base. F3's small team could not maintain a fork. Tuwunel and Zendrite, which others maintain, already carry on older projects |
+
+Later that day the user raised P49 (message history kept with no time limit) from Important to Must. It is not a
+hard requirement, so it never cuts an option by itself. No earlier round is affected: round 2 counted Must and
+Important features the same way.
 
 ## Weighted criteria (used to rank the survivors)
 
