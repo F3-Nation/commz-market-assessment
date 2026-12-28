@@ -6,7 +6,8 @@ Approved by: (name and date, filled in when the user approves)
 
 ## Goal
 
-Narrow the nine entries left after round 2 to two or three finalists for F3 leadership.
+Narrow the nine entries left after round 2 to finalists that show F3 leadership each way of running chat (rule 12). With
+F3 building its own, that is three or four finalists.
 
 ## Options entering this round
 
@@ -15,11 +16,13 @@ Narrow the nine entries left after round 2 to two or three finalists for F3 lead
 - **Nine entries, 12 products (22 listings):** Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost,
   Rocket.Chat, Zulip, Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry).
 - **194 building blocks and app frameworks.** They stay in, unscored, because they only matter if F3 builds its own
-  chat. That approach (`assessments/build-f3-native.md`) is the comparison point.
+  chat. That approach (`assessments/build-f3-native.md`) is always a finalist (rule 12).
 
 ## Cutoff criteria
 
 Agreed by the user on 2026-12-22 ("Round 3 rules" in `criteria.md`), before any entry was assessed.
+Rule 12 (one finalist of each kind) was added on 2026-12-28, after Zulip, Discourse and Matrix were written up. It cuts
+nothing by itself.
 
 | Id | Criterion | An option is cut when |
 |---|---|---|
@@ -41,6 +44,15 @@ Cost (W2), effort to run (W3) and room for sudden growth (W4) are compared. They
    answer arrives.
 6. No app, phone alert or load test is part of this round. Each write-up says what is still unproven.
 
+7. The finalists must include one of each kind (rule 12). One vendor can fill the first two.
+
+| Kind | Entries that could fill it | Status |
+|---|---|---|
+| 1. Pure SaaS | Stream Chat, Sendbird Chat, CometChat, TalkJS | Waiting on vendors |
+| 2. SaaS with a self-hosted option | CometChat, TalkJS, Mattermost, Rocket.Chat | Waiting on vendors |
+| 3. Self-hosted open source | Matrix, Zulip | Both written |
+| 4. Build our own | F3's own build | Written |
+
 ## Results summary
 
 In progress.
@@ -50,6 +62,7 @@ In progress.
 | Zulip | [Written](../../assessments/zulip.md) | No |
 | Discourse | [Written](../../assessments/discourse.md). Not a finalist. | No |
 | Matrix (Synapse suggested) | [Written](../../assessments/matrix.md) | No |
+| F3 builds its own | [Written](../../assessments/build-f3-native.md). Always a finalist. | No |
 | Stream Chat | Not started | Yes |
 | CometChat | Not started | Yes |
 | Sendbird Chat | Not started | Yes |
@@ -61,17 +74,17 @@ In progress.
 
 Work days and costs are planning estimates for comparing options. Nothing was installed or tested.
 
-| Question | Matrix (Synapse) | Zulip | Discourse |
-|---|---|---|---|
-| Work before 1.0 (days) | 183, or 243 if the phone library fails | 273 | 282 |
-| Of that, chat screens (days) | 120, or 180 | 180 | 180 |
-| Hosting a year at 25,000 members | About $17,700, including a standby database | About $13,000, no standby | About $11,900, including a standby database |
-| Upkeep | High | Medium | Medium to high |
-| F3's server can set each member's alerts (P59) | Yes, from the code | Yes | Yes |
-| F3 holds all its data (C14) | Yes | Yes | Yes |
-| Evidence for 30,000 members in one channel | Not found. A test with 5,000 took half a second a message. | Not found. The project's own figure suggests about 15 seconds a message. | Not found |
-| Hard requirement in doubt | None proven | None proven; C10, C11, C12 and C17 are weak | None proven; the chat calls are not documented (C7), though the forum's are |
-| Biggest risk | The React Native library, and a maker that steers organizations to a paid version | Slow posts in a channel holding everyone, and phone alerts through an unofficial route | An internal chat API that can change without notice |
+| Question | Matrix (Synapse) | Zulip | Discourse | F3 builds its own |
+|---|---|---|---|---|
+| Work before 1.0 (days) | 183, or 243 if the phone library fails | 273 | 282 | 510 to 810 |
+| Of that, chat screens (days) | 120, or 180 | 180 | 180 | 180 |
+| Hosting a year at 25,000 members | About $17,700, including a standby database | About $13,000, no standby | About $11,900, including a standby database | About $11,100, including a standby database |
+| Upkeep | High | Medium | Medium to high | High |
+| F3's server can set each member's alerts (P59) | Yes, from the code | Yes | Yes | Yes |
+| F3 holds all its data (C14) | Yes | Yes | Yes | Yes |
+| Evidence for 30,000 members in one channel | Not found. A test with 5,000 took half a second a message. | Not found. The project's own figure suggests about 15 seconds a message. | Not found | None. It does not exist yet. |
+| Hard requirement in doubt | None proven | None proven; C10, C11, C12 and C17 are weak | None proven; the chat calls are not documented (C7), though the forum's are | None, if F3 builds it all |
+| Biggest risk | The React Native library, and a maker that steers organizations to a paid version | Slow posts in a channel holding everyone, and phone alerts through an unofficial route | An internal chat API that can change without notice | The most work, and it relies on a few volunteers staying |
 
 The hosting figures come from different cloud price lists and server choices, so small differences mean little.
 
@@ -90,6 +103,12 @@ documented. Its forum API [is](https://docs.discourse.org/), but a forum is a po
   environments" on Element's pricing page; the 5,000-member timing.
 - **Discourse:** no chat calls in the published API; the staff statements above; "not designed to handle thousands of
   categories"; the alert settings call.
+
+### Facts checked a second time (2026-12-28)
+
+- **F3 builds its own:** F3's code has no chat, live updates or phone alerts today; the Pusher, Ably, Expo, Google and Redis
+  figures; the state of the two open source screen kits. A second reviewer also sized the features separately, which raised our
+  estimate from 462 to 510 days.
 
 ## Notes for the next round
 

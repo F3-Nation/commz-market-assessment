@@ -35,7 +35,8 @@ Last updated: 2026-12-28
 **Finish the round 3 write-ups.** `rounds/03-finalists/README.md` shows which entries are done. Write each one from
 `assessments/_template.md`, estimate work from `rounds/03-finalists/work-guide.csv`, and have a second reviewer
 check the key facts. Zulip, Discourse and Matrix are written. The user decided on 2026-12-22 that Discourse
-will not be a finalist, for fit and work (W1), not for a failed requirement. The other six wait for vendor replies, which the user passes on.
+will not be a finalist, for fit and work (W1), not for a failed requirement. F3 building its own is also
+written (2026-12-28): 510 to 810 days. The other six wait for vendor replies, which the user passes on.
 
 Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
 Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
@@ -119,3 +120,4 @@ None.
 - 2026-12-22: The user pointed out that Discourse's forum API is documented. C7 is no longer used against Discourse. The user chose not to make it a finalist.
 - 2026-12-22: The user raised full message history (P49) from Important to Must, in its own pull request (10).
 - 2026-12-28: The user added round 3 rule 12: the finalists must include a pure SaaS, a SaaS with a self-hosted option, a self-hosted open source option, and F3 building its own. One vendor can fill the first two.
+- 2026-12-28: Rewrote F3 building its own as a full round 3 write-up (510 to 810 days, about $11,100 a year), with a second reviewer's separate estimate. Added rule 12 to the round page.
