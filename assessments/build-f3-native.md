@@ -167,6 +167,8 @@ size. The parts look able to do it:
   used the library inside Centrifugo, in ideal conditions, so it shows headroom, not proof.
 - **Messages:** F3's estimate is 10,000 to 20,000 messages a day, which is small for a Postgres database.
 - **Search:** Postgres has [built-in text search](https://www.postgresql.org/docs/current/textsearch-indexes.html) with indexes made for it.
+  F3 would have about 18 to 36 million messages after five years, and speed at that size is untested. F3 could keep it fast by
+  searching a member's own channels and recent messages first, and add a small search server later if needed.
 - **Phone alerts:** Expo's service sends [up to 600 a second](https://docs.expo.dev/push-notifications/sending-notifications/), so alerting all 30,000 takes about 50 seconds. Google's
   own service allows [600,000 a minute](https://firebase.google.com/docs/cloud-messaging/throttling-and-quotas). P59 means most messages alert far fewer people.
 

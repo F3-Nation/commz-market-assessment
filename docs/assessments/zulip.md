@@ -242,6 +242,7 @@ On Zulip Cloud, a full export including direct messages needs [a paid plan and a
 - F3's own alert relay with F3's own app.
 - Attaching data to messages through the experimental route.
 - Zulip in a current Expo app.
+- Search speed after several years of messages (18 to 36 million after five years). It needs no separate search server.
 
 **Hard requirements to watch.** No proof was found that Zulip fails one. Four are weak:
 

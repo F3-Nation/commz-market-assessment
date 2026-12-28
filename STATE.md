@@ -121,3 +121,4 @@ None.
 - 2026-12-22: The user raised full message history (P49) from Important to Must, in its own pull request (10).
 - 2026-12-28: The user added round 3 rule 12: the finalists must include a pure SaaS, a SaaS with a self-hosted option, a self-hosted open source option, and F3 building its own. One vendor can fill the first two.
 - 2026-12-28: Rewrote F3 building its own as a full round 3 write-up (510 to 810 days, about $11,100 a year), with a second reviewer's separate estimate. Added rule 12 to the round page.
+- 2026-12-28: Checked message search for every entry (round 3 page, "Message search"). Mattermost probably needs a separate search server. Rocket.Chat can search several rooms, but only with a beta setting. All entries can search more than one channel.

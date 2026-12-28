@@ -302,6 +302,7 @@ Typing notices and read marks would add to F3's figure.
 - The React Native library on a current version of Expo.
 - F3 volunteers running a multi-part server at 5:30 AM.
 - The server size used in the cost estimate.
+- Search speed after several years of messages (18 to 36 million after five years). It needs no separate search server.
 
 No proof was found that Matrix **fails** a hard requirement.
 

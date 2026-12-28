@@ -88,6 +88,32 @@ Work days and costs are planning estimates for comparing options. Nothing was in
 
 The hosting figures come from different cloud price lists and server choices, so small differences mean little.
 
+### Message search
+
+Checked on 2026-12-28 from documentation and source code. Nothing was tested. F3 expects 10,000 to 20,000 messages a day, so
+about 4 to 7 million a year, or 18 to 36 million after five years with nothing deleted.
+
+| Entry | Searches several channels at once? | Separate search server at F3's size? |
+|---|---|---|
+| Matrix (Synapse) | Yes, the rooms a member is in | No. It uses [its database's own search](https://github.com/element-hq/synapse/blob/HEAD/synapse/storage/databases/main/search.py). |
+| Zulip | Yes | No. It uses [its database's own search](https://zulip.readthedocs.io/en/latest/subsystems/full-text-search.html). |
+| Discourse | Yes, every channel a member can see | Not checked |
+| F3 builds its own | Yes, if F3 builds it that way | Not at the start |
+| Mattermost | [Yes, one team or all teams](https://raw.githubusercontent.com/mattermost/mattermost/HEAD/api/v4/source/posts.yaml) | **Probably yes.** It [recommends Elasticsearch or OpenSearch](https://docs.mattermost.com/administration-guide/scale/enterprise-search.html) above 2.5 million posts. F3 would pass that in about 4 to 8 months. |
+| Rocket.Chat | Yes, with a setting that is [off by default and in beta](https://docs.rocket.chat/docs/configure-message-search). It covers every room the member is in. | None offered. It uses its database's own search. |
+| Stream Chat | [Yes, up to 500 channels a search](https://getstream.io/chat/docs/react/search/) | No, the vendor runs it |
+| Sendbird Chat | [Yes, up to 100 channels a search](https://docs.sendbird.com/docs/chat/platform-api/v3/message/message-search/search-messages) | No, the vendor runs it |
+| CometChat | Yes, but on the Advanced plan only [the newest messages](https://www.cometchat.com/pricing), about two months at F3's size | No, the vendor runs it |
+| TalkJS | [Yes, on the Growth plan or higher](https://talkjs.com/docs/features/conversations/search.md) | No, the vendor runs it |
+
+- **Mattermost's write-up must include a search server** in its cost and upkeep.
+- **Rocket.Chat's wide search has limits.** Its [settings](https://github.com/RocketChat/Rocket.Chat/blob/HEAD/apps/meteor/server/lib/search/provider/DefaultProvider.ts) warn that it could slow the server. Its documented web call
+  still [searches one room at a time](https://developer.rocket.chat/apidocs/search-message.md), so F3's app would have to use an older kind of call. Its write-up must settle whether
+  that is supported.
+- **Search speed is unproven for every option F3 would run.** Mattermost says its database search slows at about 2 to 2.5 million
+  posts. No published figures were found for Zulip, Matrix or Rocket.Chat at 18 million or more. The tests after leadership chooses
+  should load about five years of made-up messages and time typical searches.
+
 ### Decisions so far
 
 **Discourse will not be a finalist** (user, 2026-12-22). The reason is fit and work, not a failed hard requirement: it needs
