@@ -279,13 +279,15 @@ Building blocks and app frameworks stay in, unscored: they are judged as part of
 
 ## Round 3 rules
 
-Agreed by the user on 2026-12-22. Goal: narrow the nine entries left after round 2 to two or three finalists for
-F3 leadership.
+Agreed by the user on 2026-12-22. Rule 12 was added on 2026-12-28. Goal: narrow the nine entries left after round 2
+to finalists that show F3 leadership each way of running chat (rule 12). With F3 building its own, that is three or
+four finalists.
 
 **What is looked at**
 
 1. Every entry gets the same write-up: features, cost, server upkeep, data ownership, support, and the risk of
-   the product shutting down. F3 building its own chat stays in as the comparison point.
+   the product shutting down. F3 building its own chat gets the same write-up and is always a
+   finalist (rule 12).
 2. The work estimate covers everything F3 would build: missing features, the chat screens, connecting to F3's
    systems, and setting up servers. Round 2 counted missing features only.
 3. Cost is shown for a 500-person pilot, 25,000 members and 30,000 members, with one-year and three-year totals.
@@ -311,6 +313,21 @@ F3 leadership.
     with the user's OK. No app, phone alert or load test is needed in round 3. The recommendation says what is
     still unproven, and those tests happen after leadership chooses, before regions move over.
 11. Anything that could cut an option or decide a finalist is confirmed at the source by a second reviewer.
+12. The finalists must include one of each kind below, so leadership can weigh speed against depending on a vendor:
+
+    | Kind | What it means | Entries that could fill it |
+    |---|---|---|
+    | 1. Pure SaaS | The vendor runs the servers | Stream Chat, Sendbird Chat, CometChat, TalkJS |
+    | 2. SaaS with a self-hosted option | A vendor's paid product that F3 can run on its own servers | CometChat, TalkJS, Mattermost, Rocket.Chat |
+    | 3. Self-hosted open source | F3 runs it, with no license fee | Matrix, Zulip |
+    | 4. Build our own | F3 writes and runs its own chat | F3's own build |
+
+    - One vendor can fill both 1 and 2 if it offers both. Its write-up then shows cost, work and upkeep for each.
+    - Kind 2 is compared as F3 would run it: on F3's servers, with the paid license.
+    - Work for building our own is estimated again with the round 3 method, so it can be compared with the others.
+      Round 2's figure of about 750 days used a different method.
+    - If nothing suitable is left for a kind, for example because vendors have not replied (rule 7), the session
+      tells the user, who decides what to do. A weak option is not added just to fill the place.
 
 **Order of work:** Zulip, Discourse and Matrix first, because they do not depend on vendor replies.
 

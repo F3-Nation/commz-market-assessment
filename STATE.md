@@ -1,6 +1,6 @@
 # Current state
 
-Last updated: 2026-12-22
+Last updated: 2026-12-28
 
 ## Where things stand
 
@@ -39,14 +39,15 @@ will not be a finalist, for fit and work (W1), not for a failed requirement. The
 
 Round 3 has nine entries: Stream Chat, CometChat, Sendbird Chat, TalkJS, Mattermost, Rocket.Chat, Zulip,
 Discourse, and Matrix (Synapse, Tuwunel, Continuwuity and Zendrite compared as one entry). F3 building its own
-chat (`assessments/build-f3-native.md`) is the comparison point. What round 3 must settle for each is in
+chat (`assessments/build-f3-native.md`) is always a finalist (rule 12). What round 3 must settle for each is in
 `rounds/02-fit/README.md`, "Step 3".
 
 The plan is:
 
 1. **Round 2, fit.** Done.
 2. **Round 3, deep assessment.** Write `assessments/<id>.md` for each survivor, including cost
-   at F3's scale, and pick two or three finalists for leadership.
+   at F3's scale, and pick finalists of each kind in round 3 rule 12
+   (`criteria.md`) for leadership.
 3. **Recommendation.** One recommended option plus a runner-up, presented to leadership.
 
 ## Open questions for the user
@@ -117,3 +118,4 @@ None.
 - 2026-12-22: Wrote the detailed looks at Zulip, Matrix (Synapse suggested) and Discourse, with a side-by-side table. Asked the user whether Discourse meets C7.
 - 2026-12-22: The user pointed out that Discourse's forum API is documented. C7 is no longer used against Discourse. The user chose not to make it a finalist.
 - 2026-12-22: The user raised full message history (P49) from Important to Must, in its own pull request (10).
+- 2026-12-28: The user added round 3 rule 12: the finalists must include a pure SaaS, a SaaS with a self-hosted option, a self-hosted open source option, and F3 building its own. One vendor can fill the first two.
