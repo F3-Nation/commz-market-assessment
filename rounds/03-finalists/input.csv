@@ -1,0 +1,217 @@
+id,name,track,category,url
+mattermost,Mattermost,open-source,Team chat (Slack-style),https://mattermost.com
+rocket-chat,Rocket.Chat,open-source,Team chat (Slack-style),https://www.rocket.chat
+zulip,Zulip,open-source,Team chat (Slack-style),https://zulip.com
+matrix,Matrix,open-source,Matrix ecosystem,https://matrix.org
+element,Element,open-source,Matrix ecosystem,https://element.io
+element-server-suite-community,Element Server Suite Community,open-source,Matrix ecosystem,https://github.com/element-hq/ess-helm
+synapse,Synapse,open-source,Matrix ecosystem,https://github.com/element-hq/synapse
+tuwunel,Tuwunel,open-source,Matrix ecosystem,https://tuwunel.chat
+continuwuity,Continuwuity,open-source,Matrix ecosystem,https://continuwuity.org
+zendrite,Zendrite,open-source,Matrix ecosystem,https://codefloe.com/pat-s/zendrite
+discourse,Discourse,open-source,Community and forum platforms,https://www.discourse.org
+stream-chat,Stream Chat,build,Commercial chat SDKs and APIs,https://getstream.io/chat/
+sendbird-chat,Sendbird Chat,build,Commercial chat SDKs and APIs,https://sendbird.com/products/chat
+cometchat,CometChat,build,Commercial chat SDKs and APIs,https://www.cometchat.com
+talkjs,TalkJS,build,Commercial chat SDKs and APIs,https://talkjs.com
+rocket-chat-embedded,Rocket.Chat embedded,build,Commercial chat SDKs and APIs,https://www.rocket.chat
+matrix-js-sdk,matrix-js-sdk,build,"Open source backends, SDKs and UI kits",https://github.com/matrix-org/matrix-js-sdk
+matrix-rust-sdk,matrix-rust-sdk,build,"Open source backends, SDKs and UI kits",https://github.com/matrix-org/matrix-rust-sdk
+matrix-nio,matrix-nio,build,"Open source backends, SDKs and UI kits",https://github.com/poljar/matrix-nio
+trixnity,Trixnity,build,"Open source backends, SDKs and UI kits",https://trixnity.gitlab.io/trixnity/
+xmpp-js,xmpp.js,build,"Open source backends, SDKs and UI kits",https://github.com/xmppjs/xmpp.js
+smack,Smack,build,"Open source backends, SDKs and UI kits",https://github.com/igniterealtime/Smack
+centrifugo,Centrifugo,build,"Open source backends, SDKs and UI kits",https://centrifugal.dev
+socket-io,Socket.IO,build,"Open source backends, SDKs and UI kits",https://socket.io
+socketcluster,SocketCluster,build,"Open source backends, SDKs and UI kits",https://socketcluster.io
+phoenix-channels-liveview,Phoenix Channels / LiveView,build,"Open source backends, SDKs and UI kits",https://www.phoenixframework.org
+mercure,Mercure,build,"Open source backends, SDKs and UI kits",https://mercure.rocks
+asp-net-core-signalr,ASP.NET Core SignalR,build,"Open source backends, SDKs and UI kits",https://dotnet.microsoft.com/en-us/apps/aspnet/signalr
+anycable,AnyCable,build,"Open source backends, SDKs and UI kits",https://anycable.io
+hotwire,Hotwire,build,"Open source backends, SDKs and UI kits",https://hotwired.dev
+laravel-reverb,Laravel Reverb,build,"Open source backends, SDKs and UI kits",https://laravel.com/docs/reverb
+django-channels,Django Channels,build,"Open source backends, SDKs and UI kits",https://channels.readthedocs.io
+feathers,Feathers,build,"Open source backends, SDKs and UI kits",https://feathersjs.com
+colyseus,Colyseus,build,"Open source backends, SDKs and UI kits",https://colyseus.io
+nats,NATS,build,"Open source backends, SDKs and UI kits",https://nats.io
+emqx,EMQX,build,"Open source backends, SDKs and UI kits",https://emqx.com
+openmls,OpenMLS,build,"Open source backends, SDKs and UI kits",https://openmls.tech
+libsignal,libsignal,build,"Open source backends, SDKs and UI kits",https://github.com/signalapp/libsignal
+chatmail-core,Chatmail core,build,"Open source backends, SDKs and UI kits",https://github.com/chatmail/core
+fedify,Fedify,build,"Open source backends, SDKs and UI kits",https://fedify.dev
+yjs,Yjs,build,"Open source backends, SDKs and UI kits",https://docs.yjs.dev
+automerge,Automerge,build,"Open source backends, SDKs and UI kits",https://automerge.org
+zulip-api,Zulip API,build,"Open source backends, SDKs and UI kits",https://zulip.com/api/
+mattermost-developer-platform,Mattermost developer platform,build,"Open source backends, SDKs and UI kits",https://developers.mattermost.com
+rocket-chat-developer-platform,Rocket.Chat developer platform,build,"Open source backends, SDKs and UI kits",https://developers.rocket.chat
+rocket-chat-embeddedchat,Rocket.Chat EmbeddedChat,build,"Open source backends, SDKs and UI kits",https://github.com/RocketChat/EmbeddedChat
+react-native-gifted-chat,react-native-gifted-chat,build,"Open source backends, SDKs and UI kits",https://github.com/FaridSafi/react-native-gifted-chat
+flyer-chat,Flyer Chat,build,"Open source backends, SDKs and UI kits",https://flyer.chat
+stream-chat-react,Stream Chat React,build,"Open source backends, SDKs and UI kits",https://github.com/GetStream/stream-chat-react
+stream-chat-react-native,Stream Chat React Native,build,"Open source backends, SDKs and UI kits",https://github.com/GetStream/stream-chat-react-native
+stream-chat-flutter,Stream Chat Flutter,build,"Open source backends, SDKs and UI kits",https://github.com/GetStream/stream-chat-flutter
+sendbird-uikit-for-react,Sendbird UIKit for React,build,"Open source backends, SDKs and UI kits",https://github.com/sendbird/sendbird-uikit-react
+cometchat-ui-kit-for-react,CometChat UI Kit for React,build,"Open source backends, SDKs and UI kits",https://github.com/cometchat/cometchat-uikit-react
+chat-sdk,Chat SDK,build,"Open source backends, SDKs and UI kits",https://chatsdk.co
+matrix-build,Matrix,build,Open protocols,https://matrix.org
+xmpp-build,XMPP,build,Open protocols,https://xmpp.org
+ircv3-build,IRCv3,build,Open protocols,https://ircv3.net
+mls-rfc-9420,MLS (RFC 9420),build,Open protocols,https://datatracker.ietf.org/doc/rfc9420/
+mimi,MIMI,build,Open protocols,https://datatracker.ietf.org/wg/mimi/about/
+nostr,Nostr,build,Open protocols,https://nostr.com
+activitypub,ActivityPub,build,Open protocols,https://www.w3.org/TR/activitypub/
+at-protocol,AT Protocol,build,Open protocols,https://atproto.com
+xmtp,XMTP,build,Open protocols,https://xmtp.org
+waku,Waku,build,Open protocols,https://waku.org
+simplex-messaging-protocol,SimpleX Messaging Protocol,build,Open protocols,https://simplex.chat
+jmap,JMAP,build,Open protocols,https://jmap.io
+webrtc,WebRTC,build,Open protocols,https://webrtc.org
+mqtt,MQTT,build,Open protocols,https://mqtt.org
+websocket-rfc-6455,WebSocket (RFC 6455),build,Open protocols,https://www.rfc-editor.org/rfc/rfc6455
+webtransport,WebTransport,build,Open protocols,https://www.w3.org/TR/webtransport/
+web-push,Web Push,build,Open protocols,https://www.w3.org/TR/push-api/
+unifiedpush,UnifiedPush,build,Open protocols,https://unifiedpush.org
+rcs,RCS,build,Open protocols,https://www.gsma.com/solutions-and-impact/technologies/networks/rcs/
+firebase,Firebase,build,Real-time and backend platforms,https://firebase.google.com
+supabase,Supabase,build,Real-time and backend platforms,https://supabase.com
+convex,Convex,build,Real-time and backend platforms,https://www.convex.dev
+appwrite,Appwrite,build,Real-time and backend platforms,https://appwrite.io
+aws-amplify,AWS Amplify,build,Real-time and backend platforms,https://docs.amplify.aws
+aws-appsync,AWS AppSync,build,Real-time and backend platforms,https://aws.amazon.com/appsync/
+azure-web-pubsub,Azure Web PubSub,build,Real-time and backend platforms,https://azure.microsoft.com/en-us/products/web-pubsub
+azure-signalr-service,Azure SignalR Service,build,Real-time and backend platforms,https://azure.microsoft.com/en-us/products/signalr-service
+ably,Ably,build,Real-time and backend platforms,https://ably.com
+pusher-channels,Pusher Channels,build,Real-time and backend platforms,https://pusher.com/channels/
+pubnub,PubNub,build,Real-time and backend platforms,https://www.pubnub.com
+cloudflare-durable-objects,Cloudflare Durable Objects,build,Real-time and backend platforms,https://developers.cloudflare.com/durable-objects/
+partykit-partyserver,PartyKit / PartyServer,build,Real-time and backend platforms,https://github.com/cloudflare/partykit
+nhost,Nhost,build,Real-time and backend platforms,https://nhost.io
+pocketbase,PocketBase,build,Real-time and backend platforms,https://pocketbase.io
+trailbase,TrailBase,build,Real-time and backend platforms,https://trailbase.io
+parse-platform,Parse Platform,build,Real-time and backend platforms,https://parseplatform.org
+back4app,Back4App,build,Real-time and backend platforms,https://www.back4app.com
+backendless,Backendless,build,Real-time and backend platforms,https://backendless.com
+xano,Xano,build,Real-time and backend platforms,https://www.xano.com
+directus,Directus,build,Real-time and backend platforms,https://directus.io
+hasura,Hasura,build,Real-time and backend platforms,https://hasura.io
+instantdb,InstantDB,build,Real-time and backend platforms,https://www.instantdb.com
+zero,Zero,build,Real-time and backend platforms,https://zero.rocicorp.dev
+electricsql,ElectricSQL,build,Real-time and backend platforms,https://electric-sql.com
+powersync,PowerSync,build,Real-time and backend platforms,https://www.powersync.com
+jazz,Jazz,build,Real-time and backend platforms,https://jazz.tools
+livestore,LiveStore,build,Real-time and backend platforms,https://livestore.dev
+rxdb,RxDB,build,Real-time and backend platforms,https://rxdb.info
+momento,Momento,build,Real-time and backend platforms,https://www.gomomento.com
+couchbase-mobile,Couchbase Mobile,build,Real-time and backend platforms,https://www.couchbase.com/products/mobile/
+ditto,Ditto,build,Real-time and backend platforms,https://www.ditto.com
+spacetimedb,SpacetimeDB,build,Real-time and backend platforms,https://spacetimedb.com
+rivet,Rivet,build,Real-time and backend platforms,https://rivet.dev
+encore,Encore,build,Real-time and backend platforms,https://encore.dev
+scaledrone,Scaledrone,build,Real-time and backend platforms,https://www.scaledrone.com
+piesocket,PieSocket,build,Real-time and backend platforms,https://www.piesocket.com
+hivemq,HiveMQ,build,Real-time and backend platforms,https://www.hivemq.com
+firebase-cloud-messaging,Firebase Cloud Messaging,build,Supporting services: Push and notifications,https://firebase.google.com/products/cloud-messaging
+apple-push-notification-service,Apple Push Notification service,build,Supporting services: Push and notifications,https://developer.apple.com/documentation/usernotifications
+onesignal,OneSignal,build,Supporting services: Push and notifications,https://onesignal.com
+expo-push-notifications,Expo Push Notifications,build,Supporting services: Push and notifications,https://docs.expo.dev/push-notifications/overview/
+knock,Knock,build,Supporting services: Push and notifications,https://knock.app
+novu,Novu,build,Supporting services: Push and notifications,https://novu.co
+courier,Courier,build,Supporting services: Push and notifications,https://www.courier.com
+pusher-beams,Pusher Beams,build,Supporting services: Push and notifications,https://pusher.com/beams/
+magicbell,MagicBell,build,Supporting services: Push and notifications,https://www.magicbell.com
+suprsend,SuprSend,build,Supporting services: Push and notifications,https://www.suprsend.com
+airship,Airship,build,Supporting services: Push and notifications,https://www.airship.com
+azure-notification-hubs,Azure Notification Hubs,build,Supporting services: Push and notifications,https://learn.microsoft.com/en-us/azure/notification-hubs/
+amazon-sns,Amazon SNS,build,Supporting services: Push and notifications,https://aws.amazon.com/sns/
+ntfy,ntfy,build,Supporting services: Push and notifications,https://ntfy.sh
+clerk,Clerk,build,Supporting services: Sign-in and identity,https://clerk.com
+auth0,Auth0,build,Supporting services: Sign-in and identity,https://auth0.com
+workos,WorkOS,build,Supporting services: Sign-in and identity,https://workos.com
+better-auth,Better Auth,build,Supporting services: Sign-in and identity,https://www.better-auth.com
+supabase-auth,Supabase Auth,build,Supporting services: Sign-in and identity,https://supabase.com
+firebase-authentication,Firebase Authentication,build,Supporting services: Sign-in and identity,https://firebase.google.com/products/auth
+stytch,Stytch,build,Supporting services: Sign-in and identity,https://stytch.com
+keycloak,Keycloak,build,Supporting services: Sign-in and identity,https://www.keycloak.org
+supertokens,SuperTokens,build,Supporting services: Sign-in and identity,https://supertokens.com
+ory,Ory,build,Supporting services: Sign-in and identity,https://www.ory.sh
+zitadel,ZITADEL,build,Supporting services: Sign-in and identity,https://zitadel.com
+authentik,authentik,build,Supporting services: Sign-in and identity,https://goauthentik.io
+logto,Logto,build,Supporting services: Sign-in and identity,https://logto.io
+amazon-cognito,Amazon Cognito,build,Supporting services: Sign-in and identity,https://aws.amazon.com/cognito/
+descope,Descope,build,Supporting services: Sign-in and identity,https://www.descope.com
+kinde,Kinde,build,Supporting services: Sign-in and identity,https://kinde.com
+stack-auth,Stack Auth,build,Supporting services: Sign-in and identity,https://stackauth.com
+fusionauth,FusionAuth,build,Supporting services: Sign-in and identity,https://fusionauth.io
+livekit-build,LiveKit,build,Supporting services: Voice and video,https://livekit.io
+daily,Daily,build,Supporting services: Voice and video,https://www.daily.co
+agora,Agora,build,Supporting services: Voice and video,https://www.agora.io
+twilio-video,Twilio Video,build,Supporting services: Voice and video,https://www.twilio.com/en-us/video
+100ms,100ms,build,Supporting services: Voice and video,https://www.100ms.live
+jitsi,Jitsi,build,Supporting services: Voice and video,https://jitsi.org
+cloudflare-realtimekit,Cloudflare RealtimeKit,build,Supporting services: Voice and video,https://developers.cloudflare.com/realtime/realtimekit/
+stream-video,Stream Video,build,Supporting services: Voice and video,https://getstream.io/video/
+videosdk,VideoSDK,build,Supporting services: Voice and video,https://www.videosdk.live
+whereby-embedded,Whereby Embedded,build,Supporting services: Voice and video,https://whereby.com/information/embedded
+vonage-video-api,Vonage Video API,build,Supporting services: Voice and video,https://www.vonage.com/communications-apis/video/
+amazon-chime-sdk,Amazon Chime SDK,build,Supporting services: Voice and video,https://aws.amazon.com/chime/chime-sdk/
+enablex,EnableX,build,Supporting services: Voice and video,https://www.enablex.io
+mediasoup,mediasoup,build,Supporting services: Voice and video,https://mediasoup.org
+bigbluebutton-build,BigBlueButton,build,Supporting services: Voice and video,https://bigbluebutton.org
+cloudinary,Cloudinary,build,Supporting services: Media and moderation,https://cloudinary.com
+mux,Mux,build,Supporting services: Media and moderation,https://www.mux.com
+imagekit,ImageKit,build,Supporting services: Media and moderation,https://imagekit.io
+uploadthing,UploadThing,build,Supporting services: Media and moderation,https://uploadthing.com
+uploadcare,Uploadcare,build,Supporting services: Media and moderation,https://uploadcare.com
+hive-moderation,Hive Moderation,build,Supporting services: Media and moderation,https://thehive.ai
+openai-moderation-api,OpenAI Moderation API,build,Supporting services: Media and moderation,https://platform.openai.com/docs/guides/moderation
+sightengine,Sightengine,build,Supporting services: Media and moderation,https://www.sightengine.com
+stream-moderation,Stream Moderation,build,Supporting services: Media and moderation,https://getstream.io/moderation/
+checkstep,Checkstep,build,Supporting services: Media and moderation,https://www.checkstep.com
+algolia,Algolia,build,Supporting services: Search,https://www.algolia.com
+meilisearch,Meilisearch,build,Supporting services: Search,https://www.meilisearch.com
+typesense,Typesense,build,Supporting services: Search,https://typesense.org
+elasticsearch,Elasticsearch,build,Supporting services: Search,https://www.elastic.co
+opensearch,OpenSearch,build,Supporting services: Search,https://opensearch.org
+orama,Orama,build,Supporting services: Search,https://orama.com
+react-native,React Native,build,App frameworks,https://reactnative.dev
+expo,Expo,build,App frameworks,https://expo.dev
+tauri,Tauri,build,App frameworks,https://tauri.app
+next-js,Next.js,build,App frameworks,https://nextjs.org
+electron,Electron,build,App frameworks,https://www.electronjs.org
+tamagui,Tamagui,build,App frameworks,https://tamagui.dev
+solito,Solito,build,App frameworks,https://solito.dev
+progressive-web-app,Progressive Web App,build,App frameworks,
+flutterflow,FlutterFlow,build,Low-code and AI app builders,https://flutterflow.io
+dreamflow,Dreamflow,build,Low-code and AI app builders,https://dreamflow.app
+bubble,Bubble,build,Low-code and AI app builders,https://bubble.io
+adalo,Adalo,build,Low-code and AI app builders,https://www.adalo.com
+glide,Glide,build,Low-code and AI app builders,https://www.glideapps.com
+draftbit,Draftbit,build,Low-code and AI app builders,https://draftbit.com
+bravo-studio,Bravo Studio,build,Low-code and AI app builders,https://www.bravostudio.app
+thunkable,Thunkable,build,Low-code and AI app builders,https://thunkable.com
+softr,Softr,build,Low-code and AI app builders,https://www.softr.io
+weweb,WeWeb,build,Low-code and AI app builders,https://www.weweb.io
+appsheet,AppSheet,build,Low-code and AI app builders,https://about.appsheet.com/home/
+kodular,Kodular,build,Low-code and AI app builders,https://www.kodular.io
+lovable,Lovable,build,Low-code and AI app builders,https://lovable.dev
+bolt,Bolt,build,Low-code and AI app builders,https://bolt.new
+v0,v0,build,Low-code and AI app builders,https://v0.app
+replit,Replit,build,Low-code and AI app builders,https://replit.com
+rork,Rork,build,Low-code and AI app builders,https://rork.com
+a0-dev,a0.dev,build,Low-code and AI app builders,https://a0.dev
+base44,Base44,build,Low-code and AI app builders,https://base44.com
+emergent,Emergent,build,Low-code and AI app builders,https://emergent.sh
+claude-code,Claude Code,build,Low-code and AI app builders,https://claude.com/product/claude-code
+cursor,Cursor,build,Low-code and AI app builders,https://cursor.com
+supabase-slack-clone-example,Supabase Slack clone example,build,Starter kits and reference apps to fork,https://github.com/supabase/supabase/tree/master/examples/slack-clone
+supabase-realtime-chat-component,Supabase Realtime Chat component,build,Starter kits and reference apps to fork,https://supabase.com/ui/docs/nextjs/realtime-chat
+convex-templates,Convex templates,build,Starter kits and reference apps to fork,https://www.convex.dev/templates
+convex-demos,Convex demos,build,Starter kits and reference apps to fork,https://github.com/get-convex/convex-demos
+stream-slack-clone-tutorial,Stream Slack clone tutorial,build,Starter kits and reference apps to fork,https://getstream.io/blog/slack-clone-with-stream-chat-part-1/
+zulip-server,Zulip server,build,Starter kits and reference apps to fork,https://github.com/zulip/zulip
+zulip-flutter-mobile-app,Zulip Flutter mobile app,build,Starter kits and reference apps to fork,https://github.com/zulip/zulip-flutter
+mattermost-server,Mattermost server,build,Starter kits and reference apps to fork,https://github.com/mattermost/mattermost
+mattermost-mobile,Mattermost Mobile,build,Starter kits and reference apps to fork,https://github.com/mattermost/mattermost-mobile
+rocket-chat-server,Rocket.Chat server,build,Starter kits and reference apps to fork,https://github.com/RocketChat/Rocket.Chat
+rocket-chat-react-native,Rocket.Chat React Native,build,Starter kits and reference apps to fork,https://github.com/RocketChat/Rocket.Chat.ReactNative
+element-web,Element Web,build,Starter kits and reference apps to fork,https://github.com/element-hq/element-web
