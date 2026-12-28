@@ -28,7 +28,7 @@ nothing by itself.
 
 | Id | Criterion | An option is cut when |
 |---|---|---|
-| C1 to C13, C15 to C20 | The hard requirements in `criteria.md`. | Evidence, including a vendor's written answer, shows that it fails one. Missing information or no reply is never a cut. |
+| C1 to C13, C15 to C21 | The hard requirements in `criteria.md`. | Evidence, including a vendor's written answer, shows that it fails one. Missing information or no reply is never a cut. |
 | C14 | F3 owns its data. | Never, unless the user makes it a requirement after seeing the terms side by side. |
 | W1 | The user's choice of finalists. | The user does not choose it as a finalist from the side-by-side comparison. |
 
@@ -92,7 +92,8 @@ The hosting figures come from different cloud price lists and server choices, so
 
 ### Message search
 
-Checked on 2026-12-28 from documentation and source code. Nothing was tested. F3 expects 10,000 to 20,000 messages a day, so
+Checked on 2026-12-28 from documentation and source code, for C18 and C21 (search covers more than one channel, added that day). Every
+entry meets both. Nothing was tested. F3 expects 10,000 to 20,000 messages a day, so
 about 4 to 7 million a year, or 18 to 36 million after five years with nothing deleted.
 
 | Entry | Searches several channels at once? | Separate search server at F3's size? |

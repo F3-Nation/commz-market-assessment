@@ -224,6 +224,7 @@ as part of a build approach, as `CLAUDE.md` describes, not one by one against th
 | C18 | **Members can search message history.** Full-text search across the channels and direct messages a member can see. The engine provides it, or lets F3 build it by giving F3's server the message text (through an API, webhook, event stream or its database). Cut only an engine that allows neither. | The user moved search to 1.0 and made it a reason to eliminate an option. Added after round 1, so round 2 checks it first. | yes, 2026-12-21 |
 | C19 | **Enough public information to judge.** Applies in round 2, only to options round 1 kept as "could not verify". Cut one if, after a second try, public sources still do not show whether it meets the hard requirement in doubt, or most Must features in `parity.md` cannot be scored. | An option nobody can read about cannot be scored or recommended fairly. The user made this exception to the rule against cutting on missing information. | yes, 2026-12-21 |
 | C20 | **Every Must feature is possible.** Applies from round 2. Cut an option if a feature marked Must in `parity.md` could never work with it, even with work from F3 (level X). Features planned elsewhere in Convergence do not count. | Regions are unlikely to move without the Must features. Having to build one is not a reason to cut. | yes, 2026-12-21 |
+| C21 | **Search covers more than one channel.** Applies from round 3. A member can search several channels and direct messages at once, not only one at a time. As with C18, the engine provides it, or lets F3 build it. Cut only an engine that allows neither. | The user made it an absolute requirement. Members should not need to know which channel a message was in. | yes, 2026-12-28 |
 
 ### Channel access rules belong to Convergence
 
@@ -341,7 +342,10 @@ On 2026-12-22 the user passed on three suggestions from other users and agreed n
 | Sensible notification defaults | P59 added as a Must for 1.0; members' own per-channel settings (P19) stay Later | All 12 products left have per-channel settings of some kind. Round 3 checks that F3's server can set them |
 | Consider projects idle for 12 to 18 months as a base to fork | C1 stays at 12 months | Only five options were in that range (LumenIM, Pager, Acter, OpenTeam, Triplit), and none is a strong base. F3's small team could not maintain a fork. Tuwunel and Zendrite, which others maintain, already carry on older projects |
 
-Later that day the user raised P49 (message history kept with no time limit) from Important to Must. It is not a
+On 2026-12-28 the user added C21 (search covers more than one channel). No earlier round is affected: a stricter rule cannot
+bring back an option already cut, and all 12 products left can do it. Rocket.Chat needs a [beta setting](https://docs.rocket.chat/docs/configure-message-search) that is off by default.
+
+On 2026-12-22 the user also raised P49 (message history kept with no time limit) from Important to Must. It is not a
 hard requirement, so it never cuts an option by itself. No earlier round is affected: round 2 counted Must and
 Important features the same way.
 

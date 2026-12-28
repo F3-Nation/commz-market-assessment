@@ -16,7 +16,7 @@ Last updated: 2026-12-28
 - **Scope decided (2026-12-20):** the assessment chooses the engine behind the Commz tab of
   F3's own app (codename Convergence, built with Expo), not a separate app for members. No
   interim off-the-shelf app is being considered. See "Scope" in `criteria.md`.
-- **The hard requirements are agreed (2026-12-21):** C1 to C20 in `criteria.md`, with C2 and C6
+- **The hard requirements are agreed (2026-12-21):** C1 to C21 in `criteria.md`, with C2 and C6
   withdrawn. C14 (data ownership) is flagged for the user, never cut on. C18 (message search) was
   added after round 1 and checked in round 2, step 1. C19 and C20 are the agreed round 2
   cutoffs.
@@ -122,3 +122,4 @@ None.
 - 2026-12-28: The user added round 3 rule 12: the finalists must include a pure SaaS, a SaaS with a self-hosted option, a self-hosted open source option, and F3 building its own. One vendor can fill the first two.
 - 2026-12-28: Rewrote F3 building its own as a full round 3 write-up (510 to 810 days, about $11,100 a year), with a second reviewer's separate estimate. Added rule 12 to the round page.
 - 2026-12-28: Checked message search for every entry (round 3 page, "Message search"). Mattermost probably needs a separate search server. Rocket.Chat can search several rooms, but only with a beta setting. All entries can search more than one channel.
+- 2026-12-28: The user added C21: message search must cover more than one channel at a time. All 12 products left meet it, Rocket.Chat only through a beta setting.
